@@ -610,6 +610,15 @@ button.slot.filled:hover { border-color: var(--accent-light); }
 
 .retry-btn:active { transform: translateY(0); }
 
+/* Under the result: Home (quiet, on the left), then Play Again */
+.c-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.retry-btn.c-home {
+  background: transparent;
+  color: var(--text-dim);
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+.retry-btn.c-home:hover { color: var(--text); filter: none; box-shadow: inset 0 0 0 1px var(--text-muted); }
+
 /* ── 8. Session setup ──────────────────────────────────── */
 /* The popup a game opens before a session (game-setup.js): Cancel and Start along the top,
    then the direction, the number of rounds, the mistake that is game over, and the game's checkboxes. */

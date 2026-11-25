@@ -193,10 +193,21 @@ document.getElementById('sections').addEventListener('click', e => {
                  what they make with what came before (కా, క్శ).
                  On unless turned off; the Telugu Keyboard page
                  has the same checkbox.
+     Games       "Group keyboard phonetically", "Highlight correct
+                 answer", "Missed guesses reappear": what each
+                 game's popup starts those checkboxes at (a game
+                 open behind the menu follows at once). A game can
+                 still change its own, for itself.
    Every page reads them as it loads, and a page is loaded afresh
    each time it is opened from here, so the next page opened
    shows the new choice.
 ───────────────────────────────────────────────────────── */
+// The games' checkboxes the Settings menu sets for all of them (settings.js; game-setup.js starts each game's from these)
+const GAME_PREFS = [
+  ['groupKeyboard',    'Group keyboard phonetically'],
+  ['highlightCorrect', 'Highlight correct answer'],
+  ['missedAgain',      'Missed guesses reappear'],
+];
 function renderPrefs() {
   const box = document.getElementById('prefs');
   if (!Settings) { box.hidden = true; return; }
@@ -213,6 +224,13 @@ function renderPrefs() {
       <span class="pref-label">Keyboard</span>
       <label class="pref-check"><input type="checkbox" id="pref-syl"${Settings.get('syllables') === 'on' ? ' checked' : ''}> Shows syllables</label>
       <span class="pref-eg">After <span class="te">క</span>, the keys read <span class="te">కా కి</span> …; after <span class="te">క్</span>, <span class="te">క్క క్ష</span> …</span>
+    </div>
+    <div class="pref pref-games">
+      <span class="pref-label">Games</span>
+      <span class="pref-checks">${GAME_PREFS.map(([name, label]) => `
+        <label class="pref-check"><input type="checkbox" data-setting="${name}"${Settings.get(name) === 'on' ? ' checked' : ''}> ${esc(label)}</label>`).join('')}
+      </span>
+      <span class="pref-eg">Where each game's options start. A game can still change its own.</span>
     </div>`;
 }
 document.getElementById('prefs').addEventListener('click', e => {
@@ -221,6 +239,7 @@ document.getElementById('prefs').addEventListener('click', e => {
 });
 document.getElementById('prefs').addEventListener('change', e => {
   if (e.target.id === 'pref-syl') Settings.set('syllables', e.target.checked ? 'on' : 'off');
+  else if (e.target.dataset.setting) Settings.set(e.target.dataset.setting, e.target.checked ? 'on' : 'off');
 });
 if (Settings) Settings.onChange(renderPrefs);        // another tab changed it
 renderPrefs();

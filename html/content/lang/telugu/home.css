@@ -105,6 +105,9 @@ a:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 3px; }
 /* A setting in the menu: how sounds are written (IPA | ISO); whether the keyboard shows syllables */
 .pref  { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; }
 .pref + .pref { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border); }
+.pref-checks { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; }
+.pref-games { align-items: flex-start; }
+.pref-games .pref-label { padding-top: 1px; }
 .pref-check { display: inline-flex; align-items: center; gap: 9px; font-size: 13.5px; color: var(--text-dim); cursor: pointer; user-select: none; }
 .pref-check:hover { color: var(--text); }
 .pref-check input {

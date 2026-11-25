@@ -23,6 +23,15 @@
                          the vowel signs show on ◌: ◌ా ◌ి …)
                 telugu-keyboard.js reads it: TeluguKeyboard.syllables().
                 Also a checkbox on the Telugu Keyboard page.
+     groupKeyboard     what each game's popup starts its checkbox of
+     highlightCorrect  the same name at: 'on' or 'off'. A game that has
+     missedAgain       the box starts it from here (game-setup.js:
+                       an option's `setting`), and follows a change
+                       made while it is open; a box changed in the
+                       game is for that game only, and is not stored.
+                  groupKeyboard     "Group keyboard phonetically"  'off'
+                  highlightCorrect  "Highlight correct answer"     'on'
+                  missedAgain       "Missed guesses reappear"      'on'
 
    API
      get(name)           → the current value (the default if
@@ -42,7 +51,8 @@
      forget()            back to the defaults, in this browser only
                            (signing out)
 
-   STORED  { notation, syllables, _t }. _t is when a choice was last made; a
+   STORED  { notation, syllables, groupKeyboard, highlightCorrect,
+           missedAgain, _t }. _t is when a choice was last made; a
    store from before it was kept counts as older than any that has
    one, but newer than none at all.
 
@@ -68,6 +78,28 @@
       options: {
         on:  ['On',  'Keys show the syllable or conjunct they make with what came before', 'కా కి క్ష'],
         off: ['Off', 'Keys show their own letters', '◌ా ◌ి ష'],
+      },
+    },
+    // What the games' popups start their checkboxes at (each game can still change its own)
+    groupKeyboard: {
+      default: 'off',
+      options: {
+        on:  ['On',  'Games lay their keys out in labeled groups by sound', ''],
+        off: ['Off', 'Games lay their keys out as the Telugu keyboard', ''],
+      },
+    },
+    highlightCorrect: {
+      default: 'on',
+      options: {
+        on:  ['On',  'A wrong answer lights the right key', ''],
+        off: ['Off', 'A wrong answer does not give the right one away', ''],
+      },
+    },
+    missedAgain: {
+      default: 'on',
+      options: {
+        on:  ['On',  'A card answered wrong comes back later in the session', ''],
+        off: ['Off', 'Every card is shown once', ''],
       },
     },
   };

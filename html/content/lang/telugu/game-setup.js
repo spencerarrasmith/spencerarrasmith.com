@@ -2,22 +2,23 @@
    game-setup.js — the popup a practice game opens before a
    session. It holds every option the game has, top to bottom:
    which direction to play, how many rounds, the mistake that
-   is game over, and the game's checkboxes (show categories,
-   shuffle the keyboard, …). A game that uses it has no ⋮ menu.
+   is game over, and the game's checkboxes (group the keyboard
+   phonetically, …). A game that uses it has no ⋮ menu.
    Exposes window.GameSetup. Pairs with game.css (section
    "Session setup"), game-core.js and game-menu.js.
 
    Usage (create it BEFORE GameMenu.init: the checkboxes live
-   in the popup, and game-menu.js looks two of them up by id):
+   in the popup, and game-menu.js looks one of them up by id):
 
      const setup = GameSetup.create({
        title: 'Phonemes',
        home:  '../index.html',          // where Cancel goes when the page was opened on its own
        direction: ['Telugu → IPA', 'IPA → Telugu'],   // optional: the game plays both ways (forward, reversed)
        options: [                       // the checkboxes, top to bottom; the page reads them by id
-         { id: 'show-cat', label: 'Show categories', checked: true,
-           note: { id: 'cat-note', text: 'Off while keyboard is shuffled' } },   // a line under the label, hidden to begin with
-         { id: 'shuffle-kb', label: 'Shuffle keyboard' },
+         { id: 'group-kb', label: 'Group keyboard phonetically', setting: 'groupKeyboard' },   // starts from an app setting
+         { id: 'include-uncommon', label: 'Include uncommon clusters' },                      // starts unchecked
+         { id: 'odd', label: 'Something', checked: true,
+           note: { id: 'odd-note', text: 'Why it is off' } },   // a line under the label, hidden to begin with
        ],
        max: () => pool().length,        // how many cards a session can have right now (the slider's top end);
                                         // asked again whenever a checkbox changes
@@ -37,7 +38,13 @@
      v.misses   the mistake that is game over (3 = the third ends the session, 1 = the first does),
                 or null for unlimited (the slider at its top end)
      All three are remembered for the next open() on this page.
-     The checkboxes are ordinary inputs: the page reads $('shuffle-kb').checked as it always did.
+     The checkboxes are ordinary inputs: the page reads $('group-kb').checked as it always did.
+
+   An option with a `setting` (settings.js: groupKeyboard, highlightCorrect, missedAgain;
+   'on' or 'off') starts checked as the app's Settings menu says, not as `checked` says,
+   and follows it when that setting changes while the page is open (the box changes, and
+   fires "change"). Changing the box here is for this page only: it is not stored, and it
+   holds until that setting itself changes.
 
    Cancel puts everything back as it was when the popup opened: the direction, the
    sliders, and each checkbox (a checkbox that goes back fires "change", so
@@ -118,6 +125,21 @@
 
     const rounds = $('setup-rounds'), roundsN = $('setup-rounds-n'), misses = $('setup-misses');
     const boxes = options.map(o => $(o.id));
+
+    // Checkboxes that start from an app setting (settings.js), and follow it when it changes
+    const S = root.TeluguSettings;
+    const fromSetting = o => (S && o.setting ? S.get(o.setting) === 'on' : null);
+    const seen = options.map(fromSetting);                  // each setting's value as last applied (null: none)
+    boxes.forEach((b, i) => { if (seen[i] !== null) b.checked = seen[i]; });
+    if (S) S.onChange(() => options.forEach((o, i) => {
+      const now = fromSetting(o);
+      if (now === null || now === seen[i]) return;         // not this one's setting that changed
+      seen[i] = now;
+      if (boxesAtOpen.length) boxesAtOpen[i] = now;        // Cancel keeps it: the change was not made here
+      if (boxes[i].checked === now) return;
+      boxes[i].checked = now;
+      boxes[i].dispatchEvent(new Event('change', { bubbles: true }));
+    }));
     const values = { reversed: false, rounds: null, misses: null };     // null = all / unlimited
     let chosen = false;                                                 // has Start been pressed yet? Until then the rounds slider shows the usual number
     let leave = false, before = null, rev = false;                      // rev: the direction shown in the popup, not yet started

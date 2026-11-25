@@ -311,7 +311,7 @@ const game = GameCore.create({
   size: SESSION_SIZE,
   errMs: 1500,                           // a wrong pick stays on screen for a second and a half
   pool,
-  onRetry: () => openSetup(),            // "Practice Again" asks how to play the next session
+  onRetry: () => openSetup(),            // "Play Again" asks how to play the next session
   variant: () => (reversed ? 'reverse' : ''),   // kept with each session's result (the Profile page)
   onStart() {
     $('kb-area').scrollTop = 0;
@@ -331,7 +331,7 @@ function showDirection() { $('g-title').textContent = DIRECTIONS[reversed ? 1 : 
 /* ─────────────────────────────────────────────────────────
    SESSION SETUP  (game-setup.js)
    The popup that opens with the page, and again from
-   "Practice Again". Every option is in it; the checkboxes
+   "Play Again". Every option is in it; the checkboxes
    keep the ids this page reads them by. Start deals a new
    session with what it shows.
    The rounds slider starts at the usual 40 and runs up to
@@ -342,9 +342,9 @@ const setup = GameSetup.create({
   home:      '../index.html',
   direction: DIRECTIONS,
   options: [
-    { id: 'group-kb',         label: 'Group keyboard phonetically' },
+    { id: 'group-kb',         label: 'Group keyboard phonetically', setting: 'groupKeyboard' },
     { id: 'include-uncommon', label: 'Include uncommon clusters' },
-    { id: 'missed-again',     label: 'Missed guesses reappear', checked: true },
+    { id: 'missed-again',     label: 'Missed guesses reappear', checked: true, setting: 'missedAgain' },
   ],
   max:    () => pool().length,
   rounds: () => SESSION_SIZE,

@@ -25,7 +25,8 @@
                                               that corner of the header never stands empty
      #g-main                                  the playing area
      #char-card  #feedback                    the card and the line under it
-     #g-complete                              empty: the core fills it in
+     #g-complete                              empty: the core fills it in: the result, then
+                                              two buttons, Home and Play Again
 
    Usage:
      const game = GameCore.create({
@@ -36,9 +37,11 @@
                                         //           picked at random from the pool
        onStart:  game => { … },         // optional: a round was just dealt (build the keyboard)
        onEmpty:  game => { … },         // optional: the pool was empty (say so in the page)
-       onRetry:  game => { … },         // optional: "Practice Again" was pressed. Without it the
+       onRetry:  game => { … },         // optional: "Play Again" was pressed. Without it the
                                         //           button deals a new round; with it the page
                                         //           decides (open the setup popup, say)
+       home:     '../index.html',       // optional: where "Home" goes when the page was opened on its
+                                        //           own (inside the app, Home is the app's home view)
        record:   false,                 // optional: keep no record of this game's sessions (a game
                                         //           that is not charted on the Profile page: no
                                         //           `stats` on its tile in units.js). Misses still go to Review.
@@ -48,7 +51,7 @@
        doneText: game => 'All … done.', // the sentence on the complete screen
        okMs: 500, errMs: 1000,          // optional: pause before the next card
      });
-     game.start();                      // deal a round (also what "Practice Again" does)
+     game.start();                      // deal a round (also what "Play Again" does)
      game.start({ size: 10, misses: 3 });   // deal a session of 10 cards that is game over at 3
                                         // mistakes: the 3rd ends it (misses: 1, the least, → the first does).
                                         // size: null → the usual length; misses: null → no limit.
@@ -141,10 +144,20 @@
         <span class="c-stat-lbl">Errors</span>
       </div>
     </div>
-    <button class="retry-btn" id="retry-btn" type="button">Practice Again</button>`;
+    <div class="c-actions">
+      <button class="retry-btn c-home" id="home-btn" type="button">Home</button>
+      <button class="retry-btn" id="retry-btn" type="button">Play Again</button>
+    </div>`;
+
+  // Leave the lesson. Inside the app (in its frame) that is the home view of the page around
+  // this one; opened on its own, the home page itself. game-setup.js's Cancel does the same.
+  function goHome(home) {
+    if (root.parent && root.parent !== root) { try { root.parent.location.hash = '#/'; return; } catch (e) { /* another site's frame */ } }
+    root.location.href = home;
+  }
 
   function create(opts) {
-    const { id, pool, render, size, onStart, onEmpty, onRetry, variant, doneText, record = true, okMs = 500, errMs = 1000 } = opts || {};
+    const { id, pool, render, size, onStart, onEmpty, onRetry, variant, doneText, home = '../index.html', record = true, okMs = 500, errMs = 1000 } = opts || {};
     if (!id || typeof pool !== 'function' || typeof render !== 'function') {
       throw new Error('game-core: create() needs id, pool() and render()');
     }
@@ -352,6 +365,7 @@
     const done = $('g-complete');
     if (done && !$('c-sub')) done.innerHTML = COMPLETE_HTML;
     if ($('retry-btn')) $('retry-btn').addEventListener('click', () => { if (onRetry) onRetry(game); else start(); });
+    if ($('home-btn'))  $('home-btn').addEventListener('click', () => goHome(home));
 
     api.current = game;
     return game;

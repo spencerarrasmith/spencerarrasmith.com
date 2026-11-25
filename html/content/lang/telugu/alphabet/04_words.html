@@ -367,7 +367,7 @@ const game = GameCore.create({
   okMs:  800,                            // a finished word stays up a moment, spelled out
   errMs: 1500,                           // a wrong pick (and a word that took one) stays for a second and a half
   pool:  () => WORDS,
-  onRetry: () => openSetup(),            // "Practice Again" asks how to play the next session
+  onRetry: () => openSetup(),            // "Play Again" asks how to play the next session
   onStart() {
     $('kb-area').scrollTop = 0;
     buildKB();
@@ -381,7 +381,7 @@ $('g-title').textContent = `Words → ${N.name}`;
 /* ─────────────────────────────────────────────────────────
    SESSION SETUP  (game-setup.js)
    The popup that opens with the page, and again from
-   "Practice Again". Every option is in it; the checkboxes
+   "Play Again". Every option is in it; the checkboxes
    keep the ids this page reads them by. Start deals a new
    session with what it shows.
    The rounds slider starts at the usual 20 words and runs up
@@ -391,9 +391,9 @@ const setup = GameSetup.create({
   title: 'Words',
   home:  '../index.html',
   options: [
-    { id: 'group-kb',          label: 'Group keyboard phonetically' },
-    { id: 'highlight-correct', label: 'Highlight correct answer', checked: true },
-    { id: 'missed-again',      label: 'Missed guesses reappear', checked: true },
+    { id: 'group-kb',          label: 'Group keyboard phonetically', setting: 'groupKeyboard' },
+    { id: 'highlight-correct', label: 'Highlight correct answer', checked: true, setting: 'highlightCorrect' },
+    { id: 'missed-again',      label: 'Missed guesses reappear', checked: true, setting: 'missedAgain' },
   ],
   max:    () => WORDS.length,
   rounds: () => SESSION_SIZE,
