@@ -36,16 +36,18 @@
       flex: 1;
       padding: 7px 10px;
       font-family: inherit;
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 600;
-      color: var(--text-dim);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      color: var(--accent-light);
+      background: none;
+      border: 0;
+      border-radius: var(--radius);
       cursor: pointer;
-      transition: background .12s, border-color .12s;
+      transition: background-color var(--quick) var(--ease);
     }
-    .menu-act button:hover { border-color: var(--accent); background: var(--accent-glow); }
+    .menu-act button:hover { background: var(--accent-glow); }
     .menu-act button:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 2px; }
     .menu-status { padding: 0 10px 6px; max-width: 280px; font-size: 11px; line-height: 1.4; color: var(--text-muted); }
     .menu-status.err { color: var(--error); }

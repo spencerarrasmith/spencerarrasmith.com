@@ -37,11 +37,37 @@
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+/* ── Material look ─────────────────────────────────────────
+   The app follows Material Design 1/2 on a dark theme: square-ish
+   corners (one --radius for everything), and no outlines around
+   things. Something sits above the page because it is lighter
+   (a surface step) and casts a small shadow (an elevation), as
+   Material's dark theme draws it:
+
+     --bg           0dp  the page
+     --surface      1dp  tiles, cards, the header bar
+     --surface-up   2dp  keys, buttons, fields, chips
+     --surface-hi   8dp  menus, popups; the hover tone of a key
+
+   --border is only for dividers (a rule under a heading, between
+   table rows), never a box around a thing.
+───────────────────────────────────────────────────────── */
 :root {
   --bg:           #0b0c18;
-  --surface:      #111221;
-  --surface-up:   #191a2e;
-  --border:       #252648;
+  --surface:      #15162b;
+  --surface-up:   #1d1e38;
+  --surface-hi:   #26274a;
+  --border:       #26274a;
+
+  --radius:       2px;
+  --elev-1:  0 1px 3px rgba(0, 0, 0, .42), 0 1px 1px rgba(0, 0, 0, .3);
+  --elev-2:  0 3px 4px rgba(0, 0, 0, .36), 0 1px 6px rgba(0, 0, 0, .32);
+  --elev-8:  0 5px 6px -3px rgba(0, 0, 0, .45), 0 8px 12px 1px rgba(0, 0, 0, .32), 0 3px 16px 2px rgba(0, 0, 0, .28);
+  --elev-24: 0 11px 15px -7px rgba(0, 0, 0, .45), 0 20px 30px 2px rgba(0, 0, 0, .3);
+  --hover:        rgba(255, 255, 255, .06);    /* the state layer laid over something under the pointer */
+  --press:        rgba(255, 255, 255, .12);
+  --ease:         cubic-bezier(0.22, 1, 0.36, 1);
+  --quick:        60ms;                        /* hover and press: fast enough to keep up with a moving pointer */
   --accent:       #c9981a;
   --accent-glow:  rgba(201, 152, 26, 0.16);
   --accent-light: #f5c842;

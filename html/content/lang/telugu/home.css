@@ -39,8 +39,8 @@ a:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 3px; }
 .logo {
   width: 56px;
   height: 56px;
-  border-radius: 16px;
-  background: linear-gradient(140deg, #c9981a 0%, #8b6512 100%);
+  border-radius: var(--radius);
+  background: var(--accent);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -49,7 +49,7 @@ a:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 3px; }
   font-weight: 700;
   color: #fff;
   flex-shrink: 0;
-  box-shadow: 0 4px 18px rgba(201, 152, 26, 0.35);
+  box-shadow: var(--elev-2);
 }
 
 .hero-title { font-size: 26px; font-weight: 700; letter-spacing: .01em; }
@@ -83,13 +83,13 @@ a:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 3px; }
 .icon-btn {
   width: 40px; height: 40px; padding: 0;
   display: inline-flex; align-items: center; justify-content: center;
-  color: var(--text-dim); background: var(--surface); border: 1px solid var(--border); border-radius: 11px;
+  color: var(--text-dim); background: none; border: 0; border-radius: var(--radius);
   cursor: pointer; text-decoration: none;
-  transition: border-color .12s, color .12s, background .12s;
+  transition: color var(--quick) var(--ease), background-color var(--quick) var(--ease);
 }
-.icon-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.icon-btn:hover { border-color: var(--accent); color: var(--text); }
-.icon-btn[aria-expanded="true"] { border-color: var(--accent); background: var(--accent-glow); color: var(--accent-light); }
+.icon-btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.icon-btn:hover { background: var(--hover); color: var(--text); }
+.icon-btn[aria-expanded="true"] { background: var(--accent-glow); color: var(--accent-light); }
 .icon-btn:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 2px; }
 
 .settings-wrap { position: relative; }
@@ -97,8 +97,8 @@ a:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 3px; }
   position: absolute; right: 0; top: calc(100% + 8px); z-index: 30;
   width: max-content; max-width: min(320px, calc(100vw - 32px));
   padding: 14px 16px 16px;
-  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
-  box-shadow: 0 16px 40px rgba(0, 0, 0, .55);
+  background: var(--surface-hi); border-radius: var(--radius);
+  box-shadow: var(--elev-8);
 }
 .settings-title { margin-bottom: 12px; font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
 
@@ -112,8 +112,8 @@ a:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 3px; }
 .pref-check:hover { color: var(--text); }
 .pref-check input {
   appearance: none; -webkit-appearance: none; position: relative; flex-shrink: 0; margin: 0;
-  width: 16px; height: 16px; border: 1.5px solid var(--text-muted); border-radius: 3px; background: transparent; cursor: pointer;
-  transition: background .12s, border-color .12s;
+  width: 16px; height: 16px; border: 1.5px solid var(--text-muted); border-radius: var(--radius); background: transparent; cursor: pointer;
+  transition: background var(--quick), border-color var(--quick);
 }
 .pref-check input:checked { background: var(--accent); border-color: var(--accent); }
 .pref-check input:checked::after {
@@ -122,14 +122,15 @@ a:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 3px; }
 }
 .pref-check input:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 2px; }
 .pref-label { font-size: 12px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: .08em; }
-.seg { display: inline-flex; padding: 3px; gap: 2px; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; }
+/* a Material toggle-button group: the options side by side on one raised strip; the chosen one tinted and underlined */
+.seg { display: inline-flex; background: var(--surface-up); border-radius: var(--radius); box-shadow: var(--elev-1); overflow: hidden; }
 .seg-opt {
-  font: inherit; font-size: 13px; font-weight: 600; color: var(--text-dim); cursor: pointer;
-  background: none; border: 0; border-radius: 7px; padding: 6px 14px;
-  transition: background .12s, color .12s;
+  font: inherit; font-size: 13px; font-weight: 600; letter-spacing: .06em; color: var(--text-dim); cursor: pointer;
+  background: none; border: 0; padding: 8px 16px;
+  transition: background-color var(--quick) var(--ease), color var(--quick) var(--ease), box-shadow var(--quick) var(--ease);
 }
-.seg-opt:hover { color: var(--text); }
-.seg-opt.on { background: var(--accent-glow); color: var(--accent-light); box-shadow: inset 0 0 0 1px var(--accent); }
+.seg-opt:hover { color: var(--text); background: var(--hover); }
+.seg-opt.on { background: var(--accent-glow); color: var(--accent-light); box-shadow: inset 0 -2px 0 var(--accent); }
 .seg-opt:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 2px; }
 .pref-eg { flex-basis: 100%; font-size: 12.5px; color: var(--text-muted); }
 .pref-eg .te { font-family: 'Noto Sans Telugu', sans-serif; font-size: 15px; color: var(--text-dim); }
@@ -150,11 +151,11 @@ a:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 3px; }
 }
 .account-btn {
   height: 40px; padding: 0 14px;
-  font-family: inherit; font-size: 13.5px; font-weight: 600; white-space: nowrap;
-  color: var(--text-dim); background: var(--surface); border: 1px solid var(--border); border-radius: 11px;
-  cursor: pointer; transition: border-color .12s, color .12s, background .12s;
+  font-family: inherit; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap;
+  color: var(--accent-light); background: none; border: 0; border-radius: var(--radius);
+  cursor: pointer; transition: background-color var(--quick) var(--ease);
 }
-.account-btn:hover:not(:disabled) { border-color: var(--accent); color: var(--text); }
+.account-btn:hover:not(:disabled) { background: var(--accent-glow); }
 .account-btn:disabled { opacity: .6; cursor: default; }
 .account-btn:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 2px; }
 
@@ -167,12 +168,12 @@ a:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 3px; }
 .login[hidden] { display: none; }
 .login-box {
   width: min(420px, 100%); max-height: 100%; overflow-y: auto;
-  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, .65);
+  background: var(--surface-hi); border-radius: var(--radius);
+  box-shadow: var(--elev-24);
 }
 .login-head {
   display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px;
-  padding: 10px 12px; border-bottom: 1px solid var(--border);
+  padding: 12px 8px 4px;
 }
 .login-head .login-btn { justify-self: start; }
 .login-title { font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--text-dim); }
@@ -185,26 +186,30 @@ a:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 3px; }
 .login-form { display: grid; gap: 8px; }
 .login-row { display: flex; gap: 8px; }
 .login-row.end { justify-content: flex-end; flex-wrap: wrap; }
+/* a Material filled text field: a tinted box with a line under it, the line in the accent color (and thicker) while typing */
 .login-input {
-  flex: 1 1 auto; width: 0; min-width: 0; padding: 8px 10px;     /* width 0: the box takes the room the button leaves, however narrow */
+  flex: 1 1 auto; width: 0; min-width: 0; padding: 9px 10px 8px;     /* width 0: the box takes the room the button leaves, however narrow */
   font-family: inherit; font-size: 15px; color: var(--text);
-  background: var(--surface-up); border: 1px solid var(--border); border-radius: 9px;
-  color-scheme: dark;
+  background: rgba(255, 255, 255, .07); border: 0; border-bottom: 1px solid var(--text-muted); border-radius: var(--radius) var(--radius) 0 0;
+  color-scheme: dark; transition: border-color var(--quick) var(--ease), box-shadow var(--quick) var(--ease);
 }
-.login-input:focus { outline: none; border-color: var(--accent); }
+.login-input:focus { outline: none; border-bottom-color: var(--accent); box-shadow: inset 0 -1px 0 var(--accent); }
 .login-input.code { font-size: 18px; letter-spacing: .3em; font-variant-numeric: tabular-nums; }
+/* Material buttons: flat (the label alone, in the accent color) unless raised: .wide on the surface,
+   .go in the accent color, .danger in red */
 .login-btn {
-  padding: 7px 14px;
-  font-family: inherit; font-size: 14px; font-weight: 600; white-space: nowrap;
-  color: var(--text-dim); background: var(--surface-up); border: 1px solid var(--border); border-radius: 9px;
-  cursor: pointer; transition: border-color .12s, background .12s, filter .14s;
+  min-height: 36px; padding: 0 14px;
+  font-family: inherit; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap;
+  color: var(--accent-light); background: none; border: 0; border-radius: var(--radius);
+  cursor: pointer; transition: background-color var(--quick) var(--ease), box-shadow var(--quick) var(--ease), filter var(--quick) var(--ease);
 }
-.login-btn:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-glow); }
-.login-btn.wide { width: 100%; padding: 10px 14px; font-size: 14.5px; color: var(--text); }
-.login-btn.go { color: #0b0c18; background: var(--accent); border-color: var(--accent); font-weight: 700; }
-.login-btn.go:hover:not(:disabled) { background: var(--accent); filter: brightness(1.1); }
-.login-btn.danger { color: #fff; background: var(--error); border-color: var(--error); }
-.login-btn.danger:hover:not(:disabled) { background: var(--error); filter: brightness(1.08); }
+.login-btn:hover:not(:disabled) { background: var(--accent-glow); }
+.login-btn.wide { width: 100%; min-height: 42px; font-size: 13.5px; color: var(--text); background: rgba(255, 255, 255, .08); box-shadow: var(--elev-1); }
+.login-btn.wide:hover:not(:disabled) { background: rgba(255, 255, 255, .13); box-shadow: var(--elev-2); }
+.login-btn.go { color: #0b0c18; background: var(--accent); font-weight: 700; box-shadow: var(--elev-1); }
+.login-btn.go:hover:not(:disabled) { background: var(--accent); filter: brightness(1.1); box-shadow: var(--elev-2); }
+.login-btn.danger { color: #fff; background: var(--error); box-shadow: var(--elev-1); }
+.login-btn.danger:hover:not(:disabled) { background: var(--error); filter: brightness(1.08); box-shadow: var(--elev-2); }
 .login-btn:disabled, .login-input:disabled { opacity: .6; cursor: default; }
 .login-btn:focus-visible, .login-link:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 2px; }
 .login-or { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--text-muted); }
@@ -224,13 +229,12 @@ a:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 3px; }
   display: flex;
   align-items: baseline;
   gap: 12px;
-  margin-bottom: 13px;
+  margin-bottom: 12px;
   padding-bottom: 9px;
-  border-bottom: 1px solid var(--border);
 }
 
 .section-title {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   color: var(--accent);
   text-transform: uppercase;
@@ -254,22 +258,22 @@ a:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 3px; }
   justify-content: space-between;
   gap: 12px;
   width: calc(100% + 16px);
-  margin: -8px -8px -9px;           /* the target reaches 8px past the text on every side, down to the rule, */
+  margin: -8px -8px -9px;           /* the target reaches 8px past the text on every side, */
   padding: 8px 8px 9px;             /* without moving the text or making the line taller */
   background: none;
   border: 0;
-  border-radius: 8px 8px 0 0;
+  border-radius: var(--radius);
   font: inherit;                    /* the heading's own type: the button only makes it clickable */
   color: inherit;
   letter-spacing: inherit;
   text-transform: inherit;
   text-align: left;
   cursor: pointer;
-  transition: background .12s;
+  transition: background var(--quick);
 }
-.section-toggle:hover { background: rgba(255, 255, 255, .04); }
+.section-toggle:hover { background: var(--hover); }
 .section-toggle:focus-visible { outline: 2px solid var(--accent-light); outline-offset: -2px; }
-.section-toggle svg { flex-shrink: 0; color: var(--text-muted); transition: transform .15s, color .12s; }
+.section-toggle svg { flex-shrink: 0; color: var(--text-muted); transition: transform .15s, color var(--quick); }
 .section-toggle:hover svg { color: var(--text); }
 /* Items are waiting in Review: the arrow of the section that holds the Review tile takes the highlight color */
 .section.has-due .section-toggle svg { color: var(--accent); }
@@ -291,21 +295,21 @@ a:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 3px; }
   padding: 18px;
   min-height: 118px;
   background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 16px;
+  border-radius: var(--radius);
+  box-shadow: var(--elev-1);
   color: inherit;
   text-decoration: none;
-  transition: transform .14s, border-color .14s, background .14s, box-shadow .14s;
+  transition: background-color var(--quick) var(--ease), box-shadow var(--quick) var(--ease);
 }
 
+/* Under the pointer a tile lifts a step: a lighter surface and a slightly larger shadow */
 a.tile:hover, a.tile:focus-visible {
-  transform: translateY(-3px);
-  border-color: var(--accent);
-  background: var(--surface-up);
-  box-shadow: 0 8px 26px rgba(201, 152, 26, 0.16);
+  background-color: var(--surface-up);
+  box-shadow: var(--elev-2);
 }
+a.tile:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 2px; }
 
-a.tile:active { transform: translateY(0); }
+a.tile:active { background-color: var(--surface-hi); }
 
 /* A home-page tile: the icon and the title share a line; the description sits under them */
 .tile-head { display: flex; align-items: center; gap: 12px; min-width: 0; }
@@ -317,7 +321,7 @@ a.tile:active { transform: translateY(0); }
   flex-shrink: 0;
   width: 44px;
   height: 44px;
-  border-radius: 12px;
+  border-radius: var(--radius);
   background: var(--accent-glow);
   display: flex;
   align-items: center;
@@ -329,15 +333,16 @@ a.tile:active { transform: translateY(0); }
 .tile-title { font-size: 15px; font-weight: 600; }
 .tile-desc  { font-size: 12.5px; line-height: 1.5; color: var(--text-dim); margin-top: 3px; }
 
-/* Placeholder tiles stay clickable (they open a "coming soon" page) but sit back visually. */
-.tile.soon { background: transparent; border-style: dashed; }
+/* Placeholder tiles stay clickable (they open a "coming soon" page) but sit back visually: flat, on a faint surface. */
+.tile.soon { background: rgba(255, 255, 255, .025); box-shadow: none; }
 .tile.soon .tile-icon, .tile.soon .tile-title, .tile.soon .tile-desc { opacity: .72; }
-a.tile.soon:hover, a.tile.soon:focus-visible { box-shadow: none; }
+a.tile.soon:hover, a.tile.soon:focus-visible { background-color: var(--surface); box-shadow: var(--elev-1); }
 a.tile.soon:hover .tile-icon, a.tile.soon:hover .tile-title, a.tile.soon:hover .tile-desc,
 a.tile.soon:focus-visible .tile-icon, a.tile.soon:focus-visible .tile-title, a.tile.soon:focus-visible .tile-desc { opacity: 1; }
 
-/* The Review tile while items are waiting: outlined in the highlight color, its count in a badge of the same */
-.tile.due { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent), 0 6px 22px rgba(201, 152, 26, 0.16); }
+/* The Review tile while items are waiting: tinted, a bar of the highlight color down its left edge, its count in a badge of the same */
+.tile.due { background-image: linear-gradient(var(--accent-glow), var(--accent-glow)); box-shadow: inset 4px 0 0 var(--accent), var(--elev-1); }
+a.tile.due:hover, a.tile.due:focus-visible { box-shadow: inset 4px 0 0 var(--accent), var(--elev-2); }
 .tile.due .tile-badge { background: var(--accent); color: #0b0c18; font-weight: 700; }
 
 .tile-badge {
@@ -347,8 +352,8 @@ a.tile.soon:focus-visible .tile-icon, a.tile.soon:focus-visible .tile-title, a.t
   font-size: 10px;
   font-weight: 600;
   padding: 2px 8px;
-  background: rgba(255, 255, 255, .06);
-  border-radius: 5px;
+  background: var(--surface-hi);
+  border-radius: var(--radius);
   color: var(--text-dim);
 }
 
@@ -368,7 +373,6 @@ a.tile.soon:focus-visible .tile-icon, a.tile.soon:focus-visible .tile-title, a.t
   align-items: center;
   justify-content: center;
   background: #f3efe3;
-  border-bottom: 1px solid var(--border);
   font-size: 34px;
   font-weight: 700;
   color: #8b6512;
@@ -387,7 +391,7 @@ a.tile.soon:focus-visible .tile-icon, a.tile.soon:focus-visible .tile-title, a.t
   transition: opacity .2s;
 }
 .tile-thumb img.ok { opacity: 1; }
-.tile-thumb img.icon { width: 48px; height: 48px; margin: auto; padding: 0; object-fit: contain; border-radius: 8px; }   /* a small site icon, shown at one size */
+.tile-thumb img.icon { width: 48px; height: 48px; margin: auto; padding: 0; object-fit: contain; border-radius: var(--radius); }   /* a small site icon, shown at one size */
 
 .tile.link .tile-body  { padding: 14px 18px 16px; }
 .tile-host { margin-top: 8px; font-size: 11.5px; color: var(--text-muted); }
@@ -411,7 +415,9 @@ a.tile.soon:focus-visible .tile-icon, a.tile.soon:focus-visible .tile-title, a.t
   gap: 14px;
   padding: 9px 16px;
   background: var(--surface);
-  border-bottom: 1px solid var(--border);
+  box-shadow: var(--elev-2);
+  position: relative;               /* its shadow falls over the page below */
+  z-index: 1;
 }
 
 .back {
@@ -419,15 +425,17 @@ a.tile.soon:focus-visible .tile-icon, a.tile.soon:focus-visible .tile-title, a.t
   align-items: center;
   gap: 6px;
   padding: 6px 12px 6px 9px;
-  border-radius: 8px;
+  border-radius: var(--radius);
   font-size: 13px;
-  font-weight: 500;
-  color: var(--text-dim);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--accent-light);
   text-decoration: none;
-  transition: background .12s, color .12s;
+  transition: background-color var(--quick) var(--ease), color var(--quick) var(--ease);
 }
 
-.back:hover { background: rgba(255, 255, 255, .06); color: var(--text); }
+.back:hover { background: var(--accent-glow); color: var(--accent-light); }
 
 .app-title { font-size: 13px; font-weight: 600; color: var(--text-muted); letter-spacing: .04em; text-transform: uppercase; }
 
@@ -450,7 +458,7 @@ a.tile.soon:focus-visible .tile-icon, a.tile.soon:focus-visible .tile-title, a.t
   .tiles { grid-template-columns: 1fr; gap: 10px; }
   /* compact horizontal tiles keep the 40+ item list scannable on a phone: the icon at the left, the
      title and the description stacked beside it (the head's two parts are placed straight into the tile's grid) */
-  .tile { flex-direction: row; align-items: center; gap: 14px; min-height: 0; padding: 12px 14px; border-radius: 14px; }
+  .tile { flex-direction: row; align-items: center; gap: 14px; min-height: 0; padding: 12px 14px; border-radius: var(--radius); }
   .tile:not(.link) { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 1px 14px; }
   .tile-head { display: contents; }
   .tile.soon .tile-head, .tile.due .tile-head { padding-right: 0; }
@@ -464,7 +472,7 @@ a.tile.soon:focus-visible .tile-icon, a.tile.soon:focus-visible .tile-title, a.t
   /* link tiles: the thumbnail moves to the left edge, like a tile's icon */
   .page-note { padding: 18px 0 16px; }
   .tile.link { padding: 0; gap: 14px; align-items: stretch; }
-  .tile.link > .tile-thumb { width: 84px; height: auto; min-height: 72px; padding-right: 0; border-bottom: 0; border-right: 1px solid var(--border); font-size: 26px; }
+  .tile.link > .tile-thumb { width: 84px; height: auto; min-height: 72px; padding-right: 0; font-size: 26px; }
   .tile.link > .tile-body  { padding: 11px 38px 11px 0; align-self: center; }
   .tile-host { margin-top: 4px; }
 }

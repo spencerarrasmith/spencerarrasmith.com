@@ -17,11 +17,11 @@
 .note .te { font-size: 1.3em; line-height: 1.2; }
 
 section.part { display: grid; gap: 12px; scroll-margin-top: 64px; }
-section.part > h2 { font-size: 12px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .12em; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+section.part > h2 { font-size: 12px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .12em; }
 h3 { font-size: 12px; font-weight: 600; color: var(--text-dim); text-transform: uppercase; letter-spacing: .1em; margin-top: 6px; }
 
 /* the chart */
-.chart { border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+.chart { border-radius: var(--radius); background: var(--surface); box-shadow: var(--elev-1); }
 @media (max-width: 1180px) { .chart { overflow-x: auto; } }   /* on a narrow screen the chart scrolls sideways; on a wide one the header row can stay in view */
 table.sg { border-collapse: separate; border-spacing: 0; width: 100%; }
 .sg th, .sg td { text-align: center; padding: 2px 4px; border-bottom: 1px solid var(--border); white-space: nowrap; }
@@ -43,20 +43,20 @@ table.sg { border-collapse: separate; border-spacing: 0; width: 100%; }
 
 /* notes */
 ol.notes { list-style: none; display: grid; gap: 10px; counter-reset: n; }
-.note { display: grid; grid-template-columns: 28px 1fr; gap: 4px 12px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
-.note .num { grid-row: 1 / span 2; width: 24px; height: 24px; border-radius: 50%; background: var(--accent-glow); border: 1px solid var(--accent); color: var(--accent-light); font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+.note { display: grid; grid-template-columns: 28px 1fr; gap: 4px 12px; padding: 12px 14px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--elev-1); }
+.note .num { grid-row: 1 / span 2; width: 24px; height: 24px; border-radius: 50%; background: var(--accent-glow); color: var(--accent-light); font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
 .note h4 { font-size: 14.5px; font-weight: 600; color: var(--text); font-family: 'Noto Sans Telugu', 'Inter', sans-serif; }
 .note p { font-size: 13px; line-height: 1.55; color: var(--text-dim); max-width: 80ch; }
 .chips { grid-column: 2; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .chips .lbl { font-size: 9px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: .08em; margin: 0 2px 0 6px; }
 .chips .lbl:first-child { margin-left: 0; }
-.chip { font-family: 'Noto Sans Telugu', serif; font-size: 24px; line-height: 1.4; padding: 0 10px; background: var(--surface-up); border: 1px solid var(--accent); border-radius: 10px; color: var(--text); }
-.chip.usual { border-color: var(--border); color: var(--text-dim); }
+.chip { font-family: 'Noto Sans Telugu', serif; font-size: 24px; line-height: 1.4; padding: 0 10px; background: var(--accent-glow); border-radius: var(--radius); color: var(--text); }
+.chip.usual { background: var(--surface-up); color: var(--text-dim); }
 
 /* conjunct cards */
 .cjgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 10px; }
-.cj { display: grid; grid-template-columns: auto auto 1fr; gap: 4px 12px; align-items: center; padding: 10px 14px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
-.cj.rare { border-style: dashed; }
+.cj { display: grid; grid-template-columns: auto auto 1fr; gap: 4px 12px; align-items: center; padding: 10px 14px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--elev-1); }
+.cj.rare { background: rgba(255, 255, 255, .025); box-shadow: none; }      /* flat: sits back, like a "Soon" tile */
 .cj .full { font-family: 'Noto Sans Telugu', serif; font-weight: 700; font-size: 38px; line-height: 1.3; color: var(--accent-light); min-width: 44px; text-align: center; }
 .cj .arrow { color: var(--text-muted); font-size: 16px; }
 .cj .ex { font-family: 'Noto Sans Telugu', serif; font-size: 40px; line-height: 1.5; color: var(--text); }
