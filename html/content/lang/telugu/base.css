@@ -13,14 +13,15 @@
 /* ── Fonts ─────────────────────────────────────────────────
    Served from this folder (fonts/): no other site is asked for
    them. A browser fetches a file only when a page shows text in
-   that family, so the two faces that only the Lookalike Builder's
-   font picker offers cost nothing anywhere else.
+   that family, so a face nobody has chosen costs nothing.
 
    Inter              the interface: weights 400 to 700, one file
    Noto Sans          sounds (IPA and ISO): weights 400 and 500, one file
    Noto Sans Telugu   Telugu: 400 and 700, one file for both
-   Noto Serif Telugu  Lookalike Builder only: 400 and 600, one file for both
-   Tiro Telugu        Lookalike Builder only: 400
+   Noto Serif Telugu  a choice of Telugu font: 400 and 600, one file for both
+   Tiro Telugu        a choice of Telugu font: 400
+   Suranna            a choice of Telugu font, and a Signs & Conjuncts note
+                      on how other fonts draw ్ర: 400
 
    The files are built by tools/build-telugu-fonts.sh (at the top
    of the website repo), which says how to change one. A changed
@@ -34,6 +35,34 @@
 @font-face { font-family: 'Noto Serif Telugu'; font-style: normal; font-weight: 400;     font-display: swap; src: url('fonts/noto-serif-telugu-v1.woff2') format('woff2'); }
 @font-face { font-family: 'Noto Serif Telugu'; font-style: normal; font-weight: 600;     font-display: swap; src: url('fonts/noto-serif-telugu-v1.woff2') format('woff2'); }
 @font-face { font-family: 'Tiro Telugu';       font-style: normal; font-weight: 400;     font-display: swap; src: url('fonts/tiro-telugu-v1.woff2') format('woff2'); }
+@font-face { font-family: 'Suranna';           font-style: normal; font-weight: 400;     font-display: swap; src: url('fonts/suranna-v2.woff2') format('woff2'); }
+
+/* ── The Telugu font (Settings → Telugu font) ──────────────
+   Telugu text everywhere but the home page's title and tile icons
+   is set in var(--font-te). settings.js sets it on every page from
+   the choice made on the home page; Noto Sans Telugu, the font the
+   app was laid out in, is the default.
+
+   The other choices are the same files under names of their own
+   ('Telugu Text …'), made to stand in for Noto Sans Telugu:
+     unicode-range  only the Telugu letters come from them; any
+                    Latin, digits or dashes in the same text fall
+                    through to Noto Sans Telugu, as before
+     size-adjust    the letters as tall as Noto Sans Telugu's
+     …-override     its line height and baseline, so a game's card
+                    and a chart's rows sit the letters where they
+                    did. (These are of the adjusted size: Suranna's
+                    77.7% × 112% is Noto's 87%.)
+   The Lookalike Builder keeps its own font picker, with the
+   fonts at their own sizes ('Tiro Telugu', 'Noto Serif Telugu'). */
+@font-face { font-family: 'Telugu Text Serif';   font-style: normal; font-weight: 400 700; font-display: swap; src: url('fonts/noto-serif-telugu-v1.woff2') format('woff2');
+             unicode-range: U+0951-0952, U+0964-0965, U+0C00-0C7F, U+1CDA, U+1CF2, U+200C-200D, U+25CC; }
+@font-face { font-family: 'Telugu Text Tiro';    font-style: normal; font-weight: 400;     font-display: swap; src: url('fonts/tiro-telugu-v1.woff2') format('woff2');
+             unicode-range: U+0951-0952, U+0964-0965, U+0C00-0C7F, U+1CDA, U+1CF2, U+200C-200D, U+25CC;
+             ascent-override: 87%; descent-override: 48%; line-gap-override: 0%; }
+@font-face { font-family: 'Telugu Text Suranna'; font-style: normal; font-weight: 400;     font-display: swap; src: url('fonts/suranna-v2.woff2') format('woff2');
+             unicode-range: U+0951-0952, U+0964-0965, U+0C00-0C7F, U+1CDA, U+1CF2, U+200C-200D, U+25CC;
+             size-adjust: 112%; ascent-override: 77.7%; descent-override: 42.9%; line-gap-override: 0%; }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -53,6 +82,8 @@
    table rows), never a box around a thing.
 ───────────────────────────────────────────────────────── */
 :root {
+  --font-te:      'Noto Sans Telugu';        /* settings.js: 'Telugu Text Tiro', 'Noto Sans Telugu' … */
+
   --bg:           #0b0c18;
   --surface:      #15162b;
   --surface-up:   #1d1e38;

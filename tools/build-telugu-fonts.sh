@@ -5,7 +5,7 @@
 #     pip install fonttools brotli
 #     tools/build-telugu-fonts.sh
 #
-# What it does, for each of the five families the app uses:
+# What it does, for each of the six families the app uses:
 #   1. downloads the original font from Google's fonts repository, at one fixed commit;
 #   2. keeps only the weights the app asks for (and drops the axes it never uses);
 #   3. keeps only the characters the app can show, and saves the result as .woff2;
@@ -68,5 +68,7 @@ build noto-sans         notosans        'NotoSans%5Bwdth%2Cwght%5D.ttf'       "$
 build noto-sans-telugu  notosanstelugu  'NotoSansTelugu%5Bwdth%2Cwght%5D.ttf' "$TELUGU,$LATIN"   '*'   wdth=100 wght=400:700
 build noto-serif-telugu notoseriftelugu 'NotoSerifTelugu%5Bwght%5D.ttf'       "$TELUGU,$LATIN"   '*'   wght=400:600
 build tiro-telugu       tirotelugu      'TiroTelugu-Regular.ttf'              "$TELUGU,$LATIN"   '*'
+# Suranna went from the consonants only (v1) to all of Telugu (v2), for the Telugu font setting: V=2 for it alone
+V=2 build suranna       suranna         'Suranna-Regular.ttf'                 "$TELUGU"          '*'
 
 echo; ls -l "$OUT"

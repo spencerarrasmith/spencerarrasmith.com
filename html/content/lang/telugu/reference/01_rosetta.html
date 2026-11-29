@@ -7,8 +7,8 @@
 <link rel="stylesheet" href="../game.css">
 <link rel="stylesheet" href="../reference.css">
 <style>
-/* ── Rosetta Stone-specific. The scrolling page, sticky header, hint, tools row,
-      jump pills and tags are in reference.css; the header and colors in game.css / base.css ── */
+/* ── Rosetta Stone-specific. The scrolling page, hint, tools row,
+      jump pills and tags are in reference.css; the checkboxes and colors in game.css / base.css ── */
 
 /* search box in the tools row */
 .tools input[type=search] {
@@ -23,7 +23,7 @@
 
 /* sections */
 #list { display: grid; gap: 22px; }
-section.group { display: grid; gap: 10px; scroll-margin-top: 64px; }
+section.group { display: grid; gap: 10px; scroll-margin-top: 16px; }
 section.group h2 {
   font-size: 12px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .12em;
 }
@@ -41,7 +41,7 @@ section.group h2 span { color: var(--text-muted); font-weight: 500; letter-spaci
   height: 84px; border-radius: var(--radius);
   background: var(--surface-up);
 }
-.tile .g { font-family: 'Noto Sans Telugu', serif; font-weight: 700; font-size: 38px; line-height: 1.2; color: var(--text); margin-top: 6px; }
+.tile .g { font-family: var(--font-te), serif; font-weight: 700; font-size: 38px; line-height: 1.2; color: var(--text); margin-top: 6px; }
 .tile.wide .g { font-size: 30px; }
 .tile .cap { font-size: 9px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: .07em; }
 .body { flex: 1; min-width: 0; display: grid; gap: 7px; }
@@ -54,7 +54,7 @@ section.group h2 span { color: var(--text-muted); font-weight: 500; letter-spaci
 .snd small { font-family: 'Inter', sans-serif; font-size: 9px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: .07em; }
 .line { display: flex; flex-wrap: wrap; gap: 2px 8px; align-items: baseline; font-size: 13px; color: var(--text-dim); line-height: 1.45; }
 .line .lbl { flex: 0 0 52px; font-size: 9px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .08em; }
-.line .te { font-family: 'Noto Sans Telugu', 'Inter', sans-serif; font-size: 18px; color: var(--text); }
+.line .te { font-family: var(--font-te), 'Inter', sans-serif; font-size: 18px; color: var(--text); }
 .line .rom { font-family: 'Noto Sans', 'Inter', sans-serif; color: var(--text-muted); }
 .line .en { font-weight: 600; color: var(--text); font-size: 14px; }
 .line .what { color: var(--text-muted); font-size: 12px; }
@@ -64,13 +64,6 @@ section.group h2 span { color: var(--text-muted); font-weight: 500; letter-spaci
 </style>
 </head>
 <body>
-
-<header class="g-header">
-  <div class="g-header-top">
-    <span class="g-title">Rosetta Stone</span>
-    <div class="g-right"><div class="g-stats"><span id="count"></span></div></div>
-  </div>
-</header>
 
 <div class="wrap">
 
@@ -192,7 +185,6 @@ function filter() {
     if (ok) shown++;
   });
   document.querySelectorAll('section.group').forEach(s => { s.hidden = !s.querySelector('.entry:not([hidden])'); });
-  $('count').textContent = shown === total ? `${total} characters` : `${shown} of ${total} characters`;
   $('empty').hidden = shown > 0;
 }
 

@@ -7,16 +7,18 @@
 <link rel="stylesheet" href="../game.css">
 <link rel="stylesheet" href="../reference.css">
 <style>
-/* ── Signs & Conjuncts-specific. The scrolling page, sticky header, hint, tools row,
-      jump pills and tags are in reference.css; the header and colors in game.css / base.css ── */
+/* ── Signs & Conjuncts-specific. The scrolling page, hint, tools row,
+      jump pills and tags are in reference.css; the checkboxes and colors in game.css / base.css ── */
 
 .wrap { gap: 16px; }
-.hint { max-width: 74ch; }
-.te { font-family: 'Noto Sans Telugu', 'Inter', sans-serif; }
+/* what each chart shows: as wide as the chart under it */
+.lead { font-size: 13px; line-height: 1.55; color: var(--text-dim); }
+.lead b { color: var(--text); font-weight: 600; }
+.te { font-family: var(--font-te), 'Inter', sans-serif; }
 .te.bare { display: inline-block; padding: 0 .5em 0 .6em; }          /* a lone sign in running text must not attach to the letter before it */
 .note .te { font-size: 1.3em; line-height: 1.2; }
 
-section.part { display: grid; gap: 12px; scroll-margin-top: 64px; }
+section.part { display: grid; gap: 12px; scroll-margin-top: 16px; }
 section.part > h2 { font-size: 12px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .12em; }
 h3 { font-size: 12px; font-weight: 600; color: var(--text-dim); text-transform: uppercase; letter-spacing: .1em; margin-top: 6px; }
 
@@ -27,15 +29,15 @@ table.sg { border-collapse: separate; border-spacing: 0; width: 100%; }
 .sg th, .sg td { text-align: center; padding: 2px 4px; border-bottom: 1px solid var(--border); white-space: nowrap; }
 .sg tr:last-child td, .sg tr:last-child th { border-bottom: none; }
 .sg thead th { z-index: 2; background: var(--surface-up); padding: 6px 4px 5px; border-bottom: 1px solid var(--border); font-weight: 500; }
-@media (min-width: 1181px) { .sg thead th { position: sticky; top: var(--hdr, 0px); } }
-.sg thead th .mark { display: block; height: 34px; font-family: 'Noto Sans Telugu', serif; font-size: 22px; line-height: 34px; color: var(--text); }
+@media (min-width: 1181px) { .sg thead th { position: sticky; top: 0; } }
+.sg thead th .mark { display: block; height: 34px; font-family: var(--font-te), serif; font-size: 22px; line-height: 34px; color: var(--text); }
 .sg thead th small { display: block; font-family: 'Noto Sans', 'Inter', sans-serif; font-size: 10px; color: var(--text-muted); }
 .sg th.row, .sg td.row { position: sticky; left: 0; z-index: 1; background: var(--surface-up); border-right: 1px solid var(--border); padding: 2px 8px; }
 .sg thead th.row { z-index: 3; }
 @media (max-width: 1180px) { .sg thead th.row { position: sticky; left: 0; } }
-.sg th.row { font-family: 'Noto Sans Telugu', serif; font-size: 26px; font-weight: 700; color: var(--accent-light); }
+.sg th.row { font-family: var(--font-te), serif; font-size: 26px; font-weight: 700; color: var(--accent-light); }
 .sg th.row small { display: block; font-family: 'Noto Sans', 'Inter', sans-serif; font-size: 9px; font-weight: 400; color: var(--text-muted); }
-.sg td.c { font-family: 'Noto Sans Telugu', serif; font-size: 26px; line-height: 1.5; color: var(--text); position: relative; min-width: 54px; }
+.sg td.c { font-family: var(--font-te), serif; font-size: 26px; line-height: 1.5; color: var(--text); position: relative; min-width: 54px; }
 .sg td.c.n { background: var(--accent-glow); }
 .sg td.c sup { position: absolute; top: 1px; right: 3px; font-family: 'Inter', sans-serif; font-size: 9px; font-weight: 700; color: var(--accent-light); line-height: 1; }
 .sg tr.rare th.row { border-left: 2px dashed var(--accent); }
@@ -45,22 +47,39 @@ table.sg { border-collapse: separate; border-spacing: 0; width: 100%; }
 ol.notes { list-style: none; display: grid; gap: 10px; counter-reset: n; }
 .note { display: grid; grid-template-columns: 28px 1fr; gap: 4px 12px; padding: 12px 14px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--elev-1); }
 .note .num { grid-row: 1 / span 2; width: 24px; height: 24px; border-radius: 50%; background: var(--accent-glow); color: var(--accent-light); font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
-.note h4 { font-size: 14.5px; font-weight: 600; color: var(--text); font-family: 'Noto Sans Telugu', 'Inter', sans-serif; }
+.note h4 { font-size: 14.5px; font-weight: 600; color: var(--text); font-family: var(--font-te), 'Inter', sans-serif; }
 .note p { font-size: 13px; line-height: 1.55; color: var(--text-dim); max-width: 80ch; }
 .chips { grid-column: 2; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .chips .lbl { font-size: 9px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: .08em; margin: 0 2px 0 6px; }
 .chips .lbl:first-child { margin-left: 0; }
-.chip { font-family: 'Noto Sans Telugu', serif; font-size: 24px; line-height: 1.4; padding: 0 10px; background: var(--accent-glow); border-radius: var(--radius); color: var(--text); }
+.chip { font-family: var(--font-te), serif; font-size: 24px; line-height: 1.4; padding: 0 10px; background: var(--accent-glow); border-radius: var(--radius); color: var(--text); }
 .chip.usual { background: var(--surface-up); color: var(--text-dim); }
+.chip.other { font-size: 30px; line-height: 1.12; }      /* another font (SD.OTHER_FONT, set on the chip), drawn smaller than Noto Sans Telugu: a size up, the chip as tall */
+
+/* the first letter of every card's cluster: one button a consonant, in groups by where it is said */
+.hosts { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+.hosts .grp { display: flex; gap: 4px; }
+.hk {
+  min-width: 42px; height: 40px; padding: 0 6px; cursor: pointer;
+  font-family: var(--font-te), serif; font-size: 21px; line-height: 1;
+  color: var(--text-dim); background: var(--surface-up); border: 0; border-radius: var(--radius); box-shadow: var(--elev-1);
+  transition: background-color var(--quick) var(--ease), color var(--quick) var(--ease);
+}
+.hk:hover { background: var(--surface-hi); color: var(--accent-light); }
+.hk[aria-pressed="true"] { background: var(--accent); color: #0b0c18; }
+.hk.rare { background: rgba(255, 255, 255, .025); box-shadow: none; }      /* flat: sits back, like a rare card */
+.hk.rare[aria-pressed="true"] { background: var(--accent); }
+.hk:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 2px; }
 
 /* conjunct cards */
-.cjgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 10px; }
+.cjgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 175px), 1fr)); gap: 10px; }
 .cj { display: grid; grid-template-columns: auto auto 1fr; gap: 4px 12px; align-items: center; padding: 10px 14px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--elev-1); }
-.cj.rare { background: rgba(255, 255, 255, .025); box-shadow: none; }      /* flat: sits back, like a "Soon" tile */
-.cj .full { font-family: 'Noto Sans Telugu', serif; font-weight: 700; font-size: 38px; line-height: 1.3; color: var(--accent-light); min-width: 44px; text-align: center; }
+.cj.rare, .cj.unused { background: rgba(255, 255, 255, .025); box-shadow: none; }      /* flat: sits back, like a "Soon" tile */
+.cj .full { font-family: var(--font-te), serif; font-weight: 700; font-size: 38px; line-height: 1.3; color: var(--accent-light); min-width: 44px; text-align: center; }
 .cj .arrow { color: var(--text-muted); font-size: 16px; }
-.cj .ex { font-family: 'Noto Sans Telugu', serif; font-size: 40px; line-height: 1.5; color: var(--text); }
-.cj .ex small { font-family: 'Inter', sans-serif; font-size: 11px; color: var(--text-muted); margin-left: 8px; }
+.cj .ex { font-family: var(--font-te), serif; font-size: 40px; line-height: 1.5; color: var(--text); }
+.tag.alt { font-size: 11px; text-transform: none; letter-spacing: 0; font-weight: 500; color: var(--text-dim); }      /* a fused pair's ordinary form, in the tag row so the card keeps its height */
+.tag.alt .te { font-size: 16px; font-weight: 400; line-height: 1; color: var(--text); margin-left: 3px; }
 .cj .meta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .tag.ipa { font-family: 'Noto Sans', 'Inter', sans-serif; font-size: 12px; text-transform: none; letter-spacing: 0; font-weight: 400; color: var(--text-dim); }
 .cj sup { font-size: 10px; font-weight: 700; color: var(--accent-light); font-family: 'Inter', sans-serif; margin-left: 2px; }
@@ -68,24 +87,15 @@ ol.notes { list-style: none; display: grid; gap: 10px; counter-reset: n; }
 </head>
 <body>
 
-<header class="g-header">
-  <div class="g-header-top">
-    <span class="g-title">Signs &amp; Conjuncts</span>
-    <div class="g-right"><div class="g-stats"><span id="count"></span></div></div>
-  </div>
-</header>
-
 <div class="wrap">
-
-  <p class="hint">Two charts. <b>Vowel Signs</b> shows every consonant on its own and then with each sign, the way a Telugu chart is laid out. <b>Conjunct Forms</b> shows each consonant in full and as the <i>second</i> letter of a cluster. Gold numbers mark combinations that are not drawn the usual way; the notes explain each one. Shapes are as drawn in Noto Sans Telugu, the font this app uses, and handwriting or other fonts differ in detail.</p>
 
   <div class="tools">
     <label class="menu-opt" for="show-rare"><input type="checkbox" id="show-rare" checked> <span>Include rare and extra letters</span></label>
-    <nav class="jump" aria-label="Jump to"><a href="#sec-signs">Vowel Signs</a><a href="#sec-conjuncts">Conjunct Forms</a></nav>
   </div>
 
   <section class="part" id="sec-signs">
-    <h2>Vowel Signs</h2>
+    <h2>Vowel Diacritics</h2>
+    <p class="lead">Every consonant on its own and then with each vowel diacritic, laid out as a Telugu chart is. Gold numbers mark combinations that are not drawn the usual way; the notes explain each one. The notes describe the shapes of Noto Sans Telugu, the app's default font: other fonts (Settings, on the home page) and handwriting differ in detail.</p>
     <div class="chart"><table class="sg" id="chart"></table></div>
     <h3>Notes</h3>
     <ol class="notes" id="sign-notes"></ol>
@@ -93,7 +103,8 @@ ol.notes { list-style: none; display: grid; gap: 10px; counter-reset: n; }
 
   <section class="part" id="sec-conjuncts">
     <h2>Conjunct Forms</h2>
-    <p class="hint">Each card: the letter in full, then it as the second letter after <span class="te" id="host"></span>. <b>Below</b> forms are tucked under the first letter; <b>beside</b> forms are added after it, at the lower right.</p>
+    <p class="lead">Choose the first letter of the cluster. Each card then shows a letter in full, and as the second letter after <span class="te" id="host"></span>. Pairs that no Telugu word uses (none found in two large word lists) are dimmed and tagged <b>unused</b>: they can be typed and drawn, but you will not meet them in reading. ౘ and ౙ have no second-letter form at all (—).</p>
+    <div class="hosts" id="hosts" role="group" aria-label="First letter"></div>
     <div class="cjgrid" id="cjgrid"></div>
     <h3>Notes</h3>
     <ol class="notes" id="conj-notes"></ol>
@@ -156,47 +167,69 @@ function signNotesHTML() {
   }).join('');
 }
 
+/* The first letter of every cluster on the cards. Any consonant with a conjunct form can lead one. */
+const HOSTS = CONS.filter(l => !SD.NONE.includes(l.ch));
+let host = SD.HOST;
+
+function hostsHTML() {
+  const groups = [];
+  HOSTS.forEach(l => { const g = groups[groups.length - 1]; if (g && g.cat === l.cat) g.items.push(l); else groups.push({ cat: l.cat, items: [l] }); });
+  return groups.map(g => `<div class="grp">` + g.items.map(l =>
+    `<button type="button" class="hk${isRare(l) ? ' rare' : ''}" data-rare="${isRare(l) ? 1 : 0}" data-ch="${esc(l.ch)}" aria-pressed="${l.ch === host}" title="${esc(N.wrap(N.letter(l)))}">${esc(l.ch)}</button>`).join('') + `</div>`).join('');
+}
+
 function conjCardsHTML() {
   const noteOf = id => SD.conjNotes.findIndex(n => n.id === id) + 1;
+  const fused = SD.FUSED[host] || {};
+  const taSpecial = Object.values(SD.TA_WIDTH).some(s => s.includes(host));
   return CONS.map(l => {
-    const ex = SD.HOST + '్' + l.ch;
-    const below = SD.BELOW.includes(l.ch), none = SD.NONE.includes(l.ch);
-    const sup = l.ch === 'ష' ? [noteOf('kssa')] : l.ch === 'ర' ? [noteOf('ra')] : l.ch === 'త' ? [noteOf('ta')] : [];
-    const alt = SD.ALT[l.ch];
-    return `<div class="cj${isRare(l) ? ' rare' : ''}" data-rare="${isRare(l) ? 1 : 0}" data-ch="${esc(l.ch)}">
+    const ex = host + '్' + l.ch;
+    const none = SD.NONE.includes(l.ch);
+    const sup = fused[l.ch] ? [noteOf('kssa')] : l.ch === 'ర' ? [noteOf('ra')] : l.ch === 'త' && taSpecial ? [noteOf('ta')] : [];
+    const alt = fused[l.ch];
+    const unused = none || !SD.USED[host].includes(l.ch);                   // no Telugu word writes this pair (ౘ ౙ: none can)
+    return `<div class="cj${isRare(l) ? ' rare' : ''}${unused ? ' unused' : ''}" data-rare="${isRare(l) ? 1 : 0}" data-ch="${esc(l.ch)}">
       <span class="full">${esc(l.ch)}</span><span class="arrow" aria-hidden="true">→</span>
       ${none ? '<span class="ex none">—</span>'
-             : `<span class="ex">${esc(ex)}${alt ? `<small>then</small> ${esc(alt)}` : ''}${sup.length ? `<sup>${sup.join(',')}</sup>` : ''}</span>`}
-      <div class="meta"><span class="tag ipa">${esc(N.wrap(N.letter(l)))}</span><span class="tag">${none ? 'no conjunct form' : below ? 'below' : 'beside'}</span>${isRare(l) ? '<span class="tag flag">rare</span>' : ''}</div>
+             : `<span class="ex">${esc(ex)}${sup.length ? `<sup>${sup.join(',')}</sup>` : ''}</span>`}
+      <div class="meta"><span class="tag ipa">${esc(N.wrap(N.letter(l)))}</span>${alt ? `<span class="tag alt">usual<span class="te">${esc(alt)}</span></span>` : ''}${isRare(l) ? '<span class="tag flag">rare</span>' : ''}${unused ? '<span class="tag flag">unused</span>' : ''}</div>
     </div>`;
   }).join('');
 }
 
 function conjNotesHTML() {
   return SD.conjNotes.map((n, i) => {
-    const chips = n.examples.map(c => chip(c)).join('') + (n.usual.length ? `<span class="lbl">usual</span>` + n.usual.map(c => chip(c, true)).join('') : '');
+    const chips = n.examples.map(c => chip(c)).join('') + (n.usual.length ? `<span class="lbl">usual</span>` + n.usual.map(c => chip(c, true)).join('') : '') +
+      (n.other ? `<span class="lbl">${esc(SD.OTHER_FONT)}</span>` + n.other.map(c => `<span class="chip other" style="font-family: '${esc(SD.OTHER_FONT)}', serif">${esc(c)}</span>`).join('') : '');
     return `<li class="note"><span class="num">${i + 1}</span><h4>${teRuns(n.title)}</h4><p>${teRuns(n.text)}</p><div class="chips">${chips}</div></li>`;
   }).join('');
 }
 
-/* "Include rare and extra letters": hide dashed rows, cards, and the extra sign columns */
-function applyRare() {
-  const on = $('show-rare').checked;
-  document.querySelectorAll('[data-rare="1"]').forEach(el => { el.hidden = !on; });
-  const rows = document.querySelectorAll('#chart tbody tr:not([hidden])').length;
-  $('count').textContent = rows + ' letters';
+/* Pick the first letter: every card is drawn again after it */
+function setHost(ch) {
+  host = ch;
+  $('host').textContent = host;
+  document.querySelectorAll('#hosts .hk').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.ch === host)));
+  $('cjgrid').innerHTML = conjCardsHTML();
+  applyRare();
 }
 
-function stickyOffset() { document.documentElement.style.setProperty('--hdr', document.querySelector('.g-header').offsetHeight + 'px'); }
+/* "Include rare and extra letters": hide dashed rows, cards, the extra sign columns, and the rare first letters */
+function applyRare() {
+  const on = $('show-rare').checked;
+  if (!on && HOSTS.some(l => l.ch === host && isRare(l))) { setHost(SD.HOST); return; }   // the chosen first letter is going out of sight
+  document.querySelectorAll('[data-rare="1"]').forEach(el => { el.hidden = !on; });
+}
 
-$('host').textContent = SD.HOST;
+$('host').textContent = host;
+$('hosts').innerHTML = hostsHTML();
 $('chart').innerHTML = chartHTML();
 $('sign-notes').innerHTML = signNotesHTML();
 $('cjgrid').innerHTML = conjCardsHTML();
+$('hosts').addEventListener('click', e => { const b = e.target.closest('.hk'); if (b && b.dataset.ch !== host) setHost(b.dataset.ch); });
 $('conj-notes').innerHTML = conjNotesHTML();
 $('show-rare').addEventListener('change', applyRare);
-window.addEventListener('resize', stickyOffset);
-stickyOffset(); applyRare();
+applyRare();
 </script>
 </body>
 </html>

@@ -32,12 +32,23 @@
                   groupKeyboard     "Group keyboard phonetically"  'off'
                   highlightCorrect  "Highlight correct answer"     'on'
                   missedAgain       "Missed guesses reappear"      'on'
+     teluguFont the font Telugu is set in, everywhere but the home
+                page's title and tile icons
+                  'noto-sans'   (default) Noto Sans Telugu
+                  'noto-serif'  Noto Serif Telugu
+                  'tiro'        Tiro Telugu
+                  'suranna'     Suranna
+                Every page that loads this file sets var(--font-te)
+                (base.css) as it loads, and again on a change.
 
    API
      get(name)           → the current value (the default if
                            nothing valid is stored)
      set(name, value)    remember a value; unknown names and
                            values are refused (→ false)
+     fontFamily([value]) → the font-family list for the chosen
+                           Telugu font (what --font-te is set to),
+                           or for the one named
      label(name)         → the short name of the current value
                            ('IPA' / 'ISO')
      options(name)       → [{ value, label, hint, example }, …]
@@ -52,7 +63,7 @@
                            (signing out)
 
    STORED  { notation, syllables, groupKeyboard, highlightCorrect,
-           missedAgain, _t }. _t is when a choice was last made; a
+           missedAgain, teluguFont, _t }. _t is when a choice was last made; a
    store from before it was kept counts as older than any that has
    one, but newer than none at all.
 
@@ -102,6 +113,25 @@
         off: ['Off', 'Every card is shown once', ''],
       },
     },
+    // The font Telugu is set in. The example is what the Settings menu shows on each choice's button.
+    teluguFont: {
+      default: 'noto-sans',
+      options: {
+        'noto-sans':  ['Noto Sans Telugu',  'Even strokes: the font the app was laid out in', 'క్ర'],
+        'noto-serif': ['Noto Serif Telugu', 'Strokes that thicken and thin, as in print', 'క్ర'],
+        'tiro':       ['Tiro Telugu',       'A book face, drawn with a broad pen', 'క్ర'],
+        'suranna':    ['Suranna',           'A traditional print face: in క్ర, the ర is a hook that starts left of the క', 'క్ర'],
+      },
+    },
+  };
+
+  // teluguFont → the font-family list base.css's --font-te takes. The others are base.css's
+  // stand-ins for Noto Sans Telugu ('Telugu Text …'), with Noto Sans Telugu after them for Latin.
+  const FONT_FAMILY = {
+    'noto-sans':  "'Noto Sans Telugu'",
+    'noto-serif': "'Telugu Text Serif', 'Noto Sans Telugu'",
+    'tiro':       "'Telugu Text Tiro', 'Noto Sans Telugu'",
+    'suranna':    "'Telugu Text Suranna', 'Noto Sans Telugu'",
   };
 
   let memory = null;                // fallback when localStorage is unavailable
@@ -148,6 +178,7 @@
       save(s);
       return true;
     },
+    fontFamily(value) { return FONT_FAMILY[valid('teluguFont', value) ? value : api.get('teluguFont')]; },
     label(name) {
       return SETTINGS[name] ? SETTINGS[name].options[api.get(name)][0] : '';
     },
@@ -172,5 +203,13 @@
   };
 
   root.TeluguSettings = api;
+
+  // Set the page's Telugu font now (this file loads before the page draws), and again on a change
+  // (here, or the home page's menu while this page is open in it, or another tab)
+  if (root.document && root.document.documentElement) {
+    const applyFont = () => root.document.documentElement.style.setProperty('--font-te', api.fontFamily());
+    applyFont();
+    api.onChange(applyFont);
+  }
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -7,15 +7,15 @@
 <link rel="stylesheet" href="../game.css">
 <link rel="stylesheet" href="../reference.css">
 <style>
-/* ── Sound Charts-specific. The scrolling page, sticky header, hint, tools row,
-      jump pills and tags are in reference.css; the header and colors in game.css / base.css ── */
+/* ── Sound Charts-specific. The scrolling page, hint, tools row,
+      jump pills and tags are in reference.css; the checkboxes and colors in game.css / base.css ── */
 
 .wrap { gap: 16px; max-width: 1440px; }      /* wider than the other reference pages: the consonant grid has twelve columns */
 .hint { max-width: 78ch; }
-.te  { font-family: 'Noto Sans Telugu', 'Inter', sans-serif; }
+.te  { font-family: var(--font-te), 'Inter', sans-serif; }
 .snd { font-family: 'Noto Sans', 'Inter', sans-serif; }
 
-section.part { display: grid; gap: 12px; scroll-margin-top: 64px; }
+section.part { display: grid; gap: 12px; scroll-margin-top: 16px; }
 section.part > h2 { font-size: 12px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .12em; }
 h3 { font-size: 12px; font-weight: 600; color: var(--text-dim); text-transform: uppercase; letter-spacing: .1em; margin-top: 6px; }
 
@@ -41,7 +41,7 @@ h3 { font-size: 12px; font-weight: 600; color: var(--text-dim); text-transform: 
 .vc .grid   { stroke: var(--border); stroke-width: 1.5; }
 .vc text    { font-family: 'Noto Sans', 'Inter', sans-serif; font-size: 13px; fill: var(--text-dim); }
 .vc .axis   { font-family: 'Inter', sans-serif; font-size: 10px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; fill: var(--text-muted); }
-.vc .t-te   { font-family: 'Noto Sans Telugu', sans-serif; font-size: 22px; font-weight: 700; fill: var(--accent-light); }
+.vc .t-te   { font-family: var(--font-te), sans-serif; font-size: 22px; font-weight: 700; fill: var(--accent-light); }
 .vc .t-snd  { fill: var(--text); }
 .vc .t-kw   { fill: var(--text-muted); }
 .vc .t-b    { fill: var(--text); font-weight: 600; }
@@ -77,19 +77,12 @@ table.cons { border-collapse: separate; border-spacing: 0; width: 100%; }
 ol.notes { list-style: none; display: grid; gap: 10px; }
 .note { display: grid; grid-template-columns: 28px 1fr; gap: 4px 12px; padding: 12px 14px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--elev-1); }
 .note .num { grid-row: 1 / span 2; width: 24px; height: 24px; border-radius: 50%; background: var(--accent-glow); color: var(--accent-light); font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
-.note h4 { font-size: 14.5px; font-weight: 600; color: var(--text); font-family: 'Noto Sans Telugu', 'Inter', sans-serif; }
+.note h4 { font-size: 14.5px; font-weight: 600; color: var(--text); font-family: var(--font-te), 'Inter', sans-serif; }
 .note p { font-size: 13px; line-height: 1.55; color: var(--text-dim); max-width: 80ch; }
 .note .te { font-size: 1.3em; line-height: 1.2; }
 </style>
 </head>
 <body>
-
-<header class="g-header">
-  <div class="g-header-top">
-    <span class="g-title">Sound Charts</span>
-    <div class="g-right"><div class="g-stats"><span id="count"></span></div></div>
-  </div>
-</header>
 
 <div class="wrap">
 
@@ -275,19 +268,11 @@ function legendHTML() {
 const notesHTML = () => SD.NOTES.map((n, i) =>
   `<li class="note" data-id="${esc(n.id)}"><span class="num">${i + 1}</span><h4>${teRuns(n.title)}</h4><p>${teRuns(n.text)}</p></li>`).join('');
 
-// How many sounds the two languages share, and how many each has alone (what is drawn right now)
-function countText() {
-  const kinds = [...document.querySelectorAll('#cons .ph, #vowel-chart .spot')].map(e => e.classList.contains('both') ? 'both' : e.classList.contains('te') ? 'te' : 'en');
-  const n = k => kinds.filter(x => x === k).length;
-  return `${n('both')} shared · ${n('te')} Telugu only · ${n('en')} English only`;
-}
-
 function render() {
   $('vowel-chart').innerHTML = vowelChartSVG();
   $('vowel-rows').innerHTML  = vowelRowsHTML();
   $('cons').innerHTML        = consonantsHTML();
   $('cons-rows').innerHTML   = consonantRowsHTML();
-  $('count').textContent     = countText();
 }
 
 $('accent').textContent = SD.ENGLISH;

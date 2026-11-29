@@ -29,7 +29,7 @@
   flex: 1 1 0; min-width: 0; height: var(--kh); min-height: var(--kh); max-height: var(--kh);
   box-sizing: border-box; contain: size; padding: 0;
   display: flex; align-items: center; justify-content: center;
-  font-family: 'Noto Sans Telugu', 'Noto Sans', sans-serif; font-size: 21px; line-height: 1;
+  font-family: var(--font-te), 'Noto Sans', sans-serif; font-size: 21px; line-height: 1;
   color: var(--text); background: var(--surface-up); border: 0; border-radius: var(--radius); box-shadow: var(--elev-1);
   cursor: pointer; white-space: nowrap; overflow: hidden;
   -webkit-tap-highlight-color: transparent;
@@ -47,7 +47,7 @@
 .tkb-bottom .tkb-key { flex-grow: 1; }
 .tkb-bottom .tkb-num, .tkb-bottom .tkb-abc, .tkb-bottom .tkb-enter { flex-grow: 1.5; }
 .tkb-space { flex-grow: 5 !important; font-weight: 400; color: var(--text-muted); }
-.tkb-space, .tkb-num, .tkb-abc { font-family: 'Noto Sans Telugu', 'Noto Sans', sans-serif; }   /* their labels are Telugu (తెలుగు, ౧౨౩, అఆ) */
+.tkb-space, .tkb-num, .tkb-abc { font-family: var(--font-te), 'Noto Sans', sans-serif; }   /* their labels are Telugu (తెలుగు, ౧౨౩, అఆ) */
 .tkb-enter { font-size: 18px; color: var(--bg); background: var(--accent); }
 .tkb-back  { font-size: 18px; }
 
@@ -55,7 +55,7 @@
 .tkb-preview {
   position: absolute; z-index: 3; transform: translate(-50%, calc(-100% - 6px));
   min-width: 52px; padding: 8px 10px; text-align: center; pointer-events: none;
-  font-family: 'Noto Sans Telugu', 'Noto Sans', sans-serif; font-size: 32px; line-height: 1.1;
+  font-family: var(--font-te), 'Noto Sans', sans-serif; font-size: 32px; line-height: 1.1;
   color: var(--text); background: var(--surface-hi); border-radius: var(--radius);
   box-shadow: var(--elev-8);
 }
@@ -71,7 +71,7 @@
 }
 .tkb-choice {
   height: 48px; padding: 0 8px;
-  font-family: 'Noto Sans Telugu', 'Noto Sans', sans-serif; font-size: 23px; line-height: 1;
+  font-family: var(--font-te), 'Noto Sans', sans-serif; font-size: 23px; line-height: 1;
   color: var(--text); background: transparent; border: 0; border-radius: var(--radius);
   cursor: pointer; -webkit-tap-highlight-color: transparent;
 }

@@ -277,7 +277,7 @@
 }
 
 .tel-char {
-  font-family: 'Noto Sans Telugu', serif;
+  font-family: var(--font-te), serif;
   font-size: 5.6rem;           /* a game sets its own: syllables and clusters run wider */
   font-weight: 700;
   color: var(--text);
@@ -305,7 +305,7 @@
   font-weight: 500;
   letter-spacing: .01em;
 }
-.feedback.te  { font-family: 'Noto Sans Telugu', 'Inter', sans-serif; font-size: 16px; }
+.feedback.te  { font-family: var(--font-te), 'Inter', sans-serif; font-size: 16px; }
 .feedback.ok  { color: var(--success); }
 .feedback.err { color: var(--error); }
 
@@ -364,7 +364,7 @@
 
 /* Telugu-faced keys */
 .kb-btn.te {
-  font-family: 'Noto Sans Telugu', 'Noto Sans', sans-serif;
+  font-family: var(--font-te), 'Noto Sans', sans-serif;
   font-size: 22px;
   line-height: 1.35;
   padding: 4px 13px;
@@ -420,12 +420,12 @@
    . 1, ⏎ 1½). Keys the game does not use (the vowels in Conjuncts, the digits, ⌫, space …) are drawn
    dimmed and do nothing; ౧౨౩ / అఆ turns the page. */
 .gkb .gkb-fn { display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 600; color: var(--text-dim); background: var(--surface); }
-.gkb .gkb-flip { font-family: 'Noto Sans Telugu', 'Noto Sans', sans-serif; }
+.gkb .gkb-flip { font-family: var(--font-te), 'Noto Sans', sans-serif; }
 .gkb .gkb-flip:disabled { opacity: .35; cursor: default; }
 .gkb .gkb-off { opacity: .3; cursor: default; pointer-events: none; display: flex; align-items: center; justify-content: center; }
 .gkb .gkb-off.vk { color: var(--accent-light); }
-.gkb .kb-btn.gkb-off.te { font-family: 'Noto Sans Telugu', 'Noto Sans', sans-serif; font-size: 21px; line-height: 1; }
-.gkb .gkb-space { font-family: 'Noto Sans Telugu', 'Noto Sans', sans-serif; font-weight: 400; color: var(--text-muted); }
+.gkb .kb-btn.gkb-off.te { font-family: var(--font-te), 'Noto Sans', sans-serif; font-size: 21px; line-height: 1; }
+.gkb .gkb-space { font-family: var(--font-te), 'Noto Sans', sans-serif; font-weight: 400; color: var(--text-muted); }
 .gkb .gkb-enter { font-size: 18px; color: var(--bg); background: var(--accent); }
 .gkb .gkb-back { font-size: 18px; }
 .gkb button.gkb-back:disabled { opacity: .3; cursor: default; pointer-events: none; }      /* nothing to take back yet */
@@ -494,7 +494,7 @@ button.slot.filled:hover { background: var(--surface-hi); }
 }
 
 .slot-val { line-height: 1; }
-.slot-val.te { font-family: 'Noto Sans Telugu', 'Noto Sans', sans-serif; font-size: 20px; font-weight: 700; line-height: 1; }
+.slot-val.te { font-family: var(--font-te), 'Noto Sans', sans-serif; font-size: 20px; font-weight: 700; line-height: 1; }
 
 .slot.filled { border-color: var(--accent); }
 .slot.filled .slot-val { color: var(--accent-light); }

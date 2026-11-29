@@ -1,25 +1,29 @@
 /* ═════════════════════════════════════════════════════════
    reference.css — what the Resources pages share on top of
-   game.css: a page that scrolls under a sticky header, the
-   hint line, the tools row with its "jump to" pills, and the
-   small tags.
+   game.css: a page that scrolls, the hint line, the tools row
+   with its "jump to" pills, and the small tags. The Resources
+   pages have no header bar of their own (the app's bar above
+   them names the page); profile.html, which also uses this
+   file, keeps its header, sticky at the top.
 
-   Link it AFTER game.css (the header, the ⋮-menu checkbox and
-   the colors come from there and from base.css):
+   Link it AFTER game.css (the checkboxes and the colors come
+   from there and from base.css):
      <link rel="stylesheet" href="../game.css">
      <link rel="stylesheet" href="../reference.css">
 
-   Used by reference/01_rosetta.html and reference/02_signs-conjuncts.html.
+   Used by reference/01_rosetta.html, 02_signs-conjuncts.html,
+   03_sound-charts.html, 04_bookish.html, and profile.html.
    Each page keeps only its own layout in a <style> block.
 ═════════════════════════════════════════════════════════ */
 
-/* ── Scrolling page, sticky header ─────────────────────── */
+/* ── Scrolling page (and Profile's sticky header) ──────── */
 /* base.css fixes the height for the games; these pages scroll. The window does the scrolling,
-   not <body>: a sticky header only stays in view against the thing that actually scrolls. */
+   not <body>: a sticky header (or a chart's sticky header row) only stays in view against the
+   thing that actually scrolls. */
 html { height: auto; overflow: auto; }
 body { height: auto; overflow: visible; }
 body { min-height: 100vh; min-height: 100dvh; }
-.g-header { position: sticky; top: 0; z-index: 5; }   /* the title and count stay in view */
+.g-header { position: sticky; top: 0; z-index: 5; }   /* Profile: the title and count stay in view */
 .g-header-top { margin-bottom: 0; }
 
 .wrap { max-width: 1180px; margin: 0 auto; padding: 16px 24px calc(48px + var(--safe-bottom)); display: grid; gap: 14px; }

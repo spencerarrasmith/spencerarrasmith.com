@@ -7,7 +7,7 @@
 ═════════════════════════════════════════════════════════ */
 @import url('base.css');   /* fonts, reset, color tokens, page defaults — shared with game.css */
 
-.te { font-family: 'Noto Sans Telugu', 'Inter', sans-serif; }
+.te { font-family: var(--font-te), 'Inter', sans-serif; }
 
 /* ── Page frame: header · scrolling body · footer ──────── */
 .shell {
@@ -21,7 +21,7 @@
 .shell-head { flex-shrink: 0; padding: 22px 20px 0; }
 .eyebrow    { font-size: 11px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .12em; }
 .shell-head h1 { font-size: 24px; line-height: 1.2; margin-top: 6px; }
-.te-title   { font-family: 'Noto Sans Telugu', 'Inter', sans-serif; font-size: 17px; color: var(--text-dim); margin-top: 3px; }
+.te-title   { font-family: var(--font-te), 'Inter', sans-serif; font-size: 17px; color: var(--text-dim); margin-top: 3px; }
 .title-row  { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 
 .pill {
@@ -88,7 +88,7 @@ tr:last-child td { border-bottom: none; }
 
 .examples { display: grid; gap: 8px; }
 .example  { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; padding: 11px 14px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--elev-1); }
-.example .te-big { font-family: 'Noto Sans Telugu', 'Inter', sans-serif; font-size: 22px; color: var(--text); }
+.example .te-big { font-family: var(--font-te), 'Inter', sans-serif; font-size: 22px; color: var(--text); }
 .example .en     { font-size: 14px; color: var(--text-dim); }
 .example .ipa    { font-size: 13px; color: var(--text-muted); }
 
@@ -98,9 +98,9 @@ tr:last-child td { border-bottom: none; }
   padding: 26px 20px; text-align: center; min-height: 230px;
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
 }
-.fc .prompt { font-family: 'Noto Sans Telugu', 'Inter', sans-serif; font-size: 4.6rem; line-height: 1.2; color: var(--text); }
+.fc .prompt { font-family: var(--font-te), 'Inter', sans-serif; font-size: 4.6rem; line-height: 1.2; color: var(--text); }
 .fc .prompt.long { font-size: 3.2rem; }
-.fc .answer { font-family: 'Inter', 'Noto Sans Telugu', system-ui, sans-serif; font-size: 22px; font-weight: 600; color: var(--accent-light); }
+.fc .answer { font-family: 'Inter', var(--font-te), system-ui, sans-serif; font-size: 22px; font-weight: 600; color: var(--accent-light); }
 .fc .answer-note { font-size: 13px; color: var(--text-muted); }
 .fc .cat { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--text-muted); }
 .fc-actions { display: flex; justify-content: center; gap: 12px; margin-top: 16px; }

@@ -193,6 +193,9 @@ document.getElementById('sections').addEventListener('click', e => {
                  what they make with what came before (కా, క్శ).
                  On unless turned off; the Telugu Keyboard page
                  has the same checkbox.
+     Telugu font the font Telugu is set in, on every page but this
+                 one's title and tiles: four buttons, each showing
+                 క్ర in its font (the ్ర is where fonts differ most).
      Games       "Group keyboard phonetically", "Highlight correct
                  answer", "Missed guesses reappear": what each
                  game's popup starts those checkboxes at (a game
@@ -208,6 +211,17 @@ const GAME_PREFS = [
   ['highlightCorrect', 'Highlight correct answer'],
   ['missedAgain',      'Missed guesses reappear'],
 ];
+// Telugu font: a button per font, showing క్ర in it; the chosen one named under them
+function fontPref() {
+  const now = Settings.get('teluguFont'), opts = Settings.options('teluguFont'), pick = opts.find(o => o.value === now);
+  return `<div class="pref" role="radiogroup" aria-label="Telugu font">
+      <span class="pref-label">Telugu font</span>
+      <span class="seg seg-font">${opts.map(o => `<button type="button" class="seg-opt font-opt${o.value === now ? ' on' : ''}" role="radio"
+        aria-checked="${o.value === now}" aria-label="${esc(o.label)}" data-setting="teluguFont" data-value="${esc(o.value)}" title="${esc(o.label)}: ${esc(o.hint)}"
+        style="font-family: ${esc(Settings.fontFamily(o.value))}, sans-serif">${esc(o.example)}</button>`).join('')}</span>
+      <span class="pref-eg"><b>${esc(pick.label)}</b>: ${esc(pick.hint).replace(/[\u0C00-\u0C7F]+/g, m => `<span class="te">${m}</span>`)}</span>
+    </div>`;
+}
 function renderPrefs() {
   const box = document.getElementById('prefs');
   if (!Settings) { box.hidden = true; return; }
@@ -217,9 +231,10 @@ function renderPrefs() {
     <div class="pref" role="radiogroup" aria-label="How sounds are written">
       <span class="pref-label">Sounds as</span>
       <span class="seg">${opts.map(o => `<button type="button" class="seg-opt${o.value === now ? ' on' : ''}" role="radio"
-        aria-checked="${o.value === now}" data-value="${esc(o.value)}" title="${esc(o.hint)}">${esc(o.label)}</button>`).join('')}</span>
+        aria-checked="${o.value === now}" data-setting="notation" data-value="${esc(o.value)}" title="${esc(o.hint)}">${esc(o.label)}</button>`).join('')}</span>
       <span class="pref-eg" id="pref-eg"><span class="te">క</span> is written <b>${esc(opts.find(o => o.value === now).example)}</b></span>
     </div>
+    ${fontPref()}
     <div class="pref">
       <span class="pref-label">Keyboard</span>
       <label class="pref-check"><input type="checkbox" id="pref-syl"${Settings.get('syllables') === 'on' ? ' checked' : ''}> Shows syllables</label>
@@ -235,7 +250,7 @@ function renderPrefs() {
 }
 document.getElementById('prefs').addEventListener('click', e => {
   const b = e.target.closest('.seg-opt');
-  if (b && Settings.set('notation', b.dataset.value)) renderPrefs();
+  if (b && Settings.set(b.dataset.setting, b.dataset.value)) renderPrefs();
 });
 document.getElementById('prefs').addEventListener('change', e => {
   if (e.target.id === 'pref-syl') Settings.set('syllables', e.target.checked ? 'on' : 'off');
