@@ -97,7 +97,8 @@
        onBack   fn(): makes ⌫ (both pages) a key of the game's, to take
                 back the last pick. It is dimmed and does nothing until
                 the game turns it on with back(true). Without onBack,
-                ⌫ is dimmed for good. (Grouped, there is no ⌫.)
+                ⌫ is dimmed for good. Grouped, it is a group of its own,
+                last, with no label.
        grouped  false (default): the Telugu keyboard, both pages.
                 true: one labeled group per `group`, in `groups` order
                 (default: the order the keys first name them), keys
@@ -452,6 +453,20 @@
       return b;
     };
     const line = cls => { const r = doc.createElement('div'); r.className = 'kb-row' + (cls ? ' ' + cls : ''); return r; };
+    // The game's own ⌫ (with onBack): takes back the last pick; off until the game turns it on
+    const backs = [];
+    const backButton = () => {
+      const d = doc.createElement('button');
+      d.type = 'button';
+      d.className = 'kb-btn gkb-fn gkb-back';
+      d.textContent = LABEL.BACK;
+      d.setAttribute('aria-label', 'Take back the last pick');
+      d.disabled = true;
+      d.addEventListener('click', () => o.onBack());
+      backs.push(d);
+      return d;
+    };
+    const back = on => backs.forEach(d => { d.disabled = !on; });
 
     if (o.grouped) {
       const order = o.groups ? o.groups.slice() : [];
@@ -471,9 +486,21 @@
         g.append(lbl, row);
         el.appendChild(g);
       });
+      if (o.onBack) {                                               // ⌫, last, in a group of its own
+        const g = doc.createElement('div');
+        g.className = 'kb-group kb-group-back';
+        g.style.setProperty('--k', 1);
+        const lbl = doc.createElement('div');
+        lbl.className = 'kb-label';
+        lbl.innerHTML = '&nbsp;';                                   // a label's height, so ⌫ lines up with the keys
+        const row = line('gkb-wrap');
+        row.appendChild(backButton());
+        g.append(lbl, row);
+        el.appendChild(g);
+      }
       container.appendChild(el);
       el.__gkb = { reveal() {} };
-      return { el, buttons, reveal() {}, relabel, back() {} };
+      return { el, buttons, reveal() {}, relabel, back };
     }
 
     // The Telugu keyboard, both pages, every place filled: the game's key, or a dimmed one
@@ -492,7 +519,7 @@
     const fill = ch => (o.faces === 'sound' && soundOf(ch)) || bare(ch);
     const pages = doc.createElement('div');
     pages.className = 'gkb-pages';
-    const flips = [], backs = [];
+    const flips = [];
     let page1, page2;
     const drawPage = (rows, isFirst) => {
       const page = doc.createElement('div');
@@ -511,17 +538,7 @@
             flips.push(f);
             return ln.appendChild(f);
           }
-          if (ch === 'BACK' && o.onBack) {                      // the game's own ⌫: takes back the last pick
-            const d = doc.createElement('button');
-            d.type = 'button';
-            d.className = 'kb-btn gkb-fn gkb-back';
-            d.textContent = LABEL.BACK;
-            d.setAttribute('aria-label', 'Take back the last pick');
-            d.disabled = true;
-            d.addEventListener('click', () => o.onBack());
-            backs.push(d);
-            return ln.appendChild(d);
-          }
+          if (ch === 'BACK' && o.onBack) return ln.appendChild(backButton());   // the game's own ⌫
           const k = (!isFirst && extraAt.get(ch)) || at.get(ch);
           if (k && !k.hidden) return ln.appendChild(keyButton(k));
           ln.appendChild(off(LABEL[ch] ? ch : null, k ? k.label : fill(ch), ch));
@@ -549,7 +566,6 @@
     const reveal = b => { const p = b && b.closest('.gkb-page'); if (p && !p.classList.contains('on')) show(p); };
     el.__gkb = { reveal };
     container.appendChild(el);
-    const back = on => backs.forEach(d => { d.disabled = !on; });
     return { el, buttons, reveal, relabel, back };
   }
   const reveal = b => { const g = b && b.closest && b.closest('.gkb'); if (g && g.__gkb) g.__gkb.reveal(b); };
