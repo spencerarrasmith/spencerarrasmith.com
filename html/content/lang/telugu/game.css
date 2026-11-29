@@ -608,9 +608,22 @@ button.slot.filled:hover { background: var(--surface-hi); }
 /* Under the result: Home (quiet, on the left), then Play Again */
 .c-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 .retry-btn.c-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   background: transparent;
   color: var(--accent-light);
   box-shadow: none;
+}
+/* The app's mark (telusu.svg), left of "Home", in the button's color: the drawing is used as a mask over
+   that color, so it follows the text (the file itself is white, for the logo on Home's accent square) */
+.c-home-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  background-color: currentColor;
+  -webkit-mask: url(telusu.svg) center / contain no-repeat;
+          mask: url(telusu.svg) center / contain no-repeat;
 }
 .retry-btn.c-home:hover { background: var(--accent-glow); filter: none; box-shadow: none; }
 

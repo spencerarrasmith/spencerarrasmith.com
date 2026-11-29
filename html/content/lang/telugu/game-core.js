@@ -145,7 +145,7 @@
       </div>
     </div>
     <div class="c-actions">
-      <button class="retry-btn c-home" id="home-btn" type="button">Home</button>
+      <button class="retry-btn c-home" id="home-btn" type="button"><span class="c-home-icon" aria-hidden="true"></span>Home</button>
       <button class="retry-btn" id="retry-btn" type="button">Play Again</button>
     </div>`;
 
