@@ -378,6 +378,22 @@ const app   = document.getElementById('app');
 const frame = document.getElementById('app-frame');
 const ALL   = TeluguUnits.all;         // every tile (units.js rejects duplicate ids)
 
+/* Load a page into the frame (or empty it, src null) without adding a step to the browser's
+   history. Changing an iframe's src in place is a navigation inside the frame, and the browser
+   records it: Back would first undo that (leaving the frame on the page before) and only a second
+   Back would reach home. So the frame is taken out of the page and put back: put back, it starts
+   afresh, and its first page replaces the blank one it starts with rather than adding a step.
+   Back then undoes just the change of address (#/…), one step to home. Emptying it the same
+   way also stops the page that was open (a game's timers, its listeners) rather than keeping it
+   running out of sight. */
+function load(src, title) {
+  const parent = frame.parentNode, next = frame.nextSibling;
+  frame.remove();
+  if (src) { frame.src = src; frame.title = title; frame.dataset.src = src; }
+  else { frame.removeAttribute('src'); delete frame.dataset.src; }
+  parent.insertBefore(frame, next);
+}
+
 function route() {
   const id   = location.hash.replace(/^#\/?/, '');
   const tile = ALL.find(t => t.id === id && t.src) || PAGES.find(p => p.id === id);
@@ -387,18 +403,13 @@ function route() {
     app.hidden  = false;
     document.getElementById('app-title').textContent = tile.title;
     document.title = tile.title + ' · Telugu Suite';
-    if (frame.dataset.src !== tile.src) {
-      frame.src = tile.src;
-      frame.title = tile.title;
-      frame.dataset.src = tile.src;
-    }
+    if (frame.dataset.src !== tile.src) load(tile.src, tile.title);
   } else {
     app.hidden  = true;
     home.hidden = false;
     renderHome();                          // pick up what is waiting in Review from the game just played
     document.title = 'Telugu Suite';
-    frame.removeAttribute('src');          // leaving resets the sub-app
-    delete frame.dataset.src;
+    if (frame.dataset.src) load(null);    // leaving resets the sub-app
   }
 }
 
