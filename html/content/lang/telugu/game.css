@@ -720,6 +720,8 @@ button.slot.filled:hover { background: var(--surface-hi); }
 .setup-opt:hover { background: none; }
 .setup-opt:focus-within { outline: 1px solid var(--accent); outline-offset: 0; }
 .setup-opt input[type=checkbox] { margin-right: 14px; }     /* centered under the 44px button */
+.setup-head { padding: 10px 8px 2px; }                        /* a heading over a game's boxes ({ heading } in game-setup.js) */
+.setup-head:first-child { padding-top: 4px; }
 
 /* ── 9. Phone layout ───────────────────────────────────── */
 @media (max-width: 520px) {

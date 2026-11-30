@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Cases &amp; Declension</title>
+<link rel="stylesheet" href="../game.css">
+<link rel="stylesheet" href="../reference.css">
+<style>
+/* ── Cases & Declension-specific. The scrolling page, hint, tools row and jump
+      pills are in reference.css; the colors in game.css / base.css ── */
+.wrap { gap: 16px; }
+.hint { max-width: 76ch; }
+.te { font-family: var(--font-te), 'Noto Sans', sans-serif; }
+section.part { display: grid; gap: 12px; scroll-margin-top: 16px; }
+section.part > h2 { font-size: 12px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .12em; }
+
+/* How it works: three short cards */
+.basics { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 10px; }
+.basic { display: grid; gap: 6px; align-content: start; padding: 12px 14px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--elev-1); }
+.basic h3 { font-size: 14px; font-weight: 600; color: var(--text); }
+.basic p { font-size: 13px; line-height: 1.55; color: var(--text-dim); }
+.basic .te { font-size: 15px; color: var(--text); }
+
+/* One card per case */
+.cases { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); gap: 10px; }
+.cs { display: grid; gap: 10px; align-content: start; padding: 14px 16px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--elev-1); scroll-margin-top: 16px; }
+.cs-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.cs-n { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+.cs h3 { font-size: 16px; font-weight: 600; color: var(--text); }
+.cs-aka { font-size: 12px; color: var(--text-muted); }
+.cs-mark { margin-left: auto; font-family: var(--font-te), 'Noto Sans', sans-serif; font-size: 17px; color: var(--accent-light); }
+.cs-mark.words { font-family: 'Inter', system-ui, sans-serif; font-size: 12px; font-weight: 500; }   /* "no ending" and the like */
+.cs-what { font-size: 13.5px; line-height: 1.55; color: var(--text-dim); }
+.cs-note { font-size: 12.5px; line-height: 1.55; color: var(--text-muted); }
+.cs-note .te { font-size: 14px; color: var(--text-dim); }
+
+/* An example: the English sentence, then the Telugu word by word (Telugu, sound, meaning) */
+.ex { display: grid; gap: 6px; padding: 10px 12px; background: var(--surface-up); border-radius: var(--radius); }
+.ex-en { font-size: 13.5px; color: var(--text); }
+.ex-en b { color: var(--accent-light); font-weight: 600; }
+.il { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.il .w { display: grid; justify-items: start; gap: 1px; }
+.il .t { font-family: var(--font-te), 'Noto Sans', sans-serif; font-size: 21px; line-height: 1.45; color: var(--text); }
+.il .s { font-size: 12px; color: var(--text-dim); }
+.il .g { font-size: 11.5px; color: var(--text-muted); font-style: italic; }
+.il .w.hl .t, .il .w.hl .s { color: var(--accent-light); }
+
+/* The declension table: a row per case, a column per word; it scrolls sideways on a phone,
+   the case names pinned at the left */
+.dt-wrap { overflow-x: auto; background: var(--surface); border-radius: var(--radius); box-shadow: var(--elev-1); }
+.dt { border-collapse: collapse; width: 100%; min-width: 760px; }
+.dt th, .dt td { padding: 8px 10px; text-align: center; white-space: nowrap; }
+.dt thead th { font-family: var(--font-te), 'Noto Sans', sans-serif; font-size: 17px; font-weight: 700; color: var(--accent-light); border-bottom: 1px solid var(--border); }
+.dt thead th small { display: block; font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; font-weight: 500; color: var(--text-muted); }
+.dt tbody th { position: sticky; left: 0; background: var(--surface); text-align: left; font-size: 12px; font-weight: 600; color: var(--text-dim); }
+.dt tbody th small { display: block; font-size: 10.5px; font-weight: 400; color: var(--text-muted); }
+.dt td { font-family: var(--font-te), 'Noto Sans', sans-serif; font-size: 17px; color: var(--text); }
+.dt td.none { color: var(--text-muted); font-family: inherit; }
+.dt tbody tr + tr > * { border-top: 1px solid var(--border); }
+.dt thead tr > th:first-child { position: sticky; left: 0; background: var(--surface); }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <p class="hint">In English, only a few pronouns change with their job in a sentence: <b>I</b> saw him, he saw <b>me</b>, that is <b>my</b> book. This is called <b>declension</b>, and each role is a <b>case</b>. Telugu declines every noun and pronoun, by adding an ending to the end of the word. Telugu grammars count eight cases, in the traditional order taken from Sanskrit grammar; this page uses the book's names for them, with the names the Malik grammar doc uses beside them.</p>
+
+  <div class="tools">
+    <nav class="jump" aria-label="Jump to"><a href="#sec-basics">How It Works</a><a href="#sec-cases">The Eight Cases</a><a href="#sec-tables">Declension Table</a></nav>
+  </div>
+
+  <section class="part" id="sec-basics">
+    <h2>How It Works</h2>
+    <div class="basics">
+      <article class="basic">
+        <h3>Endings Go on the End</h3>
+        <p>Where English puts a word in front (<i>to</i> me, <i>with</i> me, <i>in</i> the house), Telugu puts it after: <span class="te">నాకు</span> "me-to", <span class="te">నాతో</span> "me-with", <span class="te">ఇంట్లో</span> "house-in". A few of these are written as separate words, like <span class="te">నుండి</span> "from".</p>
+      </article>
+      <article class="basic">
+        <h3>The Oblique Form</h3>
+        <p>Every case but the nominative is built on one form of the word, the <b>oblique</b>. For a pronoun it is the possessive: <span class="te">నా</span> "my" → <span class="te">నాకు, నాతో, నాలో</span>. Many nouns change here too: <span class="te">ఇల్లు</span> "house" → <span class="te">ఇంటి</span> → <span class="te">ఇంటికి</span> "to the house".</p>
+      </article>
+      <article class="basic">
+        <h3>Endings and Postpositions</h3>
+        <p>Only some cases have endings of their own: objective, dative, and possessive (the oblique). The instrumental, ablative, and locative are postpositions added to the oblique, as regular for one word as for the next. That is why the Malik doc lists fewer cases, and why the Pronouns game practices only nominative, possessive, objective, and dative.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="part" id="sec-cases">
+    <h2>The Eight Cases</h2>
+    <p class="hint">Each case with the English question it answers, its ending, and a sentence or two. Under each Telugu word: its sound, then what it means. The word in the case is <b>highlighted</b>.</p>
+    <div class="cases" id="cases"></div>
+  </section>
+
+  <section class="part" id="sec-tables">
+    <h2>Declension Table</h2>
+    <p class="hint">Seven pronouns and one noun through all eight cases. The 3rd person forms are the "there" ones; the "here" ones decline the same way (<span class="te">వీడికి, దీనికి</span>). Spoken Telugu shortens some of them: <span class="te">దానితో → దాంతో</span>, <span class="te">దానిలో → దాంట్లో</span>, <span class="te">ఇంటిలో → ఇంట్లో</span> (the short one is the usual spelling for "in the house").</p>
+    <div class="dt-wrap" id="table"></div>
+  </section>
+
+</div>
+
+<script src="../settings.js"></script>
+<script src="../telugu-data.js"></script>
+<script>
+if (!window.TeluguData) throw new Error('../telugu-data.js was not found');
+
+/* ─────────────────────────────────────────────────────────
+   CONFIG — the cases, their examples, and the table. Edit them here.
+   The eight cases are in the traditional order (the book's).
+     name    the book's name;  aka  the Malik doc's name, or another common one
+     mark    the ending or postposition
+     what    what it does (HTML)
+     ex      examples: { en: English (HTML, the word in the case in <b>),
+                         te: [[Telugu word, its meaning, true if it is the word in the case], …] }
+     note    a remark (HTML), optional
+   Sounds are written by telugu-data.js in the reader's notation
+   (IPA or ISO, chosen on the home page).
+───────────────────────────────────────────────────────── */
+const CASES = [
+  { name: 'Nominative', aka: 'the subject', mark: 'no ending',
+    what: 'Who or what does the action, or is being described. The dictionary form of the word.',
+    ex: [
+      { en: '<b>I</b> came.', te: [['నేను', 'I', true], ['వచ్చాను', 'came']] },
+      { en: '<b>Sita</b> saw me.', te: [['సీత', 'Sita', true], ['నన్ను', 'me'], ['చూసింది', 'saw']] },
+    ],
+    note: 'The verb ending already says who did it, so a pronoun subject is often left out: <span class="te">వచ్చాను</span> alone means "I came".' },
+
+  { name: 'Objective', aka: 'accusative', mark: '-ని / -ను',
+    what: 'Whom or what the action is done to: the direct object.',
+    ex: [
+      { en: 'Sita saw <b>me</b>.', te: [['సీత', 'Sita'], ['నన్ను', 'me', true], ['చూసింది', 'saw']] },
+    ],
+    note: 'Needed for people and animals. A thing usually takes no ending: <span class="te">నేను పుస్తకం చదివాను</span> "I read a book", with <span class="te">పుస్తకం</span> as it is.' },
+
+  { name: 'Instrumental', aka: 'with, by', mark: '-తో',
+    what: 'What something is done with, or who it is done with.',
+    ex: [
+      { en: 'He cut the fruit with <b>a knife</b>.', te: [['వాడు', 'he'], ['కత్తితో', 'knife-with', true], ['పండు', 'fruit'], ['కోశాడు', 'cut']] },
+      { en: 'Come with <b>me</b>.', te: [['నాతో', 'me-with', true], ['రా', 'come']] },
+    ],
+    note: 'For "by" someone (who has a thing done), Telugu uses <span class="te">చేత</span>: <span class="te">నా చేత</span> "by me".' },
+
+  { name: 'Dative', aka: 'to, for', mark: '-కి / -కు',
+    what: 'To or for whom; where to. Also the person who needs, likes, has, or feels something.',
+    ex: [
+      { en: 'Give it to <b>me</b>.', te: [['నాకు', 'me-to', true], ['ఇవ్వు', 'give']] },
+      { en: '<b>I</b> like coffee.', te: [['నాకు', 'me-to', true], ['కాఫీ', 'coffee'], ['ఇష్టం', 'liking']] },
+    ],
+    note: 'The second sentence is literally "to me, coffee (is) a liking". Needs, wants, and feelings work this way, so where English has a subject Telugu often has a dative. The ending is <span class="te">-కి</span> after an i (<span class="te">వాడికి, ఇంటికి</span>), <span class="te">-కు</span> otherwise (<span class="te">నాకు, ఆమెకు</span>); in speech <span class="te">-కి</span> is common everywhere.' },
+
+  { name: 'Ablative', aka: 'from', mark: 'నుండి',
+    what: 'Where from, or who from.',
+    ex: [
+      { en: 'He came from <b>Delhi</b>.', te: [['వాడు', 'he'], ['ఢిల్లీ', 'Delhi', true], ['నుండి', 'from', true], ['వచ్చాడు', 'came']] },
+      { en: 'He is taller than <b>me</b>.', te: [['వాడు', 'he'], ['నా', 'me', true], ['కంటే', 'than', true], ['పొడుగు', 'tall']] },
+    ],
+    note: 'Written as a separate word, after the oblique: <span class="te">నా నుండి</span> "from me". Also said <span class="te">నుంచి</span>. Grammars file two more here: <span class="te">కంటే</span> "than" (above) and <span class="te">వల్ల</span> "because of".' },
+
+  { name: 'Possessive', aka: 'genitive / oblique', mark: 'the oblique form',
+    what: 'Whose. Comes before the thing it owns.',
+    ex: [
+      { en: 'This is <b>my</b> book.', te: [['ఇది', 'this'], ['నా', 'my', true], ['పుస్తకం', 'book']] },
+      { en: 'the door of <b>the house</b>', te: [['ఇంటి', 'house-of', true], ['తలుపు', 'door']] },
+    ],
+    note: 'There is no separate ending: the possessive is the oblique form itself, the same form every other case is built on.' },
+
+  { name: 'Locative', aka: 'in, at', mark: '-లో',
+    what: 'Where: in, inside, at.',
+    ex: [
+      { en: 'The book is in <b>my bag</b>.', te: [['పుస్తకం', 'book'], ['నా', 'my'], ['సంచిలో', 'bag-in', true], ['ఉంది', 'is']] },
+      { en: 'The money is with <b>me</b>.', te: [['డబ్బులు', 'money'], ['నా', 'me', true], ['దగ్గర', 'near', true], ['ఉన్నాయి', 'are']] },
+    ],
+    note: 'For being at or with a person, Telugu uses <span class="te">దగ్గర</span> "near" (the second sentence, also how to say "I have the money"). <span class="te">నాలో</span> "in me" is for feelings and the like.' },
+
+  { name: 'Vocative', aka: 'calling', mark: 'a long last vowel',
+    what: 'Calling someone, or speaking to them by name.',
+    ex: [
+      { en: '<b>Ramu</b>, come here!', te: [['రామూ', 'Ramu!', true], ['ఇక్కడికి', 'here-to'], ['రా', 'come']] },
+    ],
+    note: 'The last vowel is drawn out: <span class="te">రాము → రామూ</span>, <span class="te">అమ్మ → అమ్మా</span>. Pronouns have no vocative: to get someone\'s attention, say <span class="te">ఏయ్</span> (casual) or <span class="te">ఏమండీ</span> (polite).' },
+];
+
+// The declension table: [word, what it means], then its form in each case, in CASES order (null: none)
+const TABLE = [
+  [['నేను', 'I'],          ['నేను', 'నన్ను', 'నాతో', 'నాకు', 'నా నుండి', 'నా', 'నాలో', null]],
+  [['నువ్వు', 'you'],      ['నువ్వు', 'నిన్ను', 'నీతో', 'నీకు', 'నీ నుండి', 'నీ', 'నీలో', null]],
+  [['మేము', 'we (excl.)'], ['మేము', 'మమ్మల్ని', 'మాతో', 'మాకు', 'మా నుండి', 'మా', 'మాలో', null]],
+  [['మీరు', 'you (pl.)'],  ['మీరు', 'మిమ్మల్ని', 'మీతో', 'మీకు', 'మీ నుండి', 'మీ', 'మీలో', null]],
+  [['వాడు', 'he, casual'], ['వాడు', 'వాడిని', 'వాడితో', 'వాడికి', 'వాడి నుండి', 'వాడి', 'వాడిలో', null]],
+  [['ఆమె', 'she'],         ['ఆమె', 'ఆమెను', 'ఆమెతో', 'ఆమెకు', 'ఆమె నుండి', 'ఆమె', 'ఆమెలో', null]],
+  [['అది', 'it'],          ['అది', 'దాన్ని', 'దానితో', 'దానికి', 'దాని నుండి', 'దాని', 'దానిలో', null]],
+  [['వాళ్ళు', 'they'],     ['వాళ్ళు', 'వాళ్ళని', 'వాళ్ళతో', 'వాళ్ళకు', 'వాళ్ళ నుండి', 'వాళ్ళ', 'వాళ్ళలో', null]],
+  [['ఇల్లు', 'house'],     ['ఇల్లు', 'ఇంటిని', 'ఇంటితో', 'ఇంటికి', 'ఇంటి నుండి', 'ఇంటి', 'ఇంట్లో', null]],
+];
+
+/* ─────────────────────────────────────────────────────────
+   RENDER
+───────────────────────────────────────────────────────── */
+const TD = TeluguData, N = TD.notation;
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const sound = w => { const s = TD.syllables(w); return s ? N.word(s) : ''; };
+
+const wordHTML = ([t, gloss, hl]) => `
+  <span class="w${hl ? ' hl' : ''}"><span class="t" lang="te">${esc(t)}</span><span class="s">${esc(sound(t))}</span><span class="g">${esc(gloss)}</span></span>`;
+
+$('cases').innerHTML = CASES.map((c, i) => `
+  <article class="cs" id="case-${c.name.toLowerCase()}">
+    <div class="cs-head">
+      <span class="cs-n">${i + 1}</span>
+      <h3>${esc(c.name)}</h3>
+      <span class="cs-aka">${esc(c.aka)}</span>
+      ${/[\u0C00-\u0C7F]/.test(c.mark) ? `<span class="cs-mark" lang="te">${esc(c.mark)}</span>` : `<span class="cs-mark words">${esc(c.mark)}</span>`}
+    </div>
+    <p class="cs-what">${c.what}</p>
+    ${c.ex.map(e => `
+    <div class="ex">
+      <div class="ex-en">${e.en}</div>
+      <div class="il">${e.te.map(wordHTML).join('')}</div>
+    </div>`).join('')}
+    ${c.note ? `<p class="cs-note">${c.note}</p>` : ''}
+  </article>`).join('');
+
+$('table').innerHTML = `
+  <table class="dt">
+    <thead><tr><th></th>${TABLE.map(([[w, en]]) => `<th scope="col" lang="te">${esc(w)}<small>${esc(en)}</small></th>`).join('')}</tr></thead>
+    <tbody>${CASES.map((c, i) => `
+      <tr><th scope="row">${esc(c.name)}<small>${esc(c.aka)}</small></th>${TABLE.map(([, forms]) =>
+        forms[i] ? `<td lang="te">${esc(forms[i])}</td>` : '<td class="none">—</td>').join('')}</tr>`).join('')}
+    </tbody>
+  </table>`;
+</script>
+</body>
+</html>

@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Pronouns</title>
+  <link rel="stylesheet" href="../game.css">
+  <style>
+    /* ── Pronouns-specific (everything shared lives in game.css) ── */
+
+    /* The pronoun card: as wide as a word needs, shorter than the letter games' cards,
+       so more of the table fits under it */
+    .char-card { width: min(320px, 100%); aspect-ratio: auto; height: 104px; }
+    .tel-char  { font-size: 3.6rem; margin-top: 12px; white-space: nowrap; }
+    .tel-char[data-n="4"] { font-size: 3rem; }
+
+    /* The line under the card can run long (sound · meaning · case): let it wrap */
+    .feedback { height: auto; min-height: 20px; text-align: center; justify-content: center; line-height: 1.35; }
+
+    /* The table: the answer keys of this game. It scrolls under the card, which stays put. */
+    .pr-area {
+      flex: 1;
+      min-height: 0;
+      overflow: auto;                /* sideways too, when the cases chosen don't fit across */
+      padding-bottom: calc(16px + var(--safe-bottom));
+      scrollbar-width: thin;
+      scrollbar-color: var(--surface-hi) transparent;
+    }
+    .pr-area::-webkit-scrollbar { width: 4px; }
+    .pr-area::-webkit-scrollbar-thumb { background: var(--surface-hi); border-radius: 2px; }
+
+    /* --cols: how many cell columns (two per case chosen), set with the table. Below the minimum
+       width the table scrolls sideways, its row labels pinned at the left. */
+    .pr-table {
+      --col: 60px;
+      width: 100%;
+      max-width: calc(170px + var(--cols) * 96px);
+      min-width: calc(100px + var(--cols) * var(--col));
+      margin: 0 auto;
+      table-layout: fixed;
+      border-collapse: separate;
+      border-spacing: 4px;
+    }
+    .pr-table col.pr-lab { width: 170px; }    /* fixed: room for "3rd Person · Masculine" on one line beside Here / There */
+    .pr-row, .pr-group th > span, .pr-group th.pr-gt {
+      position: sticky;
+      left: 0;
+      z-index: 1;
+      background: var(--bg);
+    }
+    .pr-group th > span { display: inline-block; padding-right: 8px; }
+
+    /* Column heads: the case names, in the 1st Person band (Here / There are in the
+       3rd Person · Masculine band, below) */
+    .pr-group th.pr-case {
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: .06em;
+      line-height: 1.25;
+      text-align: center;
+      white-space: normal;
+      vertical-align: bottom;
+      padding: 0 2px 2px;
+    }
+    .pr-table tbody tr:first-child th { padding-top: 0; }     /* the first band sits at the top */
+
+    /* A band naming each group of rows. Two bands have their title in the label column and column
+       heads beside it: 1st Person (the case names) and 3rd Person · Masculine (Here / There over
+       each case's two columns). Each is the only place its heads are shown.
+       On a phone the label column is narrow, and that one title wraps after the dot. */
+    .pr-group th {
+      font-size: 10px;
+      white-space: nowrap;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      text-align: left;
+      padding: 10px 2px 0;
+    }
+    .pr-group th.pr-gt { vertical-align: bottom; padding-bottom: 2px; }
+    .pr-group th.pr-gt > span { position: static; padding: 0; background: none; }
+    .pr-group th.pr-place {
+      font-weight: 500;
+      color: var(--text-muted);
+      letter-spacing: .04em;
+      text-align: center;
+      vertical-align: bottom;
+      padding: 10px 2px 2px;
+    }
+
+    /* Row labels */
+    .pr-row {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-dim);
+      text-align: left;
+      line-height: 1.25;
+      padding-right: 4px;
+    }
+
+    .pr-table td { padding: 0; }
+
+    /* A cell: a key. Empty until its form is found (with "Fill in the table as you go") */
+    .pr-cell {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 38px;
+      padding: 5px 2px 1px;          /* Telugu ink sits high in its line box: this centers it */
+      background: var(--surface-up);
+      border: 0;
+      border-radius: var(--radius);
+      box-shadow: var(--elev-1);
+      color: var(--text);
+      font-family: var(--font-te), 'Noto Sans', sans-serif;
+      font-size: 15px;
+      line-height: 1.25;
+      cursor: pointer;
+      user-select: none;
+      transition: background-color var(--quick) var(--ease), color var(--quick) var(--ease);
+    }
+    .pr-cell:hover  { background: var(--surface-hi); color: var(--accent-light); }
+    .pr-cell:active { background: var(--surface-hi) linear-gradient(var(--press), var(--press)); }
+    .pr-cell:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 1px; }
+    .pr-cell.ok  { background: var(--success-dim); box-shadow: inset 0 -2px 0 var(--success); color: var(--success); }
+    .pr-cell.err { background: var(--error-dim);   box-shadow: inset 0 -2px 0 var(--error);   color: var(--error); }
+    .pr-cell span { white-space: nowrap; }
+
+    /* Phones: the table takes the whole width, so the longest forms (ఈయనను, అతన్ని) fit their cells */
+    @media (max-width: 520px) {
+      .g-main { gap: 8px; padding: 12px 8px 0; }
+      .pr-table { border-spacing: 2px; --col: 52px; min-width: calc(78px + var(--cols) * var(--col)); }
+      .pr-table col.pr-lab { width: 78px; }     /* a fixed width: the cells get the rest, however wide the table */
+      .pr-row  { font-size: 10.5px; padding-left: 2px; }
+      .pr-group th { padding-left: 4px; }
+      .pr-group th.pr-gt { white-space: normal; line-height: 1.3; }
+      .pr-group th.pr-place { font-size: 8.5px; letter-spacing: .02em; padding-left: 0; padding-right: 0; }
+      .pr-cell { font-size: 12.5px; min-height: 34px; padding: 4px 0 1px; }
+      .pr-group th.pr-case { font-size: 8.5px; letter-spacing: .02em; }
+    }
+    @media (max-width: 380px) {
+      .pr-table { --col: 48px; min-width: calc(76px + var(--cols) * var(--col)); }
+      .pr-table col.pr-lab { width: 76px; }
+      .pr-cell { font-size: 11px; }
+    }
+  </style>
+</head>
+<body>
+<div class="game-wrap">
+
+  <!-- ── Progress header ── -->
+  <header class="g-header">
+    <div class="g-header-top">
+      <div class="g-title-row">
+        <span class="g-title" id="g-title">Pronouns</span>
+      </div>
+      <div class="g-right">
+        <div class="g-stats">
+          <span>Remaining&nbsp;<span class="g-stat-val" id="s-rem">0</span></span>
+          <span>Correct&nbsp;<span class="g-stat-val" id="s-done">0</span>/<span class="g-stat-val" id="s-total">0</span></span>
+          <span class="g-lives" id="s-lives" role="img"></span>
+        </div>
+      </div>
+    </div>
+    <div class="g-prog-track">
+      <div class="g-prog-fill" id="prog-fill"></div>
+    </div>
+  </header>
+
+  <!-- ── Game main ── -->
+  <div class="g-main" id="g-main">
+    <div class="card-area">
+      <div class="char-card" id="char-card">
+        <span class="tel-char" id="tel-char">నేను</span>
+      </div>
+      <div class="feedback" id="feedback"></div>
+    </div>
+    <div class="pr-area" id="pr-area"></div>
+  </div>
+
+  <!-- ── Complete screen (filled in by game-core.js) ── -->
+  <div class="g-complete" id="g-complete"></div>
+
+</div>
+
+<script src="../settings.js"></script>
+<script src="../telugu-data.js"></script>
+<script src="../progress.js"></script>
+<script src="../game-core.js"></script>
+<script src="../game-setup.js"></script>
+<script src="pronouns-data.js"></script>
+<script>
+if (!window.TeluguData)     throw new Error('../telugu-data.js was not found');
+if (!window.GameCore)       throw new Error('../game-core.js was not found');
+if (!window.GameSetup)      throw new Error('../game-setup.js was not found');
+if (!window.TeluguPronouns) throw new Error('pronouns-data.js was not found');
+
+/* ─────────────────────────────────────────────────────────
+   THE GAME
+   The card shows one pronoun, in Telugu only. Under it is the
+   pronoun table (pronouns-data.js), its cells empty: a column for
+   each case chosen in the setup popup (Nominative, Genitive /
+   Oblique, Accusative, Dative; at least one). Only forms of those
+   cases are dealt. The player taps the cell the pronoun belongs in.
+   Some forms sit in more than one cell (ఆయన: nominative and
+   genitive; వారు: three rows). How those are dealt depends on
+   "Fill in the table as you go":
+
+   On   one card for each cell a form sits in (ఆయన twice). A right
+        answer writes the form into the cell that was tapped, and
+        only a cell that does not hold the form yet is right, so a
+        full session fills the whole table. It starts empty again
+        with each session.
+   Off  one card per form. Any cell it sits in is right, and
+        ("Highlight correct answer") a right answer lights up all
+        of them. Nothing is written into the table.
+
+   The round itself (deck, counters, re-queuing a missed card, the
+   complete screen, the record of each session) is game-core.js.
+   The popup that opens first is game-setup.js. There is no ⋮ menu
+   and no keyboard: the table is the keyboard.
+───────────────────────────────────────────────────────── */
+const GAME = 'grammar-pronouns';         // the tile id in units.js
+const P    = TeluguPronouns;
+const N    = TeluguData.notation;        // how sounds are written: IPA or ISO, chosen on the home page
+const { $, esc } = GameCore;
+
+const sound = form => { const s = TeluguData.syllables(form); return s ? N.wrap(N.word(s)) : ''; };
+
+let found = new Set();                   // "cell:form" for each form found this session, in the cell it was found in
+const foundKey = (cell, form) => cell.i + ':' + form;
+let filling = true;                      // this session fills in the table (the box as it was at Start)
+
+/* ─────────────────────────────────────────────────────────
+   THE TABLE
+   Columns: the row label, then the cases chosen (Nominative,
+   Genitive / Oblique, Accusative, Dative), each split into Here and
+   There. There is no header row: the case names are in the band of
+   the first group (1st Person), and Here / There in the band of
+   3rd Person · Masculine, the first group that splits.
+   A row that is not split (1st and 2nd person, తను) has one cell per
+   case, across both.
+───────────────────────────────────────────────────────── */
+const cellBtn = i => document.querySelector(`.pr-cell[data-cell="${i}"]`);
+
+// The cases chosen in the setup popup (one box each, ids case-nom …), in table order
+const caseBox = c => $('case-' + c.id);
+const chosenCases = () => P.CASES.filter(c => caseBox(c).checked);
+const inPlay = cell => caseBox(cell.kase).checked;
+
+function buildTable() {
+  const cases = chosenCases(), cols = cases.length * 2;
+  const head = `<colgroup><col class="pr-lab"><col span="${cols}"></colgroup>`;
+  // The case names, in the band of the first group (1st Person)
+  const caseHeads = cases.map(c => `<th colspan="2" scope="colgroup" class="pr-case">${esc(c.name)}</th>`).join('');
+  // Here / There, once: in the band of the first group that has split rows (3rd Person · Masculine)
+  const places = cases.map(() => P.PLACES.map(p => `<th scope="col" class="pr-place">${esc(p.name)}</th>`).join('')).join('');
+  const firstSplit = P.groups.find(g => g.split || g.rows.some(r => r.split));
+  const body = P.groups.map(g => {
+    const rows = g.rows.map(r => {
+      const mine = P.cells.filter(c => c.row === r && inPlay(c));
+      return `<tr><th scope="row" class="pr-row">${esc(r.label)}</th>${mine.map(c =>
+        `<td${c.place ? '' : ' colspan="2"'}><button type="button" class="pr-cell" data-cell="${c.i}" aria-label="${esc(P.describe(c))}"></button></td>`).join('')}</tr>`;
+    }).join('');
+    const heads = g === P.groups[0] ? caseHeads : g === firstSplit ? places : '';
+    const band = heads
+      ? `<th scope="rowgroup" class="pr-gt"><span>${esc(g.title).replace(' · ', ' ·\u00a0')}</span></th>${heads}`   // wrapping (a phone), the dot stays with the gender
+      : `<th colspan="${cols + 1}" scope="rowgroup"><span>${esc(g.title)}</span></th>`;
+    return `<tr class="pr-group">${band}</tr>${rows}`;
+  }).join('');
+  $('pr-area').innerHTML = `<table class="pr-table" style="--cols:${cols}">${head}<tbody>${body}</tbody></table>`;
+  $('pr-area').querySelectorAll('.pr-cell').forEach(b => b.addEventListener('click', () => onAnswer(P.cells[b.dataset.cell], b)));
+  fillTable();
+}
+
+// Write into each cell the forms found in it (both of ఇతను / ఇతడు once both are)
+function fillTable() {
+  const fill = $('fill-table').checked;
+  P.cells.filter(inPlay).forEach(c => {
+    const shown = fill ? c.forms.filter(f => found.has(foundKey(c, f))) : [];
+    cellBtn(c.i).innerHTML = shown.map(f => `<span>${esc(f)}</span>`).join('');
+  });
+}
+
+/* ─────────────────────────────────────────────────────────
+   RENDER CURRENT CARD
+───────────────────────────────────────────────────────── */
+function renderCard(card) {
+  const tel = $('tel-char');
+  tel.textContent = card.form;
+  const s = TeluguData.syllables(card.form);
+  tel.dataset.n = s ? s.length : 1;      // the stylesheet steps the longest forms down a size
+}
+
+/* ─────────────────────────────────────────────────────────
+   ANSWER HANDLER
+   The line under the card says what the tapped cell means. Right,
+   it also gives the pronoun's sound. Wrong, it never gives the
+   answer: with "Highlight correct answer" the right cells light up
+   (when filling in, the ones still empty of this form). They light
+   up after a right answer too, when the table is not being filled
+   in: a form can belong in more than one cell.
+───────────────────────────────────────────────────────── */
+function onAnswer(cell, btn) {
+  if (game.locked) return;
+  const cur   = game.current;
+  const right = filling ? cur.cells.filter(c => !found.has(foundKey(c, cur.form))) : cur.cells;
+  const ok    = right.includes(cell);
+  const taken = !ok && cur.cells.includes(cell);     // filling in: the form's cell, but it is already there
+
+  btn.classList.add(ok ? 'ok' : 'err');
+  const light = $('highlight-correct').checked && (!ok || !filling);
+  const shown = light ? right.filter(c => c !== cell).map(c => cellBtn(c.i)) : [];
+  shown.forEach(b => b.classList.add('ok'));
+  if (!ok && shown.length) shown[0].scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+  if (ok && filling) { found.add(foundKey(cell, cur.form)); fillTable(); }
+
+  game.judge(ok, {
+    feedback: ok ? `✓  ${sound(cur.form)}  ·  ${P.describe(cell)}`
+                 : `✗  ${P.describe(cell)}${taken ? '  ·  already filled in' : ''}`,
+    miss: { key: cur.form, prompt: cur.form, answer: cur.cells.map(P.describe).join('  or  ') },
+    after() {
+      btn.classList.remove('ok', 'err');
+      shown.forEach(b => b.classList.remove('ok'));
+    },
+  });
+}
+
+/* ─────────────────────────────────────────────────────────
+   THE ROUND  (game-core.js)
+───────────────────────────────────────────────────────── */
+// The cards of the cases chosen, each knowing the cells of those cases it sits in. Filling in
+// the table: one card for each of those cells (all four cases: 146); otherwise one per form (100).
+const pool = () => P.forms
+  .map(f => ({ form: f.form, cells: f.cells.filter(inPlay) }))
+  .filter(f => f.cells.length)
+  .flatMap(f => $('fill-table').checked ? f.cells.map(() => ({ ...f })) : [f]);
+const game = GameCore.create({
+  id:    GAME,
+  errMs: 1500,                           // a wrong pick stays on screen for a second and a half
+  pool,
+  onRetry: () => openSetup(),            // "Play Again" asks how to play the next session
+  onStart() {
+    filling = $('fill-table').checked;   // the deck was just dealt from the same box
+    found = new Set();                   // each session starts from an empty table
+    buildTable();                        // the columns of the cases chosen
+    $('pr-area').scrollTop = $('pr-area').scrollLeft = 0;
+  },
+  render:   renderCard,
+  doneText: g => filling ? `All ${g.total} entries of the table filled in.` : `All ${g.total} pronoun forms placed in the table.`,
+});
+
+/* ─────────────────────────────────────────────────────────
+   SESSION SETUP  (game-setup.js)
+───────────────────────────────────────────────────────── */
+const setup = GameSetup.create({
+  title:   'Pronouns',
+  home:    '../index.html',
+  options: [
+    { heading: 'Cases' },
+    ...P.CASES.map(c => ({ id: 'case-' + c.id, label: c.name, checked: true })),
+    { heading: 'Options' },
+    { id: 'fill-table',        label: 'Fill in the table as you go', checked: true },
+    { id: 'highlight-correct', label: 'Highlight correct answer', checked: true, setting: 'highlightCorrect' },
+    { id: 'missed-again',      label: 'Missed guesses reappear', checked: true, setting: 'missedAgain' },
+  ],
+  max: () => pool().length,
+  onStart(v) {
+    game.start({ size: v.rounds, misses: v.misses, again: $('missed-again').checked });
+  },
+});
+// leave: Cancel goes back to Home (only when the page has just opened and nothing was played)
+const openSetup = (leave = false) => setup.open({ leave });
+
+// At least one case: unchecking the last one puts it back. The table behind the popup follows the boxes.
+P.CASES.forEach(c => caseBox(c).addEventListener('change', e => {
+  if (!chosenCases().length) { e.target.checked = true; return; }
+  buildTable();
+}));
+buildTable();
+$('fill-table').addEventListener('change', fillTable);
+
+game.start();                            // a round is dealt behind the popup; Start deals the one that is played
+openSetup(true);
+</script>
+</body>
+</html>

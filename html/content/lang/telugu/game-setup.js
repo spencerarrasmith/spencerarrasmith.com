@@ -19,6 +19,7 @@
          { id: 'include-uncommon', label: 'Include uncommon clusters' },                      // starts unchecked
          { id: 'odd', label: 'Something', checked: true,
            note: { id: 'odd-note', text: 'Why it is off' } },   // a line under the label, hidden to begin with
+         { heading: 'Cases' },          // a small heading over the boxes that follow it (no box of its own)
        ],
        max: () => pool().length,        // how many cards a session can have right now (the slider's top end);
                                         // asked again whenever a checkbox changes
@@ -71,8 +72,10 @@
   // 2nd, 3rd, 4th … 11th, 12th, 13th … 21st
   const ordinal = n => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
 
-  // One checkbox row: the label on the left, the box at the right edge (under the 🔀 button)
-  const optionHTML = o => `
+  // One checkbox row: the label on the left, the box at the right edge (under the 🔀 button).
+  // A { heading } entry is a small heading over the rows that follow it.
+  const optionHTML = o => o.heading ? `
+        <div class="setup-label setup-head">${esc(o.heading)}</div>` : `
         <label class="menu-opt setup-opt"><span class="menu-txt"><span>${esc(o.label)}</span>${o.note ? `<span class="menu-note" id="${esc(o.note.id)}" hidden>${esc(o.note.text)}</span>` : ''}</span><input type="checkbox" id="${esc(o.id)}"${o.checked ? ' checked' : ''}></label>`;
 
   const HTML = options => `
@@ -124,14 +127,15 @@
     if (!options.length) $('setup-opts').remove();
 
     const rounds = $('setup-rounds'), roundsN = $('setup-rounds-n'), misses = $('setup-misses');
-    const boxes = options.map(o => $(o.id));
+    const checks = options.filter(o => !o.heading);          // the checkboxes (headings have none)
+    const boxes = checks.map(o => $(o.id));
 
     // Checkboxes that start from an app setting (settings.js), and follow it when it changes
     const S = root.TeluguSettings;
     const fromSetting = o => (S && o.setting ? S.get(o.setting) === 'on' : null);
-    const seen = options.map(fromSetting);                  // each setting's value as last applied (null: none)
+    const seen = checks.map(fromSetting);                  // each setting's value as last applied (null: none)
     boxes.forEach((b, i) => { if (seen[i] !== null) b.checked = seen[i]; });
-    if (S) S.onChange(() => options.forEach((o, i) => {
+    if (S) S.onChange(() => checks.forEach((o, i) => {
       const now = fromSetting(o);
       if (now === null || now === seen[i]) return;         // not this one's setting that changed
       seen[i] = now;
