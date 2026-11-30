@@ -84,7 +84,7 @@ section.part > h2 { font-size: 12px; font-weight: 600; color: var(--accent); tex
       </article>
       <article class="basic">
         <h3>Endings and Postpositions</h3>
-        <p>Only some cases have endings of their own: objective, dative, and possessive (the oblique). The instrumental, ablative, and locative are postpositions added to the oblique, as regular for one word as for the next. That is why the Malik doc lists fewer cases, and why the Pronouns game practices only nominative, possessive, objective, and dative.</p>
+        <p>Only some cases have endings of their own: objective, dative, and possessive (the oblique). The instrumental, ablative, and locative are postpositions added to the oblique, as regular for one word as for the next. That is why the Malik doc lists fewer cases, and why the Pronouns game practices only these four: nominative, genitive / oblique (possessive), accusative (objective), and dative.</p>
       </article>
     </div>
   </section>
@@ -97,7 +97,7 @@ section.part > h2 { font-size: 12px; font-weight: 600; color: var(--accent); tex
 
   <section class="part" id="sec-tables">
     <h2>Declension Table</h2>
-    <p class="hint">Seven pronouns and one noun through all eight cases. The 3rd person forms are the "there" ones; the "here" ones decline the same way (<span class="te">వీడికి, దీనికి</span>). Spoken Telugu shortens some of them: <span class="te">దానితో → దాంతో</span>, <span class="te">దానిలో → దాంట్లో</span>, <span class="te">ఇంటిలో → ఇంట్లో</span> (the short one is the usual spelling for "in the house").</p>
+    <p class="hint">Eight pronouns and one noun through all eight cases. The 3rd person forms are the "there" ones; the "here" ones decline the same way (<span class="te">వీడికి, దీనికి</span>). Grammar → Pronouns has every pronoun in the first four cases. Spoken Telugu shortens some of them: <span class="te">దానితో → దాంతో</span>, <span class="te">దానిలో → దాంట్లో</span>, <span class="te">ఇంటిలో → ఇంట్లో</span> (the short one is the usual spelling for "in the house").</p>
     <div class="dt-wrap" id="table"></div>
   </section>
 
@@ -186,15 +186,15 @@ const CASES = [
 
 // The declension table: [word, what it means], then its form in each case, in CASES order (null: none)
 const TABLE = [
-  [['నేను', 'I'],          ['నేను', 'నన్ను', 'నాతో', 'నాకు', 'నా నుండి', 'నా', 'నాలో', null]],
-  [['నువ్వు', 'you'],      ['నువ్వు', 'నిన్ను', 'నీతో', 'నీకు', 'నీ నుండి', 'నీ', 'నీలో', null]],
-  [['మేము', 'we (excl.)'], ['మేము', 'మమ్మల్ని', 'మాతో', 'మాకు', 'మా నుండి', 'మా', 'మాలో', null]],
-  [['మీరు', 'you (pl.)'],  ['మీరు', 'మిమ్మల్ని', 'మీతో', 'మీకు', 'మీ నుండి', 'మీ', 'మీలో', null]],
-  [['వాడు', 'he, casual'], ['వాడు', 'వాడిని', 'వాడితో', 'వాడికి', 'వాడి నుండి', 'వాడి', 'వాడిలో', null]],
-  [['ఆమె', 'she'],         ['ఆమె', 'ఆమెను', 'ఆమెతో', 'ఆమెకు', 'ఆమె నుండి', 'ఆమె', 'ఆమెలో', null]],
-  [['అది', 'it'],          ['అది', 'దాన్ని', 'దానితో', 'దానికి', 'దాని నుండి', 'దాని', 'దానిలో', null]],
-  [['వాళ్ళు', 'they'],     ['వాళ్ళు', 'వాళ్ళని', 'వాళ్ళతో', 'వాళ్ళకు', 'వాళ్ళ నుండి', 'వాళ్ళ', 'వాళ్ళలో', null]],
-  [['ఇల్లు', 'house'],     ['ఇల్లు', 'ఇంటిని', 'ఇంటితో', 'ఇంటికి', 'ఇంటి నుండి', 'ఇంటి', 'ఇంట్లో', null]],
+  [['నేను', 'I'],                   ['నేను', 'నన్ను', 'నాతో', 'నాకు', 'నా నుండి', 'నా', 'నాలో', null]],
+  [['నువ్వు', 'you, informal'],     ['నువ్వు', 'నిన్ను', 'నీతో', 'నీకు', 'నీ నుండి', 'నీ', 'నీలో', null]],
+  [['మేము', 'we, exclusive'],       ['మేము', 'మమ్మల్ని', 'మాతో', 'మాకు', 'మా నుండి', 'మా', 'మాలో', null]],
+  [['మీరు', 'you, formal / plural'], ['మీరు', 'మిమ్మల్ని', 'మీతో', 'మీకు', 'మీ నుండి', 'మీ', 'మీలో', null]],
+  [['వాడు', 'he, casual'],          ['వాడు', 'వాడిని', 'వాడితో', 'వాడికి', 'వాడి నుండి', 'వాడి', 'వాడిలో', null]],
+  [['ఆమె', 'she, informal'],        ['ఆమె', 'ఆమెను', 'ఆమెతో', 'ఆమెకు', 'ఆమె నుండి', 'ఆమె', 'ఆమెలో', null]],
+  [['అది', 'it'],                   ['అది', 'దాన్ని', 'దానితో', 'దానికి', 'దాని నుండి', 'దాని', 'దానిలో', null]],
+  [['వాళ్ళు', 'they, people'],      ['వాళ్ళు', 'వాళ్ళని', 'వాళ్ళతో', 'వాళ్ళకు', 'వాళ్ళ నుండి', 'వాళ్ళ', 'వాళ్ళలో', null]],
+  [['ఇల్లు', 'house'],              ['ఇల్లు', 'ఇంటిని', 'ఇంటితో', 'ఇంటికి', 'ఇంటి నుండి', 'ఇంటి', 'ఇంట్లో', null]],
 ];
 
 /* ─────────────────────────────────────────────────────────

@@ -139,7 +139,7 @@
           desc: "Place each pronoun in the table by person, respect, and case",
           src: "grammar/01_pronouns.html", stats: true },
         // The id stays "grammar-cases" (the unit was first called Case Endings): saved progress is kept under it
-        { id: "grammar-cases", icon: "నన్ను", title: "Declension",
+        { id: "grammar-cases", icon: "నాకు", title: "Declension",
           desc: "Type the pronoun that fits the sentence.",
           src: "grammar/02_declension.html",
           soon: {

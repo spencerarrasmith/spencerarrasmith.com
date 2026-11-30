@@ -132,7 +132,7 @@
     /* Phones: the table takes the whole width, so the longest forms (ఈయనను, అతన్ని) fit their cells */
     @media (max-width: 520px) {
       .g-main { gap: 8px; padding: 12px 8px 0; }
-      .pr-table { border-spacing: 2px; --col: 52px; min-width: calc(78px + var(--cols) * var(--col)); }
+      .pr-table { border-spacing: 2px; --col: 54px; min-width: calc(78px + var(--cols) * var(--col)); }
       .pr-table col.pr-lab { width: 78px; }     /* a fixed width: the cells get the rest, however wide the table */
       .pr-row  { font-size: 10.5px; padding-left: 2px; }
       .pr-group th { padding-left: 4px; }
@@ -376,11 +376,12 @@ const setup = GameSetup.create({
 // leave: Cancel goes back to Home (only when the page has just opened and nothing was played)
 const openSetup = (leave = false) => setup.open({ leave });
 
-// At least one case: unchecking the last one puts it back. The table behind the popup follows the boxes.
-P.CASES.forEach(c => caseBox(c).addEventListener('change', e => {
-  if (!chosenCases().length) { e.target.checked = true; return; }
-  buildTable();
-}));
+// At least one case: a click that would uncheck the last one is refused (the box never changes, so nothing
+// hears of it: the rounds slider keeps its number). The table behind the popup follows the boxes.
+P.CASES.forEach(c => {
+  caseBox(c).addEventListener('click', e => { if (!chosenCases().length) e.preventDefault(); });
+  caseBox(c).addEventListener('change', buildTable);
+});
 buildTable();
 $('fill-table').addEventListener('change', fillTable);
 
