@@ -69,7 +69,9 @@ a:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 3px; }
   transition: width var(--turn) ease var(--wait);
 }
 .flip-title.is-te .flip { width: var(--te, auto); }
-.flip-in { display: block; position: relative; transform-style: preserve-3d; transition: transform var(--turn) ease var(--wait); }
+.flip-in { display: block; position: relative; transform-style: preserve-3d; transition: transform var(--turn) ease var(--wait);
+  will-change: transform; }   /* always drawn on a layer of its own: otherwise the browser draws a card that has stopped turning
+                                 as plain text, a pixel off where the turning card was, and the title jumps once a flip ends */
 .flip-title.is-te .flip-in { transform: rotateY(180deg); }
 .flip-face { display: block; width: max-content; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
 .flip-face.te { position: absolute; left: 0; bottom: -.16em; transform: rotateY(180deg); font-family: 'Noto Sans Telugu', sans-serif; font-size: 1.1em; line-height: 1; letter-spacing: 0; }   /* a touch larger: Telugu letters are shorter than capitals */
