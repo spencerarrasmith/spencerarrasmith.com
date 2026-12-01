@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Glossary</title>
+<link rel="stylesheet" href="../game.css">
+<link rel="stylesheet" href="../reference.css">
+<style>
+/* ── Glossary-specific. The scrolling page, hint, tools row, jump pills
+      and tags are in reference.css; the colors in game.css / base.css ── */
+.wrap { gap: 16px; }
+.hint { max-width: 76ch; }
+.te { font-family: var(--font-te), 'Noto Sans', sans-serif; }
+section.part { display: grid; gap: 12px; scroll-margin-top: 16px; }
+section.part > h2 { font-size: 12px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .12em; }
+
+/* The search box: a Material filled text field, as on the home page's login popup */
+.find {
+  flex: 1 1 260px; max-width: 420px; padding: 9px 10px 8px;
+  font-family: inherit; font-size: 14px; color: var(--text);
+  background: rgba(255, 255, 255, .07); border: 0; border-bottom: 1px solid var(--text-muted); border-radius: var(--radius) var(--radius) 0 0;
+  color-scheme: dark; transition: border-color var(--quick) var(--ease), box-shadow var(--quick) var(--ease);
+}
+.find::placeholder { color: var(--text-muted); }
+.find:focus { outline: none; border-bottom-color: var(--accent); box-shadow: inset 0 -1px 0 var(--accent); }
+.none { font-size: 13px; color: var(--text-muted); }
+
+/* One card per term: the Telugu and its sound, the English, then what it is */
+.terms { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 10px; }
+.gl { display: grid; gap: 4px; align-content: start; padding: 12px 14px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--elev-1); }
+.gl-te { font-family: var(--font-te), serif; font-size: 26px; line-height: 1.4; color: var(--accent-light); }
+.gl-snd { font-family: 'Noto Sans', 'Inter', sans-serif; font-size: 13px; color: var(--text-dim); }
+.gl h3 { margin-top: 4px; font-size: 15px; font-weight: 600; color: var(--text); }
+.gl-lit { font-size: 12.5px; font-style: italic; color: var(--text-muted); }
+.gl-what { font-size: 13px; line-height: 1.55; color: var(--text-dim); }
+.gl-what .te, .gl-also .te, .gl h3 .te { font-size: 1.12em; }
+.gl-ex { margin-top: 4px; padding: 6px 10px; font-family: var(--font-te), serif; font-size: 19px; line-height: 1.5; color: var(--text); background: var(--surface-up); border-radius: var(--radius); white-space: pre-wrap; }
+.gl-also { font-size: 12.5px; color: var(--text-muted); }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <p class="hint">The Telugu names for the parts of the script, its signs and sounds, and its grammar: the words a Telugu teacher, a grammar book, or a native speaker uses for them. Under each term: its sound, what it is in English, and what the word means literally. Search in Telugu, in English, or spelled out however you like (<b>achchulu</b> finds <span class="te">అచ్చులు</span>).</p>
+
+  <div class="tools">
+    <input class="find" id="find" type="search" placeholder="Search" aria-label="Search the glossary" autocomplete="off" spellcheck="false">
+    <nav class="jump" aria-label="Jump to"><a href="#sec-script">The Script</a><a href="#sec-signs">Signs &amp; Marks</a><a href="#sec-sounds">Sound Classes</a><a href="#sec-grammar">Grammar</a><a href="#sec-cases">Cases</a></nav>
+  </div>
+
+  <p class="none" id="none" hidden>No term matches.</p>
+  <div id="sections"></div>
+
+</div>
+
+<script src="../settings.js"></script>
+<script src="../telugu-data.js"></script>
+<script src="glossary-data.js"></script>
+<script>
+if (!window.TeluguData) throw new Error('../telugu-data.js was not found');
+if (!window.GlossaryData) throw new Error('glossary-data.js was not found');
+
+/* ─────────────────────────────────────────────────────────
+   The terms are in glossary-data.js. Each term's sound is written
+   by telugu-data.js in the reader's notation (IPA or ISO, chosen on
+   the home page); the search looks in both.
+───────────────────────────────────────────────────────── */
+const TD = TeluguData, N = TD.notation, G = GlossaryData;
+const IPA = TD.notationFor('ipa'), ISO = TD.notationFor('iso');
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+// The sound of a term, word by word, in a notation ('' if a word can't be read)
+const sound = (te, n) => {
+  const words = te.split(' ').map(w => TD.syllables(w));
+  return words.every(Boolean) ? words.map(n.word).join(' ') : '';
+};
+// Text with its Telugu set in the Telugu font
+const te = s => esc(s).replace(/[ఀ-౿◌‌]+/g, m => `<span class="te" lang="te">${m}</span>`);
+
+/* Search. A term is found by its Telugu (other forms and examples included), its English name,
+   its literal meaning, or its sound spelled out loosely:
+   case, accents, h, doubled letters, ee/oo, m/n, and w/v are all ignored, so achchulu,
+   acchulu, and acculu all find అచ్చులు, and guninthalu finds గుణింతాలు (ISO guṇiṁtālu).
+   The same folding is done to the query and to what it is looked for in. */
+const fold = s => String(s).toLowerCase().normalize('NFD')
+  .replace(/r̥/g, 'ru')                    // ISO r̥ (ఋ) is said ru
+  .replace(/[̀-ͯ]/g, '')              // Latin accents (not Telugu signs, which are not in this range)
+  .replace(/ee/g, 'i').replace(/oo/g, 'u')
+  .replace(/h/g, '').replace(/m/g, 'n').replace(/w/g, 'v')
+  .replace(/([a-z])\1+/g, '$1');
+const haystack = t => {
+  const forms = [t.te, ...(t.also || [])];
+  return fold([...forms, ...forms.map(f => sound(f, ISO)), ...forms.map(f => sound(f, IPA)), t.en, t.lit || '', t.ex || ''].join(' | '));
+};
+
+/* ─────────────────────────────────────────────────────────
+   RENDER
+───────────────────────────────────────────────────────── */
+const card = t => {
+  const s = sound(t.te, N);
+  return `
+  <article class="gl">
+    <div class="gl-te" lang="te">${esc(t.te)}</div>
+    <div class="gl-snd">${s ? esc(N.wrap(s)) : ''}</div>
+    <h3>${te(t.en)}</h3>
+    ${t.lit ? `<p class="gl-lit">literally “${esc(t.lit)}”</p>` : ''}
+    <p class="gl-what">${te(t.what)}</p>
+    ${t.ex ? `<div class="gl-ex" lang="te">${esc(t.ex)}</div>` : ''}
+    ${t.also ? `<p class="gl-also">Also ${t.also.map(te).join(', ')}</p>` : ''}
+  </article>`;
+};
+
+$('sections').outerHTML = G.sections.map(s => `
+  <section class="part" id="sec-${s.id}">
+    <h2>${esc(s.title)}</h2>
+    ${s.hint ? `<p class="hint">${te(s.hint)}</p>` : ''}
+    <div class="terms">${s.terms.map(card).join('')}</div>
+  </section>`).join('');
+
+// Pair each card with what it can be found by
+const found = G.sections.map((s, i) => {
+  const el = document.querySelectorAll('section.part')[i];
+  return { el, cards: [...el.querySelectorAll('.gl')].map((c, k) => ({ el: c, hay: haystack(s.terms[k]) })) };
+});
+
+$('find').addEventListener('input', e => {
+  const q = fold(e.target.value.trim());
+  let any = false;
+  found.forEach(({ el, cards }) => {
+    let n = 0;
+    cards.forEach(c => { c.el.hidden = !!q && !c.hay.includes(q); if (!c.el.hidden) n++; });
+    el.hidden = n === 0;
+    any = any || n > 0;
+  });
+  $('none').hidden = any;
+});
+</script>
+</body>
+</html>

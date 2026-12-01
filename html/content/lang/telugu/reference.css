@@ -11,9 +11,9 @@
      <link rel="stylesheet" href="../game.css">
      <link rel="stylesheet" href="../reference.css">
 
-   Used by reference/01_rosetta.html, 02_signs-conjuncts.html,
-   03_sound-charts.html, 04_bookish.html, 05_cases.html, and
-   profile.html.
+   Used by reference/01_rosetta.html, 02_glossary.html,
+   03_signs-conjuncts.html, 04_sound-charts.html, 05_bookish.html,
+   06_cases.html, and profile.html.
    Each page keeps only its own layout in a <style> block.
 ═════════════════════════════════════════════════════════ */
 
@@ -36,10 +36,10 @@ body { min-height: 100vh; min-height: 100dvh; }
 
 /* ── Tools row: options on the left, "jump to" pills on the right ── */
 .tools { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
-.jump { display: flex; gap: 6px; margin-left: auto; }
+.jump { display: flex; flex-wrap: wrap; gap: 6px; margin-left: auto; }   /* wraps on a phone when there are many */
 .jump a {
   font-size: 12px; font-weight: 600; color: var(--text-dim); text-decoration: none;
-  text-transform: uppercase; letter-spacing: .06em;
+  text-transform: uppercase; letter-spacing: .06em; white-space: nowrap;
   background: var(--surface-up); border-radius: var(--radius); padding: 7px 12px; box-shadow: var(--elev-1);
   transition: background-color var(--quick) var(--ease), color var(--quick) var(--ease);
 }

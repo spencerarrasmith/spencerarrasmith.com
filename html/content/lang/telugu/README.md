@@ -6,7 +6,7 @@ Open `index.html` in a browser. Everything is static: no build step, no server n
 
 | Folder | Holds | Home-page section |
 |---|---|---|
-| `reference/` | External Links, Rosetta Stone, Signs & Conjuncts, Sound Charts, Bookish Telugu (the letters out of use, which no game practices, and Sanskrit loanwords), Cases & Declension (the eight cases, with English examples), idioms, dictionary, verbs | Reference |
+| `reference/` | External Links, Rosetta Stone, Glossary (the Telugu names for the parts of the script, the signs, the sound classes, grammar, and the cases, with a search box), Signs & Conjuncts, Sound Charts, Bookish Telugu (the letters out of use, which no game practices, and Sanskrit loanwords), Cases & Declension (the eight cases, with English examples) | Reference |
 | `training/` | Review (replay of missed items), Lookalike Builder, Lookalikes, Telugu Keyboard (the workbench for the on-screen keyboard) | Training |
 | `alphabet/` | Phonemes, Diacritics, Conjuncts, Words | Alphabet |
 | `grammar/` | Cases (a game: sort the words of simple sentences into the eight cases), Pronouns (a game: place each pronoun in the table), and the placeholders for declension, sentence, nouns, … | Grammar |
@@ -34,7 +34,7 @@ At the top level: `index.html` (the tile launcher, with the Profile button and t
 ## Conventions
 
 - Pages are named `NN_name.html`, numbered in the order their tiles appear on the home page.
-- A page in a section folder links the top-level files as `../…` (for example `../game.css`). Data that belongs to one page sits next to it (`reference/rosetta-data.js`, `reference/signs-conjuncts-data.js`, `reference/sound-charts-data.js`, `alphabet/words-data.js`: the Words game's 250 words and their meanings; `grammar/cases-data.js`: the Cases game's sentences, each word to sort marked with its case; `grammar/pronouns-data.js`: the Pronouns game's table, laid out as in the grammar doc).
+- A page in a section folder links the top-level files as `../…` (for example `../game.css`). Data that belongs to one page sits next to it (`reference/rosetta-data.js`, `reference/glossary-data.js`: the Glossary's terms, `reference/signs-conjuncts-data.js`, `reference/sound-charts-data.js`, `alphabet/words-data.js`: the Words game's 250 words and their meanings; `grammar/cases-data.js`: the Cases game's sentences, each word to sort marked with its case; `grammar/pronouns-data.js`: the Pronouns game's table, laid out as in the grammar doc).
 - Tile ids in `units.js` never change when a file is renamed, so saved progress is kept.
 - A page's title, description, and placeholder text are written once, in its tile in `units.js`.
 - To build a lesson: copy `lesson-template.html` over the placeholder in its folder (and put `../` in front of its six links), then delete the `soon` block from its tile in `units.js`.
