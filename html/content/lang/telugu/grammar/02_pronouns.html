@@ -206,7 +206,7 @@ if (!window.TeluguPronouns) throw new Error('pronouns-data.js was not found');
    Oblique, Accusative, Dative; at least one). Only forms of those
    cases are dealt. The player taps the cell the pronoun belongs in.
    Some forms sit in more than one cell (ఆయన: nominative and
-   genitive; వారు: three rows). How those are dealt depends on
+   genitive; వారు: Masculine and Feminine). How those are dealt depends on
    "Fill in the table as you go":
 
    On   one card for each cell a form sits in (ఆయన twice). A right
@@ -334,7 +334,7 @@ function onAnswer(cell, btn) {
    THE ROUND  (game-core.js)
 ───────────────────────────────────────────────────────── */
 // The cards of the cases chosen, each knowing the cells of those cases it sits in. Filling in
-// the table: one card for each of those cells (all four cases: 146); otherwise one per form (100).
+// the table: one card for each of those cells (all four cases: 134); otherwise one per form (104).
 const pool = () => P.forms
   .map(f => ({ form: f.form, cells: f.cells.filter(inPlay) }))
   .filter(f => f.cells.length)

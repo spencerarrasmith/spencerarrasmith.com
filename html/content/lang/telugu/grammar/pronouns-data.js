@@ -1,6 +1,6 @@
 /* ═════════════════════════════════════════════════════════
    pronouns-data.js — the pronoun table of the Pronouns game
-   (grammar/01_pronouns.html). Its forms follow the Pronouns
+   (grammar/02_pronouns.html). Its forms follow the Pronouns
    section of "Informal Description of Telugu Grammar" (Malik);
    the dative column is added here (the oblique + -కి / -కు).
    Exposes window.TeluguPronouns.
@@ -30,16 +30,28 @@
              belongs in that cell.
 
    How this differs from the doc's own tables
-     • The 3rd person is grouped by gender: Masculine, Feminine,
-       and Neuter, each with its Plural row. The plural of people
-       is one set of forms (వారు / వాళ్ళు …), so the Masculine and
-       Feminine Plural rows are the same, and so is the Masculine &
-       Feminine row Formal / Plural (the doc refers the formal
-       singular to the plural: one set of forms is both).
+     • The reflexive pronouns have a group of their own, first in
+       the 3rd person: తను (the doc's "informal masculine and
+       feminine") and its plural తాము, which the doc leaves out.
+       They refer back to the subject (రాము తన పుస్తకం, "Ramu's own
+       book") and, in everyday speech, తను is also a plain "he" or
+       "she" for someone already talked about. Neither is built on
+       ఈ / ఆ, so they have no Here / There. (When to choose తన over
+       అతని is practiced in sentences, in Declension.)
+     • The rest of the 3rd person is grouped by gender: Masculine,
+       Feminine, and Neuter. The plural of people is one set of
+       forms for men, women, or both, in two pairs:
+         Plural               వీళ్ళు / వాళ్ళు …  the everyday "they"
+         Honorific / Plural   వీరు / వారు …     the standard, more formal
+                                              "they", and also a very
+                                              respectful "he" or "she"
+                                              (the doc: "also commonly
+                                              used as a formal gender-
+                                              neutral singular pronoun")
+       Both rows are in the Masculine and in the Feminine group.
      • The doc's very informal neuter singular (it) refers to the
        very informal feminine row: Neuter Singular repeats it.
      • "Very informal" is called Casual here.
-     • తను has no Here / There: it is not built on ఈ / ఆ.
      • A form can sit in more than one cell (ఆయన is nominative and
        genitive; ఇది is she and it). Any cell that holds it is a
        right answer.
@@ -58,9 +70,10 @@
     { id: 'there', name: 'There' },
   ];
 
-  // The plural of people, the same for men and women (and the formal he or she)
-  const PEOPLE = [['వీరు/వీళ్ళు', 'వారు/వాళ్ళు'], ['వీరి/వీళ్ళ', 'వారి/వాళ్ళ'],
-                  ['వీరిని/వీళ్ళని', 'వారిని/వాళ్ళని'], ['వీరికి/వీళ్ళకు', 'వారికి/వాళ్ళకు']];
+  // The plural of people, the same for men and women: the everyday pair, and the standard one,
+  // which is also the honorific he or she
+  const THEY   = [['వీళ్ళు', 'వాళ్ళు'], ['వీళ్ళ', 'వాళ్ళ'], ['వీళ్ళని', 'వాళ్ళని'], ['వీళ్ళకు', 'వాళ్ళకు']];
+  const HONOR  = [['వీరు', 'వారు'], ['వీరి', 'వారి'], ['వీరిని', 'వారిని'], ['వీరికి', 'వారికి']];
   // Casual she, and it
   const IT     = [['ఇది', 'అది'], ['దీని', 'దాని'], ['దీన్ని', 'దాన్ని'], ['దీనికి', 'దానికి']];
 
@@ -74,6 +87,10 @@
       { label: 'Informal',        en: 'you, informal',         cells: ['నువ్వు', 'నీ', 'నిన్ను', 'నీకు'] },
       { label: 'Formal / Plural', en: 'you, formal or plural', cells: ['మీరు', 'మీ', 'మిమ్మల్ని', 'మీకు'] },
     ] },
+    { title: '3rd Person · Reflexive', rows: [
+      { label: 'Singular', en: 'he or she (oneself)', cells: ['తను', 'తన', 'తనను', 'తనకు'] },
+      { label: 'Plural',   en: 'they (themselves)',   cells: ['తాము', 'తమ', 'తమను', 'తమకు'] },
+    ] },
     { title: '3rd Person · Masculine', split: true, rows: [
       { label: 'Casual',   en: 'he, casual',
         cells: [['వీడు', 'వాడు'], ['వీడి', 'వాడి'], ['వీడిని', 'వాడిని'], ['వీడికి', 'వాడికి']] },
@@ -81,7 +98,8 @@
         cells: [['ఇతను/ఇతడు', 'అతను/అతడు'], ['ఇతని/ఇతడి', 'అతని/అతడి'], ['ఇతన్ని/ఇతడిని', 'అతన్ని/అతడిని'], ['ఇతనికి/ఇతడికి', 'అతనికి/అతడికి']] },
       { label: 'Formal',   en: 'he, formal',
         cells: [['ఈయన', 'ఆయన'], ['ఈయన', 'ఆయన'], ['ఈయనను', 'ఆయనను'], ['ఈయనకు', 'ఆయనకు']] },
-      { label: 'Plural',   en: 'they, masculine', cells: PEOPLE },
+      { label: 'Plural',             en: 'they (people)',        cells: THEY },
+      { label: 'Honorific / Plural', en: 'he, honorific; or they', cells: HONOR },
     ] },
     { title: '3rd Person · Feminine', split: true, rows: [
       { label: 'Casual',   en: 'she, casual', cells: IT },
@@ -89,11 +107,8 @@
         cells: [['ఈమె', 'ఆమె'], ['ఈమె', 'ఆమె'], ['ఈమెను', 'ఆమెను'], ['ఈమెకు', 'ఆమెకు']] },
       { label: 'Formal',   en: 'she, formal',
         cells: [['ఈవిడ', 'ఆవిడ'], ['ఈవిడ', 'ఆవిడ'], ['ఈవిడను', 'ఆవిడను'], ['ఈవిడకు', 'ఆవిడకు']] },
-      { label: 'Plural',   en: 'they, feminine', cells: PEOPLE },
-    ] },
-    { title: '3rd Person · Masculine & Feminine', rows: [
-      { label: 'Informal', en: 'he or she, informal', cells: ['తను', 'తన', 'తనను', 'తనకు'] },
-      { label: 'Formal / Plural', en: 'he or she formal, or they', split: true, cells: PEOPLE },
+      { label: 'Plural',             en: 'they (people)',         cells: THEY },
+      { label: 'Honorific / Plural', en: 'she, honorific; or they', cells: HONOR },
     ] },
     { title: '3rd Person · Neuter', split: true, rows: [
       { label: 'Singular', en: 'it', cells: IT },

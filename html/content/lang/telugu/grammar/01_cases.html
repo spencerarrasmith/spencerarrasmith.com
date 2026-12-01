@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Cases</title>
+  <link rel="stylesheet" href="../game.css">
+  <style>
+    /* ── Cases-specific (everything shared lives in game.css) ── */
+
+    /* The card holds a whole sentence: as wide as the page allows, as tall as the sentence needs */
+    .char-card {
+      width: min(680px, 100%);
+      aspect-ratio: auto;
+      height: auto;
+      min-height: 132px;
+      padding: 18px 18px 16px;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* The Telugu, word by word. The words to sort are underlined in the highlight color.
+       With "Show each word's sound and meaning", both are written under every word. */
+    .sn-te { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 4px 14px; }
+    .sn-te .w { display: grid; justify-items: center; gap: 1px; }
+    .sn-te .t { font-family: var(--font-te), 'Noto Sans', sans-serif; font-size: 1.9rem; line-height: 1.45; color: var(--text); }
+    .sn-te .w.hl .tw { color: var(--accent-light); box-shadow: inset 0 -2px 0 var(--accent-light); }   /* the word, not its comma or period */
+    .sn-te .s, .sn-te .g { display: none; }
+    .wbw .sn-te .s { display: block; font-size: 12px; color: var(--text-dim); }
+    .wbw .sn-te .g { display: block; font-size: 11.5px; color: var(--text-muted); font-style: italic; }
+    .wbw .sn-te .w.hl .s { color: var(--accent-light); }
+
+    /* The English, the stretch for the words to sort in bold */
+    .sn-en { font-size: 14.5px; line-height: 1.45; color: var(--text-dim); text-align: center; }
+    .sn-en b { font-weight: 400; }
+    .sn-en b.hl { font-weight: 600; color: var(--accent-light); }
+    .no-en .sn-en { display: none; }
+
+    /* The line under the card can run long (sound · case · ending): let it wrap */
+    .feedback { height: auto; min-height: 20px; text-align: center; justify-content: center; line-height: 1.35; }
+
+    /* The eight cases: the answer keys, in the traditional order */
+    .cs-area { flex: 1; min-height: 0; overflow-y: auto; padding-bottom: calc(16px + var(--safe-bottom)); }
+    .cs-keys {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .cs-key {
+      display: grid;
+      align-content: center;
+      justify-items: center;
+      gap: 2px;
+      min-height: 58px;
+      padding: 8px 4px;
+      background: var(--surface-up);
+      border: 0;
+      border-radius: var(--radius);
+      box-shadow: var(--elev-1);
+      color: var(--text);
+      font: inherit;
+      cursor: pointer;
+      user-select: none;
+      transition: background-color var(--quick) var(--ease), color var(--quick) var(--ease);
+    }
+    .cs-key .nm { font-size: 14px; font-weight: 600; }
+    .cs-key .ak { font-size: 11px; color: var(--text-muted); }
+    .cs-key:hover  { background: var(--surface-hi); color: var(--accent-light); }
+    .cs-key:active { background: var(--surface-hi) linear-gradient(var(--press), var(--press)); }
+    .cs-key:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 1px; }
+    .cs-key.ok  { background: var(--success-dim); box-shadow: inset 0 -2px 0 var(--success); color: var(--success); }
+    .cs-key.err { background: var(--error-dim);   box-shadow: inset 0 -2px 0 var(--error);   color: var(--error); }
+    .cs-key.ok .ak, .cs-key.err .ak { color: inherit; }
+
+    @media (max-width: 520px) {
+      .g-main { gap: 10px; padding: 12px 8px 0; }
+      .char-card { min-height: 112px; padding: 14px 10px 12px; }
+      .sn-te { gap: 2px 10px; }
+      .sn-te .t { font-size: 1.5rem; }
+      .cs-keys { gap: 5px; }
+      .cs-key { min-height: 52px; padding: 6px 2px; }
+      .cs-key .nm { font-size: 12px; }
+      .cs-key .ak { font-size: 9.5px; }
+    }
+  </style>
+</head>
+<body>
+<div class="game-wrap">
+
+  <!-- ── Progress header ── -->
+  <header class="g-header">
+    <div class="g-header-top">
+      <div class="g-title-row">
+        <span class="g-title" id="g-title">Cases</span>
+      </div>
+      <div class="g-right">
+        <div class="g-stats">
+          <span>Remaining&nbsp;<span class="g-stat-val" id="s-rem">0</span></span>
+          <span>Correct&nbsp;<span class="g-stat-val" id="s-done">0</span>/<span class="g-stat-val" id="s-total">0</span></span>
+          <span class="g-lives" id="s-lives" role="img"></span>
+        </div>
+      </div>
+    </div>
+    <div class="g-prog-track">
+      <div class="g-prog-fill" id="prog-fill"></div>
+    </div>
+  </header>
+
+  <!-- ── Game main ── -->
+  <div class="g-main" id="g-main">
+    <div class="card-area">
+      <div class="char-card" id="char-card">
+        <div class="sn-te" id="sn-te"></div>
+        <div class="sn-en" id="sn-en" lang="en"></div>
+      </div>
+      <div class="feedback" id="feedback"></div>
+    </div>
+    <div class="cs-area">
+      <div class="cs-keys" id="cs-keys"></div>
+    </div>
+  </div>
+
+  <!-- ── Complete screen (filled in by game-core.js) ── -->
+  <div class="g-complete" id="g-complete"></div>
+
+</div>
+
+<script src="../settings.js"></script>
+<script src="../telugu-data.js"></script>
+<script src="../progress.js"></script>
+<script src="../game-core.js"></script>
+<script src="../game-setup.js"></script>
+<script src="cases-data.js"></script>
+<script>
+if (!window.TeluguData)  throw new Error('../telugu-data.js was not found');
+if (!window.GameCore)    throw new Error('../game-core.js was not found');
+if (!window.GameSetup)   throw new Error('../game-setup.js was not found');
+if (!window.TeluguCases) throw new Error('cases-data.js was not found');
+
+/* ─────────────────────────────────────────────────────────
+   THE GAME
+   The card shows a simple sentence in Telugu, the words to sort
+   underlined, and its English under it (the matching stretch in
+   bold). The player taps the case those words are in: one of the
+   eight keys, in the traditional order (keys 1–8 work too). A
+   sentence with two things to sort comes up twice, once for each.
+
+   Options (the setup popup): the English sentence (on), each
+   word's sound and meaning under it (off), the right key lit after
+   a wrong one, missed sentences coming back.
+
+   The round itself (deck, counters, re-queuing a missed card, the
+   complete screen, the record of each session) is game-core.js.
+   The popup that opens first is game-setup.js.
+───────────────────────────────────────────────────────── */
+const GAME = 'grammar-cases';            // the tile id in units.js
+const C    = TeluguCases;
+const N    = TeluguData.notation;        // how sounds are written: IPA or ISO, chosen on the home page
+const { $, esc } = GameCore;
+
+const syl   = t => TeluguData.syllables(t);
+const sound = text => N.wrap(text.split(' ').map(t => N.word(syl(t))).join(' '));
+
+/* ─────────────────────────────────────────────────────────
+   THE KEYS
+───────────────────────────────────────────────────────── */
+$('cs-keys').innerHTML = C.CASES.map((c, i) => `
+  <button type="button" class="cs-key" data-case="${c.id}" aria-label="${esc(c.name + ', ' + c.aka)}" aria-keyshortcuts="${i + 1}">
+    <span class="nm">${esc(c.name)}</span><span class="ak">${esc(c.aka)}</span>
+  </button>`).join('');
+const keyFor = id => document.querySelector(`.cs-key[data-case="${id}"]`);
+document.querySelectorAll('.cs-key').forEach(b => b.addEventListener('click', () => onAnswer(C.CASES.find(c => c.id === b.dataset.case), b)));
+document.addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || !/^[1-8]$/.test(e.key) || setup.isOpen) return;
+  const c = C.CASES[+e.key - 1]; onAnswer(c, keyFor(c.id));
+});
+
+/* ─────────────────────────────────────────────────────────
+   RENDER CURRENT CARD
+───────────────────────────────────────────────────────── */
+function renderCard(card) {
+  const s = card.s, last = s.words.length - 1;
+  $('sn-te').innerHTML = s.words.map((w, k) => {
+    const hl = k >= card.from && k < card.to;
+    const mark = (w.kase === 'voc' && k < last ? ',' : '') + (k === last ? s.end : '');   // a comma after a name called, the English mark at the end
+    return `<span class="w${hl ? ' hl' : ''}"><span class="t"><span class="tw">${esc(w.t)}</span>${mark}</span><span class="s">${esc(N.word(syl(w.t)))}</span><span class="g">${esc(w.gl)}</span></span>`;
+  }).join('');
+  $('sn-en').innerHTML = C.enHTML(s);
+  $('sn-en').querySelectorAll('b').forEach(b => b.classList.toggle('hl', b.dataset.case === card.kase.id));
+  showOptions();
+}
+
+// The two display options take effect at once (they are in the popup, over a dealt card)
+function showOptions() {
+  $('char-card').classList.toggle('no-en', !$('show-english').checked);
+  $('char-card').classList.toggle('wbw', $('word-by-word').checked);
+}
+
+/* ─────────────────────────────────────────────────────────
+   ANSWER HANDLER
+   Right: the line under the card gives the words' sound, the case,
+   and its ending. Wrong: it says which case was tapped, never the
+   answer; with "Highlight correct answer" the right key lights up.
+───────────────────────────────────────────────────────── */
+function onAnswer(kase, btn) {
+  if (game.locked || !game.current) return;
+  const cur = game.current, ok = kase === cur.kase;
+  btn.classList.add(ok ? 'ok' : 'err');
+  const right = !ok && $('highlight-correct').checked ? keyFor(cur.kase.id) : null;
+  if (right) right.classList.add('ok');
+  game.judge(ok, {
+    feedback: ok ? `✓  ${sound(cur.text)}  ·  ${kase.name}  ·  ${kase.mark}` : `✗  ${kase.name}`,
+    miss: { key: cur.text + ' | ' + C.enText(cur.s), prompt: cur.text, answer: cur.kase.name + ' (' + cur.kase.aka + ')', note: C.enText(cur.s) },
+    after() {
+      btn.classList.remove('ok', 'err');
+      if (right) right.classList.remove('ok');
+    },
+  });
+}
+
+/* ─────────────────────────────────────────────────────────
+   THE ROUND  (game-core.js)
+───────────────────────────────────────────────────────── */
+const pool = () => C.cards;              // 56 things to sort, in 44 sentences
+const game = GameCore.create({
+  id:    GAME,
+  errMs: 1500,                           // a wrong pick stays on screen for a second and a half
+  pool,
+  onRetry: () => openSetup(),            // "Play Again" asks how to play the next session
+  render:   renderCard,
+  doneText: g => `All ${g.total} sorted into their cases.`,
+});
+
+/* ─────────────────────────────────────────────────────────
+   SESSION SETUP  (game-setup.js)
+───────────────────────────────────────────────────────── */
+const setup = GameSetup.create({
+  title:   'Cases',
+  home:    '../index.html',
+  options: [
+    { id: 'show-english',      label: 'Show the English sentence', checked: true },
+    { id: 'word-by-word',      label: 'Show each word’s sound and meaning' },
+    { id: 'highlight-correct', label: 'Highlight correct answer', checked: true, setting: 'highlightCorrect' },
+    { id: 'missed-again',      label: 'Missed guesses reappear', checked: true, setting: 'missedAgain' },
+  ],
+  max: () => pool().length,
+  onStart(v) {
+    game.start({ size: v.rounds, misses: v.misses, again: $('missed-again').checked });
+  },
+});
+// leave: Cancel goes back to Home (only when the page has just opened and nothing was played)
+const openSetup = (leave = false) => setup.open({ leave });
+['show-english', 'word-by-word'].forEach(id => $(id).addEventListener('change', showOptions));
+
+game.start();                            // a round is dealt behind the popup; Start deals the one that is played
+openSetup(true);
+</script>
+</body>
+</html>
