@@ -1,0 +1,7563 @@
+{
+ "version": 1,
+ "cards": [
+  {
+   "category": "succeed",
+   "person": "George W. Bush",
+   "location": "United States",
+   "date": "2009 CE",
+   "answers": [
+    "Barack Obama",
+    "Obama"
+   ],
+   "fame": 343,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0000"
+  },
+  {
+   "category": "succeed",
+   "person": "Joe Biden",
+   "location": "United States",
+   "date": "2025 CE",
+   "answers": [
+    "Donald Trump",
+    "Trump"
+   ],
+   "fame": 340,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0001"
+  },
+  {
+   "category": "succeed",
+   "person": "Barack Obama",
+   "location": "United States",
+   "date": "2017 CE",
+   "answers": [
+    "Donald Trump",
+    "Trump"
+   ],
+   "fame": 340,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0002"
+  },
+  {
+   "category": "succeed",
+   "person": "Paul von Hindenburg",
+   "location": "German Reich",
+   "date": "1934 CE",
+   "answers": [
+    "Adolf Hitler",
+    "Hitler"
+   ],
+   "fame": 329,
+   "source": "wikidata",
+   "office": "president of Germany",
+   "id": "s0003"
+  },
+  {
+   "category": "succeed",
+   "person": "Kurt von Schleicher",
+   "location": "German Reich",
+   "date": "1933 CE",
+   "answers": [
+    "Adolf Hitler",
+    "Hitler"
+   ],
+   "fame": 329,
+   "source": "wikidata",
+   "office": "Reich Chancellor",
+   "id": "s0004"
+  },
+  {
+   "category": "succeed",
+   "person": "Dmitry Medvedev",
+   "location": "Russia",
+   "date": "2012 CE",
+   "answers": [
+    "Vladimir Putin",
+    "Putin"
+   ],
+   "fame": 317,
+   "source": "wikidata",
+   "office": "President of Russia",
+   "id": "s0005"
+  },
+  {
+   "category": "succeed",
+   "person": "Boris Yeltsin",
+   "location": "Russia",
+   "date": "1999 CE",
+   "answers": [
+    "Vladimir Putin",
+    "Putin"
+   ],
+   "fame": 317,
+   "source": "wikidata",
+   "office": "President of Russia",
+   "id": "s0006"
+  },
+  {
+   "category": "succeed",
+   "person": "Jimmy Carter",
+   "location": "United States",
+   "date": "1981 CE",
+   "answers": [
+    "Ronald Reagan",
+    "Reagan"
+   ],
+   "fame": 306,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0007"
+  },
+  {
+   "category": "succeed",
+   "person": "F. W. de Klerk",
+   "location": "South Africa",
+   "date": "1994 CE",
+   "answers": [
+    "Nelson Mandela",
+    "Mandela"
+   ],
+   "fame": 298,
+   "source": "wikidata",
+   "office": "President of South Africa",
+   "id": "s0008"
+  },
+  {
+   "category": "succeed",
+   "person": "James Buchanan",
+   "location": "United States",
+   "date": "1861 CE",
+   "answers": [
+    "Abraham Lincoln",
+    "Abe Lincoln",
+    "Lincoln"
+   ],
+   "fame": 297,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0009"
+  },
+  {
+   "category": "succeed",
+   "person": "Louis XVIII of France",
+   "location": "France",
+   "date": "1815 CE",
+   "answers": [
+    "Napoleon",
+    "Napoleon Bonaparte",
+    "Bonaparte",
+    "Napoleon I"
+   ],
+   "fame": 289,
+   "source": "wikidata",
+   "office": "French co-prince of Andorra",
+   "id": "s0010"
+  },
+  {
+   "category": "succeed",
+   "person": "Bill Clinton",
+   "location": "United States",
+   "date": "2001 CE",
+   "answers": [
+    "George W. Bush",
+    "Dubya",
+    "George Bush",
+    "Bush"
+   ],
+   "fame": 282,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0011"
+  },
+  {
+   "category": "succeed",
+   "person": "Vyacheslav Molotov",
+   "location": "Soviet Union",
+   "date": "1941 CE",
+   "answers": [
+    "Joseph Stalin",
+    "Josef Stalin",
+    "Iosif Stalin",
+    "Stalin"
+   ],
+   "fame": 281,
+   "source": "wikidata",
+   "office": "Chairman of the Council of People's Commissars",
+   "id": "s0012"
+  },
+  {
+   "category": "succeed",
+   "person": "Donald Trump",
+   "location": "United States",
+   "date": "2021 CE",
+   "answers": [
+    "Joe Biden",
+    "Joseph Biden",
+    "Biden"
+   ],
+   "fame": 279,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0013"
+  },
+  {
+   "category": "succeed",
+   "person": "Darius III",
+   "location": "Ancient Egypt",
+   "date": "330 BCE",
+   "answers": [
+    "Alexander the Great",
+    "Alexander"
+   ],
+   "fame": 267,
+   "source": "wikidata",
+   "office": "pharaoh",
+   "id": "s0014"
+  },
+  {
+   "category": "succeed",
+   "person": "Neville Chamberlain",
+   "location": "United Kingdom",
+   "date": "1940 CE",
+   "answers": [
+    "Winston Churchill",
+    "Churchill"
+   ],
+   "fame": 266,
+   "source": "wikidata",
+   "office": "Prime Minister of the United Kingdom",
+   "id": "s0015"
+  },
+  {
+   "category": "succeed",
+   "person": "Clement Attlee",
+   "location": "United Kingdom",
+   "date": "1951 CE",
+   "answers": [
+    "Winston Churchill",
+    "Churchill"
+   ],
+   "fame": 266,
+   "source": "wikidata",
+   "office": "Prime Minister of the United Kingdom",
+   "id": "s0016"
+  },
+  {
+   "category": "succeed",
+   "person": "George VI",
+   "location": "United Kingdom",
+   "date": "1952 CE",
+   "answers": [
+    "Elizabeth II"
+   ],
+   "fame": 256,
+   "source": "wikidata",
+   "office": "monarch of Canada",
+   "id": "s0017"
+  },
+  {
+   "category": "succeed",
+   "person": "Dwight D. Eisenhower",
+   "location": "United States",
+   "date": "1961 CE",
+   "answers": [
+    "John F. Kennedy",
+    "JFK",
+    "Jack Kennedy",
+    "John Kennedy",
+    "Kennedy"
+   ],
+   "fame": 252,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0018"
+  },
+  {
+   "category": "succeed",
+   "person": "Herbert Hoover",
+   "location": "United States",
+   "date": "1933 CE",
+   "answers": [
+    "Franklin Delano Roosevelt",
+    "FDR",
+    "Franklin D. Roosevelt",
+    "Franklin Roosevelt",
+    "Roosevelt"
+   ],
+   "fame": 250,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0019"
+  },
+  {
+   "category": "succeed",
+   "person": "Benedict XVI",
+   "location": "Vatican City",
+   "date": "2013 CE",
+   "answers": [
+    "Pope Francis"
+   ],
+   "fame": 240,
+   "source": "wikidata",
+   "office": "Pope",
+   "id": "s0020"
+  },
+  {
+   "category": "succeed",
+   "person": "George H. W. Bush",
+   "location": "United States",
+   "date": "1993 CE",
+   "answers": [
+    "Bill Clinton",
+    "William Clinton",
+    "Clinton"
+   ],
+   "fame": 225,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0021"
+  },
+  {
+   "category": "succeed",
+   "person": "John Adams",
+   "location": "United States",
+   "date": "1801 CE",
+   "answers": [
+    "Thomas Jefferson",
+    "Jefferson"
+   ],
+   "fame": 225,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0022"
+  },
+  {
+   "category": "succeed",
+   "person": "Philippe Pétain",
+   "location": "France",
+   "date": "1944 CE",
+   "answers": [
+    "Charles de Gaulle",
+    "De Gaulle",
+    "Gaulle"
+   ],
+   "fame": 224,
+   "source": "wikidata",
+   "office": "French co-prince of Andorra",
+   "id": "s0023"
+  },
+  {
+   "category": "succeed",
+   "person": "Gerhard Schröder",
+   "location": "Germany",
+   "date": "2005 CE",
+   "answers": [
+    "Angela Merkel",
+    "Merkel"
+   ],
+   "fame": 222,
+   "source": "wikidata",
+   "office": "Federal Chancellor of Germany",
+   "id": "s0024"
+  },
+  {
+   "category": "succeed",
+   "person": "Nicolas Sarkozy",
+   "location": "France",
+   "date": "2012 CE",
+   "answers": [
+    "François Hollande",
+    "Hollande"
+   ],
+   "fame": 217,
+   "source": "wikidata",
+   "office": "French co-prince of Andorra",
+   "id": "s0025"
+  },
+  {
+   "category": "succeed",
+   "person": "Petro Poroshenko",
+   "location": "Ukraine",
+   "date": "2019 CE",
+   "answers": [
+    "Volodymyr Zelenskyy",
+    "Zelensky",
+    "Zelenskiy",
+    "Zelenskyi",
+    "Volodymyr Zelensky",
+    "Zelenskyy"
+   ],
+   "fame": 215,
+   "source": "wikidata",
+   "office": "President of Ukraine",
+   "id": "s0026"
+  },
+  {
+   "category": "succeed",
+   "person": "James Callaghan",
+   "location": "United Kingdom",
+   "date": "1979 CE",
+   "answers": [
+    "Margaret Thatcher",
+    "Thatcher"
+   ],
+   "fame": 211,
+   "source": "wikidata",
+   "office": "Prime Minister of the United Kingdom",
+   "id": "s0027"
+  },
+  {
+   "category": "succeed",
+   "person": "John Paul I",
+   "location": "Vatican City",
+   "date": "1978 CE",
+   "answers": [
+    "John Paul II"
+   ],
+   "fame": 210,
+   "source": "wikidata",
+   "office": "Pope",
+   "id": "s0028"
+  },
+  {
+   "category": "succeed",
+   "person": "François Hollande",
+   "location": "France",
+   "date": "2017 CE",
+   "answers": [
+    "Emmanuel Macron",
+    "Macron"
+   ],
+   "fame": 205,
+   "source": "wikidata",
+   "office": "President of the French Republic",
+   "id": "s0029"
+  },
+  {
+   "category": "succeed",
+   "person": "Gerald Ford",
+   "location": "United States",
+   "date": "1977 CE",
+   "answers": [
+    "Jimmy Carter",
+    "James Carter",
+    "Carter"
+   ],
+   "fame": 202,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0030"
+  },
+  {
+   "category": "succeed",
+   "person": "John Paul II",
+   "location": "Vatican City",
+   "date": "2005 CE",
+   "answers": [
+    "Benedict XVI"
+   ],
+   "fame": 200,
+   "source": "wikidata",
+   "office": "Pope",
+   "id": "s0031"
+  },
+  {
+   "category": "succeed",
+   "person": "Franklin Delano Roosevelt",
+   "location": "United States",
+   "date": "1945 CE",
+   "answers": [
+    "Harry S. Truman",
+    "Harry Truman",
+    "Truman"
+   ],
+   "fame": 200,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0032"
+  },
+  {
+   "category": "succeed",
+   "person": "Ronald Reagan",
+   "location": "United States",
+   "date": "1989 CE",
+   "answers": [
+    "George H. W. Bush",
+    "George Bush",
+    "Bush"
+   ],
+   "fame": 198,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0033"
+  },
+  {
+   "category": "succeed",
+   "person": "William McKinley",
+   "location": "United States",
+   "date": "1901 CE",
+   "answers": [
+    "Theodore Roosevelt",
+    "Teddy Roosevelt",
+    "TR",
+    "Roosevelt"
+   ],
+   "fame": 196,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0034"
+  },
+  {
+   "category": "succeed",
+   "person": "Lyndon B. Johnson",
+   "location": "United States",
+   "date": "1969 CE",
+   "answers": [
+    "Richard Nixon",
+    "Nixon"
+   ],
+   "fame": 194,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0035"
+  },
+  {
+   "category": "succeed",
+   "person": "Mary I",
+   "location": "Kingdom of England",
+   "date": "1558 CE",
+   "answers": [
+    "Elizabeth I of England",
+    "Elizabeth I"
+   ],
+   "fame": 194,
+   "source": "wikidata",
+   "office": "King of Ireland",
+   "id": "s0036"
+  },
+  {
+   "category": "succeed",
+   "person": "Hu Jintao",
+   "location": "People's Republic of China",
+   "date": "2013 CE",
+   "answers": [
+    "Xi Jinping",
+    "Xi"
+   ],
+   "fame": 192,
+   "source": "wikidata",
+   "office": "President of the People's Republic of China",
+   "id": "s0037"
+  },
+  {
+   "category": "succeed",
+   "person": "Harry S. Truman",
+   "location": "United States",
+   "date": "1953 CE",
+   "answers": [
+    "Dwight D. Eisenhower",
+    "Ike",
+    "Dwight Eisenhower",
+    "Eisenhower"
+   ],
+   "fame": 192,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0038"
+  },
+  {
+   "category": "succeed",
+   "person": "William Howard Taft",
+   "location": "United States",
+   "date": "1913 CE",
+   "answers": [
+    "Woodrow Wilson",
+    "Wilson"
+   ],
+   "fame": 191,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0039"
+  },
+  {
+   "category": "succeed",
+   "person": "Akihito",
+   "location": "Japan",
+   "date": "2019 CE",
+   "answers": [
+    "Naruhito"
+   ],
+   "fame": 189,
+   "source": "wikidata",
+   "office": "Emperor of Japan",
+   "id": "s0040"
+  },
+  {
+   "category": "succeed",
+   "person": "George Washington",
+   "location": "United States",
+   "date": "1797 CE",
+   "answers": [
+    "John Adams",
+    "Adams"
+   ],
+   "fame": 187,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0041"
+  },
+  {
+   "category": "succeed",
+   "person": "Abdullah Gül",
+   "location": "Turkey",
+   "date": "2014 CE",
+   "answers": [
+    "Recep Tayyip Erdoğan",
+    "Recep Erdoğan",
+    "Erdoğan"
+   ],
+   "fame": 186,
+   "source": "wikidata",
+   "office": "President of Turkey",
+   "id": "s0042"
+  },
+  {
+   "category": "succeed",
+   "person": "Louis XIII of France",
+   "location": "Kingdom of France",
+   "date": "1643 CE",
+   "answers": [
+    "Louis XIV of France",
+    "Louis XIV"
+   ],
+   "fame": 185,
+   "source": "wikidata",
+   "office": "King of France and Navarre",
+   "id": "s0043"
+  },
+  {
+   "category": "succeed",
+   "person": "William IV",
+   "location": "United Kingdom of Great Britain and Ireland",
+   "date": "1837 CE",
+   "answers": [
+    "Victoria"
+   ],
+   "fame": 178,
+   "source": "wikidata",
+   "office": "monarch of the United Kingdom of Great Britain and Ireland",
+   "id": "s0044"
+  },
+  {
+   "category": "succeed",
+   "person": "Antoninus Pius",
+   "location": "Ancient Rome",
+   "date": "161 CE",
+   "answers": [
+    "Marcus Aurelius",
+    "Aurelius"
+   ],
+   "fame": 178,
+   "source": "wikidata",
+   "office": "Roman emperor",
+   "id": "s0045"
+  },
+  {
+   "category": "succeed",
+   "person": "Kim Jong-il",
+   "location": "North Korea",
+   "date": "2011 CE",
+   "answers": [
+    "Kim Jong-un",
+    "Kim Jongun"
+   ],
+   "fame": 178,
+   "source": "wikidata",
+   "office": "Supreme Leader of North Korea",
+   "id": "s0046"
+  },
+  {
+   "category": "succeed",
+   "person": "Thomas Jefferson",
+   "location": "United States",
+   "date": "1809 CE",
+   "answers": [
+    "James Madison",
+    "Madison"
+   ],
+   "fame": 177,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0047"
+  },
+  {
+   "category": "succeed",
+   "person": "Elizabeth II",
+   "location": "United Kingdom",
+   "date": "2022 CE",
+   "answers": [
+    "Charles III"
+   ],
+   "fame": 177,
+   "source": "wikidata",
+   "office": "monarch of New Zealand",
+   "id": "s0048"
+  },
+  {
+   "category": "succeed",
+   "person": "Pope Francis",
+   "location": "Vatican City",
+   "date": "2025 CE",
+   "answers": [
+    "Leo XIV"
+   ],
+   "fame": 177,
+   "source": "wikidata",
+   "office": "Pope",
+   "id": "s0049"
+  },
+  {
+   "category": "succeed",
+   "person": "John F. Kennedy",
+   "location": "United States",
+   "date": "1963 CE",
+   "answers": [
+    "Lyndon B. Johnson",
+    "LBJ",
+    "Lyndon Johnson",
+    "Johnson"
+   ],
+   "fame": 176,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0050"
+  },
+  {
+   "category": "succeed",
+   "person": "Wojciech Jaruzelski",
+   "location": "Poland",
+   "date": "1990 CE",
+   "answers": [
+    "Lech Wałęsa",
+    "Wałęsa"
+   ],
+   "fame": 176,
+   "source": "wikidata",
+   "office": "President of the Republic of Poland",
+   "id": "s0051"
+  },
+  {
+   "category": "succeed",
+   "person": "Richard Nixon",
+   "location": "United States",
+   "date": "1974 CE",
+   "answers": [
+    "Gerald Ford",
+    "Ford"
+   ],
+   "fame": 175,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0052"
+  },
+  {
+   "category": "succeed",
+   "person": "Yair Lapid",
+   "location": "Israel",
+   "date": "2022 CE",
+   "answers": [
+    "Benjamin Netanyahu",
+    "Bibi",
+    "Netanyahu"
+   ],
+   "fame": 175,
+   "source": "wikidata",
+   "office": "Prime Minister of Israel",
+   "id": "s0053"
+  },
+  {
+   "category": "succeed",
+   "person": "Shimon Peres",
+   "location": "Israel",
+   "date": "1996 CE",
+   "answers": [
+    "Benjamin Netanyahu",
+    "Bibi",
+    "Netanyahu"
+   ],
+   "fame": 175,
+   "source": "wikidata",
+   "office": "Prime Minister of Israel",
+   "id": "s0054"
+  },
+  {
+   "category": "succeed",
+   "person": "Ehud Olmert",
+   "location": "Israel",
+   "date": "2009 CE",
+   "answers": [
+    "Benjamin Netanyahu",
+    "Bibi",
+    "Netanyahu"
+   ],
+   "fame": 175,
+   "source": "wikidata",
+   "office": "Prime Minister of Israel",
+   "id": "s0055"
+  },
+  {
+   "category": "succeed",
+   "person": "Manmohan Singh",
+   "location": "India",
+   "date": "2014 CE",
+   "answers": [
+    "Narendra Modi",
+    "Modi"
+   ],
+   "fame": 175,
+   "source": "wikidata",
+   "office": "Prime Minister of India",
+   "id": "s0056"
+  },
+  {
+   "category": "succeed",
+   "person": "Vladimir Putin",
+   "location": "Russia",
+   "date": "2008 CE",
+   "answers": [
+    "Dmitry Medvedev",
+    "Dmitri Medvedev",
+    "Medvedev"
+   ],
+   "fame": 170,
+   "source": "wikidata",
+   "office": "Prime Minister of Russia",
+   "id": "s0057"
+  },
+  {
+   "category": "succeed",
+   "person": "James Monroe",
+   "location": "United States",
+   "date": "1825 CE",
+   "answers": [
+    "John Quincy Adams",
+    "John Adams",
+    "Adams"
+   ],
+   "fame": 167,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0058"
+  },
+  {
+   "category": "succeed",
+   "person": "John Quincy Adams",
+   "location": "United States",
+   "date": "1829 CE",
+   "answers": [
+    "Andrew Jackson",
+    "Jackson"
+   ],
+   "fame": 166,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0059"
+  },
+  {
+   "category": "succeed",
+   "person": "Jair Bolsonaro",
+   "location": "Brazil",
+   "date": "2023 CE",
+   "answers": [
+    "Luiz Inácio Lula da Silva",
+    "Lula",
+    "Lula da Silva",
+    "Silva",
+    "da Silva"
+   ],
+   "fame": 165,
+   "source": "wikidata",
+   "office": "President of Brazil",
+   "id": "s0060"
+  },
+  {
+   "category": "succeed",
+   "person": "Fernando Henrique Cardoso",
+   "location": "Brazil",
+   "date": "2003 CE",
+   "answers": [
+    "Luiz Inácio Lula da Silva",
+    "Lula",
+    "Lula da Silva",
+    "Silva",
+    "da Silva"
+   ],
+   "fame": 165,
+   "source": "wikidata",
+   "office": "President of Brazil",
+   "id": "s0061"
+  },
+  {
+   "category": "succeed",
+   "person": "Giuliano Amato",
+   "location": "Italy",
+   "date": "2001 CE",
+   "answers": [
+    "Silvio Berlusconi",
+    "Berlusconi"
+   ],
+   "fame": 164,
+   "source": "wikidata",
+   "office": "Prime Minister of Italy",
+   "id": "s0062"
+  },
+  {
+   "category": "succeed",
+   "person": "Carlo Azeglio Ciampi",
+   "location": "Italy",
+   "date": "1994 CE",
+   "answers": [
+    "Silvio Berlusconi",
+    "Berlusconi"
+   ],
+   "fame": 164,
+   "source": "wikidata",
+   "office": "Prime Minister of Italy",
+   "id": "s0063"
+  },
+  {
+   "category": "succeed",
+   "person": "Calvin Coolidge",
+   "location": "United States",
+   "date": "1929 CE",
+   "answers": [
+    "Herbert Hoover",
+    "Hoover"
+   ],
+   "fame": 164,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0064"
+  },
+  {
+   "category": "succeed",
+   "person": "Yoshihiko Noda",
+   "location": "Japan",
+   "date": "2012 CE",
+   "answers": [
+    "Shinzō Abe",
+    "Shinzō",
+    "Abe"
+   ],
+   "fame": 164,
+   "source": "wikidata",
+   "office": "Prime Minister of Japan",
+   "id": "s0065"
+  },
+  {
+   "category": "succeed",
+   "person": "Junichiro Koizumi",
+   "location": "Japan",
+   "date": "2006 CE",
+   "answers": [
+    "Shinzō Abe",
+    "Shinzō",
+    "Abe"
+   ],
+   "fame": 164,
+   "source": "wikidata",
+   "office": "Prime Minister of Japan",
+   "id": "s0066"
+  },
+  {
+   "category": "succeed",
+   "person": "Romano Prodi",
+   "location": "Italy",
+   "date": "2008 CE",
+   "answers": [
+    "Silvio Berlusconi",
+    "Berlusconi"
+   ],
+   "fame": 164,
+   "source": "wikidata",
+   "office": "Prime Minister of Italy",
+   "id": "s0067"
+  },
+  {
+   "category": "succeed",
+   "person": "Najib Razak",
+   "location": "Malaysia",
+   "date": "2018 CE",
+   "answers": [
+    "Mahathir Mohamad",
+    "Mahathir"
+   ],
+   "fame": 163,
+   "source": "wikidata",
+   "office": "Prime Minister of Malaysia",
+   "id": "s0068"
+  },
+  {
+   "category": "succeed",
+   "person": "Mohammad-Ali Rajai",
+   "location": "Iran",
+   "date": "1981 CE",
+   "answers": [
+    "Ali Khamenei",
+    "Khamenei"
+   ],
+   "fame": 162,
+   "source": "wikidata",
+   "office": "President of Iran",
+   "id": "s0069"
+  },
+  {
+   "category": "succeed",
+   "person": "Warren G. Harding",
+   "location": "United States",
+   "date": "1923 CE",
+   "answers": [
+    "Calvin Coolidge",
+    "Coolidge"
+   ],
+   "fame": 162,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0070"
+  },
+  {
+   "category": "succeed",
+   "person": "Andrew Johnson",
+   "location": "United States",
+   "date": "1869 CE",
+   "answers": [
+    "Ulysses S. Grant",
+    "Ulysses Grant",
+    "Grant"
+   ],
+   "fame": 161,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0071"
+  },
+  {
+   "category": "succeed",
+   "person": "Lenín Moreno",
+   "location": "Ecuador",
+   "date": "2021 CE",
+   "answers": [
+    "Guillermo Lasso",
+    "Lasso"
+   ],
+   "fame": 161,
+   "source": "wikidata",
+   "office": "President of Ecuador",
+   "id": "s0072"
+  },
+  {
+   "category": "succeed",
+   "person": "James Madison",
+   "location": "United States",
+   "date": "1817 CE",
+   "answers": [
+    "James Monroe",
+    "Monroe"
+   ],
+   "fame": 159,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0073"
+  },
+  {
+   "category": "succeed",
+   "person": "Emperor Taishō",
+   "location": "Empire of Japan",
+   "date": "1926 CE",
+   "answers": [
+    "Hirohito",
+    "Showa"
+   ],
+   "fame": 159,
+   "source": "wikidata",
+   "office": "Emperor of Japan",
+   "id": "s0074"
+  },
+  {
+   "category": "succeed",
+   "person": "John Major",
+   "location": "United Kingdom",
+   "date": "1997 CE",
+   "answers": [
+    "Tony Blair",
+    "Blair"
+   ],
+   "fame": 156,
+   "source": "wikidata",
+   "office": "Prime Minister of the United Kingdom",
+   "id": "s0075"
+  },
+  {
+   "category": "succeed",
+   "person": "Selim I",
+   "location": "Ottoman Empire",
+   "date": "1520 CE",
+   "answers": [
+    "Suleiman the Magnificent",
+    "Suleyman",
+    "Suleyman the Magnificent",
+    "Suleiman"
+   ],
+   "fame": 154,
+   "source": "wikidata",
+   "office": "sultan of the Ottoman Empire",
+   "id": "s0076"
+  },
+  {
+   "category": "succeed",
+   "person": "Peter III of Russia",
+   "location": "Russian Empire",
+   "date": "1762 CE",
+   "answers": [
+    "Catherine II of Russia",
+    "Catherine II"
+   ],
+   "fame": 154,
+   "source": "wikidata",
+   "office": "Emperor of all the Russias",
+   "id": "s0077"
+  },
+  {
+   "category": "succeed",
+   "person": "Abu Bakr",
+   "location": "Rashidun Caliphate",
+   "date": "634 CE",
+   "answers": [
+    "Umar ibn Al-Khattāb",
+    "Umar",
+    "Omar"
+   ],
+   "fame": 154,
+   "source": "wikidata",
+   "office": "Rashidun",
+   "id": "s0078"
+  },
+  {
+   "category": "succeed",
+   "person": "Uthman ibn Affan",
+   "location": "Rashidun Caliphate",
+   "date": "656 CE",
+   "answers": [
+    "Alī ibn Abī Ṭālib",
+    "Ali"
+   ],
+   "fame": 152,
+   "source": "wikidata",
+   "office": "Rashidun",
+   "id": "s0079"
+  },
+  {
+   "category": "succeed",
+   "person": "Michel Temer",
+   "location": "Brazil",
+   "date": "2019 CE",
+   "answers": [
+    "Jair Bolsonaro",
+    "Bolsonaro"
+   ],
+   "fame": 151,
+   "source": "wikidata",
+   "office": "President of Brazil",
+   "id": "s0080"
+  },
+  {
+   "category": "succeed",
+   "person": "Theresa May",
+   "location": "United Kingdom",
+   "date": "2019 CE",
+   "answers": [
+    "Boris Johnson",
+    "Johnson"
+   ],
+   "fame": 151,
+   "source": "wikidata",
+   "office": "Prime Minister of the United Kingdom",
+   "id": "s0081"
+  },
+  {
+   "category": "succeed",
+   "person": "David Cameron",
+   "location": "United Kingdom",
+   "date": "2016 CE",
+   "answers": [
+    "Theresa May",
+    "May"
+   ],
+   "fame": 149,
+   "source": "wikidata",
+   "office": "Prime Minister of the United Kingdom",
+   "id": "s0082"
+  },
+  {
+   "category": "succeed",
+   "person": "Rutherford B. Hayes",
+   "location": "United States",
+   "date": "1881 CE",
+   "answers": [
+    "James Abram Garfield",
+    "James Garfield",
+    "Garfield"
+   ],
+   "fame": 148,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0083"
+  },
+  {
+   "category": "succeed",
+   "person": "Theodore Roosevelt",
+   "location": "United States",
+   "date": "1909 CE",
+   "answers": [
+    "William Howard Taft",
+    "William Taft",
+    "Taft"
+   ],
+   "fame": 148,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0084"
+  },
+  {
+   "category": "succeed",
+   "person": "Andrew Jackson",
+   "location": "United States",
+   "date": "1837 CE",
+   "answers": [
+    "Martin Van Buren",
+    "Van Buren",
+    "Buren"
+   ],
+   "fame": 147,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0085"
+  },
+  {
+   "category": "succeed",
+   "person": "Chester A. Arthur",
+   "location": "United States",
+   "date": "1885 CE",
+   "answers": [
+    "Grover Cleveland",
+    "Cleveland"
+   ],
+   "fame": 146,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0086"
+  },
+  {
+   "category": "succeed",
+   "person": "Benjamin Harrison",
+   "location": "United States",
+   "date": "1893 CE",
+   "answers": [
+    "Grover Cleveland",
+    "Cleveland"
+   ],
+   "fame": 146,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0087"
+  },
+  {
+   "category": "succeed",
+   "person": "Mohammad Khatami",
+   "location": "Iran",
+   "date": "2005 CE",
+   "answers": [
+    "Mahmoud Ahmadinejad",
+    "Ahmadinejad"
+   ],
+   "fame": 146,
+   "source": "wikidata",
+   "office": "President of Iran",
+   "id": "s0088"
+  },
+  {
+   "category": "succeed",
+   "person": "John Tyler",
+   "location": "United States",
+   "date": "1845 CE",
+   "answers": [
+    "James K. Polk",
+    "James Polk",
+    "Polk"
+   ],
+   "fame": 146,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0089"
+  },
+  {
+   "category": "succeed",
+   "person": "Ananda Mahidol",
+   "location": "Thailand",
+   "date": "1946 CE",
+   "answers": [
+    "Bhumibol Adulyadej",
+    "Bhumibol",
+    "Rama IX",
+    "Adulyadej"
+   ],
+   "fame": 145,
+   "source": "wikidata",
+   "office": "King of Thailand",
+   "id": "s0090"
+  },
+  {
+   "category": "succeed",
+   "person": "Abraham Lincoln",
+   "location": "United States",
+   "date": "1865 CE",
+   "answers": [
+    "Andrew Johnson",
+    "Johnson"
+   ],
+   "fame": 145,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0091"
+  },
+  {
+   "category": "succeed",
+   "person": "Franklin Pierce",
+   "location": "United States",
+   "date": "1857 CE",
+   "answers": [
+    "James Buchanan",
+    "Buchanan"
+   ],
+   "fame": 144,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0092"
+  },
+  {
+   "category": "succeed",
+   "person": "William Henry Harrison",
+   "location": "United States",
+   "date": "1841 CE",
+   "answers": [
+    "John Tyler",
+    "Tyler"
+   ],
+   "fame": 144,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0093"
+  },
+  {
+   "category": "succeed",
+   "person": "James K. Polk",
+   "location": "United States",
+   "date": "1849 CE",
+   "answers": [
+    "Zachary Taylor",
+    "Taylor"
+   ],
+   "fame": 144,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0094"
+  },
+  {
+   "category": "succeed",
+   "person": "Woodrow Wilson",
+   "location": "United States",
+   "date": "1921 CE",
+   "answers": [
+    "Warren G. Harding",
+    "Warren Harding",
+    "Harding"
+   ],
+   "fame": 142,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0095"
+  },
+  {
+   "category": "succeed",
+   "person": "Stephen Harper",
+   "location": "United Kingdom",
+   "date": "2015 CE",
+   "answers": [
+    "Justin Trudeau",
+    "Trudeau"
+   ],
+   "fame": 142,
+   "source": "wikidata",
+   "office": "Prime Minister of Canada",
+   "id": "s0096"
+  },
+  {
+   "category": "succeed",
+   "person": "Grover Cleveland",
+   "location": "United States",
+   "date": "1897 CE",
+   "answers": [
+    "William McKinley",
+    "McKinley"
+   ],
+   "fame": 142,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0097"
+  },
+  {
+   "category": "succeed",
+   "person": "Martin Van Buren",
+   "location": "United States",
+   "date": "1841 CE",
+   "answers": [
+    "William Henry Harrison",
+    "William Harrison",
+    "Harrison"
+   ],
+   "fame": 141,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0098"
+  },
+  {
+   "category": "succeed",
+   "person": "Hugo Chávez",
+   "location": "Venezuela",
+   "date": "2013 CE",
+   "answers": [
+    "Nicolás Maduro",
+    "Maduro"
+   ],
+   "fame": 141,
+   "source": "wikidata",
+   "office": "President of Venezuela",
+   "id": "s0099"
+  },
+  {
+   "category": "succeed",
+   "person": "Zachary Taylor",
+   "location": "United States",
+   "date": "1850 CE",
+   "answers": [
+    "Millard Fillmore",
+    "Fillmore"
+   ],
+   "fame": 141,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0100"
+  },
+  {
+   "category": "succeed",
+   "person": "Ulysses S. Grant",
+   "location": "United States",
+   "date": "1877 CE",
+   "answers": [
+    "Rutherford B. Hayes",
+    "Rutherford Hayes",
+    "Hayes"
+   ],
+   "fame": 140,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0101"
+  },
+  {
+   "category": "succeed",
+   "person": "Adolf Hitler",
+   "location": "German Reich",
+   "date": "1945 CE",
+   "answers": [
+    "Joseph Goebbels",
+    "Goebbels"
+   ],
+   "fame": 140,
+   "source": "wikidata",
+   "office": "Reich Chancellor",
+   "id": "s0102"
+  },
+  {
+   "category": "succeed",
+   "person": "Millard Fillmore",
+   "location": "United States",
+   "date": "1853 CE",
+   "answers": [
+    "Franklin Pierce",
+    "Pierce"
+   ],
+   "fame": 139,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0103"
+  },
+  {
+   "category": "succeed",
+   "person": "Claudius",
+   "location": "Roman Empire",
+   "date": "54 CE",
+   "answers": [
+    "Nero"
+   ],
+   "fame": 138,
+   "source": "wikidata",
+   "office": "Roman emperor",
+   "id": "s0104"
+  },
+  {
+   "category": "succeed",
+   "person": "William Ewart Gladstone",
+   "location": "United Kingdom",
+   "date": "1874 CE",
+   "answers": [
+    "Benjamin Disraeli",
+    "Disraeli"
+   ],
+   "fame": 138,
+   "source": "wikidata",
+   "office": "Prime Minister of the United Kingdom",
+   "id": "s0105"
+  },
+  {
+   "category": "succeed",
+   "person": "Luiz Inácio Lula da Silva",
+   "location": "Brazil",
+   "date": "2011 CE",
+   "answers": [
+    "Dilma Rousseff",
+    "Rousseff"
+   ],
+   "fame": 138,
+   "source": "wikidata",
+   "office": "President of Brazil",
+   "id": "s0106"
+  },
+  {
+   "category": "succeed",
+   "person": "Grover Cleveland",
+   "location": "United States",
+   "date": "1889 CE",
+   "answers": [
+    "Benjamin Harrison",
+    "Harrison"
+   ],
+   "fame": 137,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0107"
+  },
+  {
+   "category": "succeed",
+   "person": "Alexander III of Russia",
+   "location": "Russian Empire",
+   "date": "1894 CE",
+   "answers": [
+    "Nicholas II of Russia",
+    "Nicholas II"
+   ],
+   "fame": 137,
+   "source": "wikidata",
+   "office": "King of Poland",
+   "id": "s0108"
+  },
+  {
+   "category": "succeed",
+   "person": "Pius XII",
+   "location": "Vatican City",
+   "date": "1958 CE",
+   "answers": [
+    "John XXIII"
+   ],
+   "fame": 137,
+   "source": "wikidata",
+   "office": "Pope",
+   "id": "s0109"
+  },
+  {
+   "category": "succeed",
+   "person": "Anwar Sadat",
+   "location": "Egypt",
+   "date": "1981 CE",
+   "answers": [
+    "Hosni Mubarak",
+    "Mubarak"
+   ],
+   "fame": 137,
+   "source": "wikidata",
+   "office": "Prime Minister of Egypt",
+   "id": "s0110"
+  },
+  {
+   "category": "succeed",
+   "person": "Kim Il-sung",
+   "location": "North Korea",
+   "date": "1994 CE",
+   "answers": [
+    "Kim Jong-il"
+   ],
+   "fame": 136,
+   "source": "wikidata",
+   "office": "Supreme Leader of North Korea",
+   "id": "s0111"
+  },
+  {
+   "category": "succeed",
+   "person": "Valéry Giscard d'Estaing",
+   "location": "France",
+   "date": "1981 CE",
+   "answers": [
+    "François Mitterrand",
+    "Mitterrand"
+   ],
+   "fame": 135,
+   "source": "wikidata",
+   "office": "President of the French Republic",
+   "id": "s0112"
+  },
+  {
+   "category": "succeed",
+   "person": "James Abram Garfield",
+   "location": "United States",
+   "date": "1881 CE",
+   "answers": [
+    "Chester A. Arthur",
+    "Chester Arthur",
+    "Arthur"
+   ],
+   "fame": 133,
+   "source": "wikidata",
+   "office": "President of the United States",
+   "id": "s0113"
+  },
+  {
+   "category": "succeed",
+   "person": "Tiberius",
+   "location": "Roman Empire",
+   "date": "37 CE",
+   "answers": [
+    "Caligula"
+   ],
+   "fame": 132,
+   "source": "wikidata",
+   "office": "Roman emperor",
+   "id": "s0114"
+  },
+  {
+   "category": "succeed",
+   "person": "Hirohito",
+   "location": "Japan",
+   "date": "1989 CE",
+   "answers": [
+    "Akihito"
+   ],
+   "fame": 131,
+   "source": "wikidata",
+   "office": "Emperor of Japan",
+   "id": "s0115"
+  },
+  {
+   "category": "succeed",
+   "person": "Aníbal Cavaco Silva",
+   "location": "Portugal",
+   "date": "1995 CE",
+   "answers": [
+    "António Guterres",
+    "Guterres"
+   ],
+   "fame": 131,
+   "source": "wikidata",
+   "office": "Prime Minister of Portugal",
+   "id": "s0116"
+  },
+  {
+   "category": "succeed",
+   "person": "Heydar Aliyev",
+   "location": "Azerbaijan",
+   "date": "2003 CE",
+   "answers": [
+    "Ilham Aliyev",
+    "Aliyev"
+   ],
+   "fame": 130,
+   "source": "wikidata",
+   "office": "President of Azerbaijan",
+   "id": "s0117"
+  },
+  {
+   "category": "succeed",
+   "person": "Mohamed Naguib",
+   "location": "Egypt",
+   "date": "1954 CE",
+   "answers": [
+    "Gamal Abdel Nasser",
+    "Gamal Nasser",
+    "Nasser"
+   ],
+   "fame": 130,
+   "source": "wikidata",
+   "office": "President of Egypt",
+   "id": "s0118"
+  },
+  {
+   "category": "succeed",
+   "person": "Yitzhak Rabin",
+   "location": "Israel",
+   "date": "1977 CE",
+   "answers": [
+    "Shimon Peres",
+    "Peres"
+   ],
+   "fame": 129,
+   "source": "wikidata",
+   "office": "Prime Minister of Israel",
+   "id": "s0119"
+  },
+  {
+   "category": "succeed",
+   "person": "Moshe Katsav",
+   "location": "Israel",
+   "date": "2007 CE",
+   "answers": [
+    "Shimon Peres",
+    "Peres"
+   ],
+   "fame": 129,
+   "source": "wikidata",
+   "office": "President of Israel",
+   "id": "s0120"
+  },
+  {
+   "category": "succeed",
+   "person": "Yitzhak Shamir",
+   "location": "Israel",
+   "date": "1984 CE",
+   "answers": [
+    "Shimon Peres",
+    "Peres"
+   ],
+   "fame": 129,
+   "source": "wikidata",
+   "office": "Prime Minister of Israel",
+   "id": "s0121"
+  },
+  {
+   "category": "succeed",
+   "person": "Helmut Schmidt",
+   "location": "Germany",
+   "date": "1982 CE",
+   "answers": [
+    "Helmut Kohl",
+    "Kohl"
+   ],
+   "fame": 129,
+   "source": "wikidata",
+   "office": "Federal Chancellor of Germany",
+   "id": "s0122"
+  },
+  {
+   "category": "succeed",
+   "person": "Maximilian I",
+   "location": "Holy Roman Empire",
+   "date": "1519 CE",
+   "answers": [
+    "Charles V, Holy Roman Emperor",
+    "Charles V"
+   ],
+   "fame": 128,
+   "source": "wikidata",
+   "office": "Holy Roman Emperor",
+   "id": "s0123"
+  },
+  {
+   "category": "succeed",
+   "person": "Louis-Philippe I",
+   "location": "France",
+   "date": "1848 CE",
+   "answers": [
+    "Napoleon III"
+   ],
+   "fame": 128,
+   "source": "wikidata",
+   "office": "French co-prince of Andorra",
+   "id": "s0124"
+  },
+  {
+   "category": "succeed",
+   "person": "Ferdinand II of Aragon",
+   "location": "Kingdom of Aragon",
+   "date": "1516 CE",
+   "answers": [
+    "Charles V, Holy Roman Emperor",
+    "Charles V"
+   ],
+   "fame": 128,
+   "source": "wikidata",
+   "office": "monarch of the Crown of Aragon",
+   "id": "s0125"
+  },
+  {
+   "category": "succeed",
+   "person": "Angela Merkel",
+   "location": "Germany",
+   "date": "2021 CE",
+   "answers": [
+    "Olaf Scholz",
+    "Scholz"
+   ],
+   "fame": 128,
+   "source": "wikidata",
+   "office": "Federal Chancellor of Germany",
+   "id": "s0126"
+  },
+  {
+   "category": "succeed",
+   "person": "Mario Draghi",
+   "location": "Italy",
+   "date": "2022 CE",
+   "answers": [
+    "Giorgia Meloni",
+    "Meloni"
+   ],
+   "fame": 128,
+   "source": "wikidata",
+   "office": "Prime Minister of Italy",
+   "id": "s0127"
+  },
+  {
+   "category": "succeed",
+   "person": "Paul VI",
+   "location": "Vatican City",
+   "date": "1978 CE",
+   "answers": [
+    "John Paul I"
+   ],
+   "fame": 127,
+   "source": "wikidata",
+   "office": "Pope",
+   "id": "s0128"
+  },
+  {
+   "category": "succeed",
+   "person": "Gamal Abdel Nasser",
+   "location": "Egypt",
+   "date": "1970 CE",
+   "answers": [
+    "Anwar Sadat",
+    "Sadat"
+   ],
+   "fame": 127,
+   "source": "wikidata",
+   "office": "President of Egypt",
+   "id": "s0129"
+  },
+  {
+   "category": "succeed",
+   "person": "Alfonso XIII",
+   "location": "Kingdom of Spain",
+   "date": "1975 CE",
+   "answers": [
+    "Juan Carlos I of Spain",
+    "Juan Carlos",
+    "Juan Carlos I"
+   ],
+   "fame": 126,
+   "source": "wikidata",
+   "office": "Monarch of Spain",
+   "id": "s0130"
+  },
+  {
+   "category": "succeed",
+   "person": "Louis XV of France",
+   "location": "Kingdom of France",
+   "date": "1774 CE",
+   "answers": [
+    "Louis XVI of France",
+    "Louis XVI"
+   ],
+   "fame": 126,
+   "source": "wikidata",
+   "office": "King of France and Navarre",
+   "id": "s0131"
+  },
+  {
+   "category": "succeed",
+   "person": "John XXIII",
+   "location": "Vatican City",
+   "date": "1963 CE",
+   "answers": [
+    "Paul VI"
+   ],
+   "fame": 125,
+   "source": "wikidata",
+   "office": "Pope",
+   "id": "s0132"
+  },
+  {
+   "category": "succeed",
+   "person": "Friedrich Wilhelm I of Prussia",
+   "location": "Kingdom of Prussia",
+   "date": "1740 CE",
+   "answers": [
+    "Frederick II of Prussia",
+    "Frederick II"
+   ],
+   "fame": 124,
+   "source": "wikidata",
+   "office": "King in Prussia",
+   "id": "s0133"
+  },
+  {
+   "category": "succeed",
+   "person": "Helmut Kohl",
+   "location": "Germany",
+   "date": "1998 CE",
+   "answers": [
+    "Gerhard Schröder",
+    "Schröder"
+   ],
+   "fame": 124,
+   "source": "wikidata",
+   "office": "Federal Chancellor of Germany",
+   "id": "s0134"
+  },
+  {
+   "category": "succeed",
+   "person": "Kurt Georg Kiesinger",
+   "location": "Germany",
+   "date": "1969 CE",
+   "answers": [
+    "Willy Brandt",
+    "Brandt"
+   ],
+   "fame": 124,
+   "source": "wikidata",
+   "office": "Federal Chancellor of Germany",
+   "id": "s0135"
+  },
+  {
+   "category": "succeed",
+   "person": "Jiang Zemin",
+   "location": "People's Republic of China",
+   "date": "2003 CE",
+   "answers": [
+    "Hu Jintao",
+    "Hu"
+   ],
+   "fame": 123,
+   "source": "wikidata",
+   "office": "President of the People's Republic of China",
+   "id": "s0136"
+  },
+  {
+   "category": "succeed",
+   "person": "Mahmoud Ahmadinejad",
+   "location": "Iran",
+   "date": "2013 CE",
+   "answers": [
+    "Hassan Rouhani",
+    "Rouhani"
+   ],
+   "fame": 123,
+   "source": "wikidata",
+   "office": "President of Iran",
+   "id": "s0137"
+  },
+  {
+   "category": "succeed",
+   "person": "Murad II",
+   "location": "Ottoman Empire",
+   "date": "1444 CE",
+   "answers": [
+    "Mehmed II",
+    "Mehmet II",
+    "Mehmed the Conqueror",
+    "Mehmet the Conqueror"
+   ],
+   "fame": 123,
+   "source": "wikidata",
+   "office": "sultan of the Ottoman Empire",
+   "id": "s0138"
+  },
+  {
+   "category": "succeed",
+   "person": "Pius XI",
+   "location": "Vatican City",
+   "date": "1939 CE",
+   "answers": [
+    "Pius XII"
+   ],
+   "fame": 122,
+   "source": "wikidata",
+   "office": "Pope",
+   "id": "s0139"
+  },
+  {
+   "category": "succeed",
+   "person": "Oleksandr Turchynov",
+   "location": "Ukraine",
+   "date": "2014 CE",
+   "answers": [
+    "Petro Poroshenko",
+    "Poroshenko"
+   ],
+   "fame": 122,
+   "source": "wikidata",
+   "office": "President of Ukraine",
+   "id": "s0140"
+  },
+  {
+   "category": "succeed",
+   "person": "Susilo Bambang Yudhoyono",
+   "location": "Indonesia",
+   "date": "2014 CE",
+   "answers": [
+    "Joko Widodo",
+    "Jokowi",
+    "Widodo"
+   ],
+   "fame": 122,
+   "source": "wikidata",
+   "office": "President of Indonesia",
+   "id": "s0141"
+  },
+  {
+   "category": "succeed",
+   "person": "Stanley Baldwin",
+   "location": "United Kingdom",
+   "date": "1937 CE",
+   "answers": [
+    "Neville Chamberlain",
+    "Chamberlain"
+   ],
+   "fame": 121,
+   "source": "wikidata",
+   "office": "Prime Minister of the United Kingdom",
+   "id": "s0142"
+  },
+  {
+   "category": "succeed",
+   "person": "Edward VIII",
+   "location": "United Kingdom",
+   "date": "1936 CE",
+   "answers": [
+    "George VI"
+   ],
+   "fame": 121,
+   "source": "wikidata",
+   "office": "Monarch of the United Kingdom",
+   "id": "s0143"
+  },
+  {
+   "category": "succeed",
+   "person": "Benedict XV",
+   "location": "Vatican City",
+   "date": "1922 CE",
+   "answers": [
+    "Pius XI"
+   ],
+   "fame": 121,
+   "source": "wikidata",
+   "office": "Pope",
+   "id": "s0144"
+  },
+  {
+   "category": "succeed",
+   "person": "Henry VII of England",
+   "location": "Kingdom of England",
+   "date": "1509 CE",
+   "answers": [
+    "Henry VIII of England",
+    "Henry VIII"
+   ],
+   "fame": 120,
+   "source": "wikidata",
+   "office": "King of Ireland",
+   "id": "s0145"
+  },
+  {
+   "category": "succeed",
+   "person": "Augustus",
+   "location": "Roman Empire",
+   "date": "14 CE",
+   "answers": [
+    "Tiberius"
+   ],
+   "fame": 120,
+   "source": "wikidata",
+   "office": "Roman emperor",
+   "id": "s0146"
+  },
+  {
+   "category": "succeed",
+   "person": "Néstor Kirchner",
+   "location": "Argentina",
+   "date": "2007 CE",
+   "answers": [
+    "Cristina Fernández de Kirchner",
+    "Cristina Kirchner",
+    "Kirchner",
+    "de Kirchner"
+   ],
+   "fame": 120,
+   "source": "wikidata",
+   "office": "President of Argentina",
+   "id": "s0147"
+  },
+  {
+   "category": "succeed",
+   "person": "Sebastián Piñera",
+   "location": "Chile",
+   "date": "2014 CE",
+   "answers": [
+    "Michelle Bachelet",
+    "Bachelet"
+   ],
+   "fame": 120,
+   "source": "wikidata",
+   "office": "President of Chile",
+   "id": "s0148"
+  },
+  {
+   "category": "succeed",
+   "person": "Juan Carlos I of Spain",
+   "location": "Kingdom of Spain",
+   "date": "2014 CE",
+   "answers": [
+    "Felipe VI of Spain",
+    "Felipe VI"
+   ],
+   "fame": 120,
+   "source": "wikidata",
+   "office": "Monarch of Spain",
+   "id": "s0149"
+  },
+  {
+   "category": "succeed",
+   "person": "Sukarno",
+   "location": "Indonesia",
+   "date": "1967 CE",
+   "answers": [
+    "Suharto"
+   ],
+   "fame": 119,
+   "source": "wikidata",
+   "office": "President of Indonesia",
+   "id": "s0150"
+  },
+  {
+   "category": "succeed",
+   "person": "Ehud Barak",
+   "location": "Israel",
+   "date": "2001 CE",
+   "answers": [
+    "Ariel Sharon",
+    "Sharon"
+   ],
+   "fame": 119,
+   "source": "wikidata",
+   "office": "Prime Minister of Israel",
+   "id": "s0151"
+  },
+  {
+   "category": "succeed",
+   "person": "Viktor Yushchenko",
+   "location": "Ukraine",
+   "date": "2010 CE",
+   "answers": [
+    "Viktor Yanukovych",
+    "Yanukovych"
+   ],
+   "fame": 119,
+   "source": "wikidata",
+   "office": "President of Ukraine",
+   "id": "s0152"
+  },
+  {
+   "category": "succeed",
+   "person": "Leo XIII",
+   "location": "Vatican City",
+   "date": "1903 CE",
+   "answers": [
+    "Pius X"
+   ],
+   "fame": 118,
+   "source": "wikidata",
+   "office": "Pope",
+   "id": "s0153"
+  },
+  {
+   "category": "succeed",
+   "person": "Giorgio Napolitano",
+   "location": "Italy",
+   "date": "2015 CE",
+   "answers": [
+    "Sergio Mattarella",
+    "Mattarella"
+   ],
+   "fame": 117,
+   "source": "wikidata",
+   "office": "President of Italy",
+   "id": "s0154"
+  },
+  {
+   "category": "succeed",
+   "person": "Nawaz Sharif",
+   "location": "Pakistan",
+   "date": "1999 CE",
+   "answers": [
+    "Pervez Musharraf",
+    "Musharraf"
+   ],
+   "fame": 117,
+   "source": "wikidata",
+   "office": "Prime Minister of Pakistan",
+   "id": "s0155"
+  },
+  {
+   "category": "succeed",
+   "person": "Golda Meir",
+   "location": "Israel",
+   "date": "1974 CE",
+   "answers": [
+    "Yitzhak Rabin",
+    "Rabin"
+   ],
+   "fame": 116,
+   "source": "wikidata",
+   "office": "Prime Minister of Israel",
+   "id": "s0156"
+  },
+  {
+   "category": "succeed",
+   "person": "Yitzhak Shamir",
+   "location": "Israel",
+   "date": "1992 CE",
+   "answers": [
+    "Yitzhak Rabin",
+    "Rabin"
+   ],
+   "fame": 116,
+   "source": "wikidata",
+   "office": "Prime Minister of Israel",
+   "id": "s0157"
+  },
+  {
+   "category": "succeed",
+   "person": "Aleksander Kwaśniewski",
+   "location": "Poland",
+   "date": "2005 CE",
+   "answers": [
+    "Lech Kaczyński",
+    "Kaczyński"
+   ],
+   "fame": 116,
+   "source": "wikidata",
+   "office": "President of the Republic of Poland",
+   "id": "s0158"
+  },
+  {
+   "category": "succeed",
+   "person": "Nerva",
+   "location": "Ancient Rome",
+   "date": "98 CE",
+   "answers": [
+    "Trajan"
+   ],
+   "fame": 116,
+   "source": "wikidata",
+   "office": "Roman emperor",
+   "id": "s0159"
+  },
+  {
+   "category": "succeed",
+   "person": "Georges Pompidou",
+   "location": "France",
+   "date": "1974 CE",
+   "answers": [
+    "Valéry Giscard d'Estaing",
+    "Giscard",
+    "Giscard d'Estaing",
+    "Valéry d'Estaing",
+    "d'Estaing"
+   ],
+   "fame": 116,
+   "source": "wikidata",
+   "office": "President of the French Republic",
+   "id": "s0160"
+  },
+  {
+   "category": "succeed",
+   "person": "Joachim Gauck",
+   "location": "Germany",
+   "date": "2017 CE",
+   "answers": [
+    "Frank-Walter Steinmeier",
+    "Steinmeier"
+   ],
+   "fame": 115,
+   "source": "wikidata",
+   "office": "president of Germany",
+   "id": "s0161"
+  },
+  {
+   "category": "succeed",
+   "person": "Pius IX",
+   "location": "Vatican City",
+   "date": "1878 CE",
+   "answers": [
+    "Leo XIII"
+   ],
+   "fame": 115,
+   "source": "wikidata",
+   "office": "Pope",
+   "id": "s0162"
+  },
+  {
+   "category": "succeed",
+   "person": "Ahmet Necdet Sezer",
+   "location": "Turkey",
+   "date": "2007 CE",
+   "answers": [
+    "Abdullah Gül",
+    "Gül"
+   ],
+   "fame": 115,
+   "source": "wikidata",
+   "office": "President of Turkey",
+   "id": "s0163"
+  },
+  {
+   "category": "succeed",
+   "person": "Kevin Rudd",
+   "location": "Australia",
+   "date": "2010 CE",
+   "answers": [
+    "Julia Gillard",
+    "Gillard"
+   ],
+   "fame": 115,
+   "source": "wikidata",
+   "office": "Prime Minister of Australia",
+   "id": "s0164"
+  },
+  {
+   "category": "succeed",
+   "person": "José Luis Rodríguez Zapatero",
+   "location": "Spain",
+   "date": "2011 CE",
+   "answers": [
+    "Mariano Rajoy",
+    "Rajoy"
+   ],
+   "fame": 115,
+   "source": "wikidata",
+   "office": "Prime Minister of Spain",
+   "id": "s0165"
+  },
+  {
+   "category": "succeed",
+   "person": "Ma Ying-jeou",
+   "location": "Taiwan",
+   "date": "2016 CE",
+   "answers": [
+    "Tsai Ing-wen",
+    "Tsai"
+   ],
+   "fame": 115,
+   "source": "wikidata",
+   "office": "President of the Republic of China",
+   "id": "s0166"
+  },
+  {
+   "category": "succeed",
+   "person": "Pius X",
+   "location": "Vatican City",
+   "date": "1914 CE",
+   "answers": [
+    "Benedict XV"
+   ],
+   "fame": 114,
+   "source": "wikidata",
+   "office": "Pope",
+   "id": "s0167"
+  },
+  {
+   "category": "succeed",
+   "person": "Benigno Aquino III",
+   "location": "Philippines",
+   "date": "2016 CE",
+   "answers": [
+    "Rodrigo Duterte",
+    "Duterte"
+   ],
+   "fame": 114,
+   "source": "wikidata",
+   "office": "President of the Philippines",
+   "id": "s0168"
+  },
+  {
+   "category": "succeed",
+   "person": "Vitellius",
+   "location": "Ancient Rome",
+   "date": "69 CE",
+   "answers": [
+    "Vespasian"
+   ],
+   "fame": 114,
+   "source": "wikidata",
+   "office": "Roman emperor",
+   "id": "s0169"
+  },
+  {
+   "category": "succeed",
+   "person": "Akbar Hashemi Rafsanjani",
+   "location": "Iran",
+   "date": "1997 CE",
+   "answers": [
+    "Mohammad Khatami",
+    "Khatami"
+   ],
+   "fame": 114,
+   "source": "wikidata",
+   "office": "President of Iran",
+   "id": "s0170"
+  },
+  {
+   "category": "succeed",
+   "person": "Henry II of England",
+   "location": "Kingdom of England",
+   "date": "1189 CE",
+   "answers": [
+    "Richard I of England",
+    "Richard I"
+   ],
+   "fame": 113,
+   "source": "wikidata",
+   "office": "Duke of Normandy",
+   "id": "s0171"
+  },
+  {
+   "category": "succeed",
+   "person": "Milton Obote",
+   "location": "Uganda",
+   "date": "1971 CE",
+   "answers": [
+    "Idi Amin",
+    "Amin"
+   ],
+   "fame": 113,
+   "source": "wikidata",
+   "office": "President of Uganda",
+   "id": "s0172"
+  },
+  {
+   "category": "succeed",
+   "person": "Pelagius II",
+   "location": "Holy See",
+   "date": "590 CE",
+   "answers": [
+    "Gregory I"
+   ],
+   "fame": 113,
+   "source": "wikidata",
+   "office": "Pope",
+   "id": "s0173"
+  },
+  {
+   "category": "succeed",
+   "person": "Jan Peter Balkenende",
+   "location": "Netherlands",
+   "date": "2010 CE",
+   "answers": [
+    "Mark Rutte",
+    "Rutte"
+   ],
+   "fame": 113,
+   "source": "wikidata",
+   "office": "Prime Minister of the Netherlands",
+   "id": "s0174"
+  },
+  {
+   "category": "succeed",
+   "person": "Trajan",
+   "location": "Ancient Rome",
+   "date": "117 CE",
+   "answers": [
+    "Hadrian"
+   ],
+   "fame": 113,
+   "source": "wikidata",
+   "office": "Roman emperor",
+   "id": "s0175"
+  },
+  {
+   "category": "succeed",
+   "person": "Viktor Yanukovych",
+   "location": "Ukraine",
+   "date": "2005 CE",
+   "answers": [
+    "Yulia Tymoshenko",
+    "Tymoshenko"
+   ],
+   "fame": 113,
+   "source": "wikidata",
+   "office": "Prime Minister of Ukraine",
+   "id": "s0176"
+  },
+  {
+   "category": "succeed",
+   "person": "Carlo Azeglio Ciampi",
+   "location": "Italy",
+   "date": "2006 CE",
+   "answers": [
+    "Giorgio Napolitano",
+    "Napolitano"
+   ],
+   "fame": 113,
+   "source": "wikidata",
+   "office": "President of Italy",
+   "id": "s0177"
+  },
+  {
+   "category": "succeed",
+   "person": "Cambyses II",
+   "location": "Achaemenid Empire",
+   "date": "522 BCE",
+   "answers": [
+    "Darius I"
+   ],
+   "fame": 113,
+   "source": "wikidata",
+   "office": "King of Kings",
+   "id": "s0178"
+  },
+  {
+   "category": "succeed",
+   "person": "Hussein I of Jordan",
+   "location": "Jordan",
+   "date": "1999 CE",
+   "answers": [
+    "Abdullah II of Jordan",
+    "Abdullah II"
+   ],
+   "fame": 112,
+   "source": "wikidata",
+   "office": "King of Jordan",
+   "id": "s0179"
+  },
+  {
+   "category": "succeed",
+   "person": "James V of Scotland",
+   "location": "Kingdom of Scotland",
+   "date": "1542 CE",
+   "answers": [
+    "Mary, Queen of Scots",
+    "Mary Stuart"
+   ],
+   "fame": 112,
+   "source": "wikidata",
+   "office": "Monarch of Scotland",
+   "id": "s0180"
+  },
+  {
+   "category": "succeed",
+   "person": "Ferdinand Marcos",
+   "location": "Philippines",
+   "date": "1986 CE",
+   "answers": [
+    "Corazon Aquino",
+    "Aquino"
+   ],
+   "fame": 112,
+   "source": "wikidata",
+   "office": "President of the Philippines",
+   "id": "s0181"
+  },
+  {
+   "category": "succeed",
+   "person": "James VI and I",
+   "location": "Kingdom of England",
+   "date": "1625 CE",
+   "answers": [
+    "Charles I of England",
+    "Charles I"
+   ],
+   "fame": 112,
+   "source": "wikidata",
+   "office": "King of Ireland",
+   "id": "s0182"
+  },
+  {
+   "category": "succeed",
+   "person": "Fidel Castro",
+   "location": "Cuba",
+   "date": "2008 CE",
+   "answers": [
+    "Raúl Castro",
+    "Castro"
+   ],
+   "fame": 112,
+   "source": "wikidata",
+   "office": "Prime Minister of Cuba",
+   "id": "s0183"
+  },
+  {
+   "category": "succeed",
+   "person": "H. H. Asquith",
+   "location": "United Kingdom",
+   "date": "1916 CE",
+   "answers": [
+    "David Lloyd George",
+    "Lloyd George"
+   ],
+   "fame": 111,
+   "source": "wikidata",
+   "office": "Prime Minister of the United Kingdom",
+   "id": "s0184"
+  },
+  {
+   "category": "succeed",
+   "person": "Paul Martin",
+   "location": "United Kingdom",
+   "date": "2006 CE",
+   "answers": [
+    "Stephen Harper",
+    "Harper"
+   ],
+   "fame": 111,
+   "source": "wikidata",
+   "office": "Prime Minister of Canada",
+   "id": "s0185"
+  },
+  {
+   "category": "succeed",
+   "person": "Charles V, Holy Roman Emperor",
+   "location": "Spain",
+   "date": "1556 CE",
+   "answers": [
+    "Philip II of Spain",
+    "Philip II"
+   ],
+   "fame": 111,
+   "source": "wikidata",
+   "office": "monarch of the Crown of Aragon",
+   "id": "s0186"
+  },
+  {
+   "category": "succeed",
+   "person": "Jarosław Kaczyński",
+   "location": "Poland",
+   "date": "2007 CE",
+   "answers": [
+    "Donald Tusk",
+    "Tusk"
+   ],
+   "fame": 111,
+   "source": "wikidata",
+   "office": "Prime Minister of Poland",
+   "id": "s0187"
+  },
+  {
+   "category": "succeed",
+   "person": "Walter Scheel",
+   "location": "Germany",
+   "date": "1974 CE",
+   "answers": [
+    "Helmut Schmidt",
+    "Schmidt"
+   ],
+   "fame": 111,
+   "source": "wikidata",
+   "office": "Federal Chancellor of Germany",
+   "id": "s0188"
+  },
+  {
+   "category": "marry",
+   "person": "Michelle LaVaughn Robinson",
+   "location": "United States",
+   "date": "1992 CE",
+   "answers": [
+    "Barack Obama",
+    "Barack Hussein Obama II",
+    "Obama"
+   ],
+   "fame": 343,
+   "source": "wikidata",
+   "knownAs": "Michelle Obama",
+   "id": "m0189"
+  },
+  {
+   "category": "marry",
+   "person": "Melanija Knavs",
+   "location": "United States",
+   "date": "2005 CE",
+   "answers": [
+    "Donald Trump",
+    "Donald John Trump",
+    "Trump"
+   ],
+   "fame": 340,
+   "source": "wikidata",
+   "knownAs": "Melania Trump",
+   "id": "m0190"
+  },
+  {
+   "category": "marry",
+   "person": "Marla Maples",
+   "location": "United States",
+   "date": "1993 CE",
+   "answers": [
+    "Donald Trump",
+    "Donald John Trump",
+    "Trump"
+   ],
+   "fame": 340,
+   "source": "wikidata",
+   "knownAs": "Marla Maples",
+   "id": "m0191"
+  },
+  {
+   "category": "marry",
+   "person": "Ivana Maria Zelníčková",
+   "location": "United States",
+   "date": "1977 CE",
+   "answers": [
+    "Donald Trump",
+    "Donald John Trump",
+    "Trump"
+   ],
+   "fame": 340,
+   "source": "wikidata",
+   "knownAs": "Ivana Trump",
+   "id": "m0192"
+  },
+  {
+   "category": "marry",
+   "person": "Eva Braun",
+   "location": "Nazi Germany",
+   "date": "1945 CE",
+   "answers": [
+    "Adolf Hitler",
+    "Hitler"
+   ],
+   "fame": 329,
+   "source": "wikidata",
+   "knownAs": "Eva Braun",
+   "id": "m0193"
+  },
+  {
+   "category": "marry",
+   "person": "Lyudmila Ocheretnaya",
+   "location": "Russia",
+   "date": "1983 CE",
+   "answers": [
+    "Vladimir Putin",
+    "Putin"
+   ],
+   "fame": 317,
+   "source": "wikidata",
+   "knownAs": "Lyudmila Ocheretnaya",
+   "id": "m0194"
+  },
+  {
+   "category": "marry",
+   "person": "Jane Wyman",
+   "location": "United States",
+   "date": "1940 CE",
+   "answers": [
+    "Ronald Reagan",
+    "Ronald Wilson Reagan",
+    "Reagan"
+   ],
+   "fame": 306,
+   "source": "wikidata",
+   "knownAs": "Jane Wyman",
+   "id": "m0195"
+  },
+  {
+   "category": "marry",
+   "person": "Anne Frances Robbins",
+   "location": "United States",
+   "date": "1952 CE",
+   "answers": [
+    "Ronald Reagan",
+    "Ronald Wilson Reagan",
+    "Reagan"
+   ],
+   "fame": 306,
+   "source": "wikidata",
+   "knownAs": "Nancy Reagan",
+   "id": "m0196"
+  },
+  {
+   "category": "marry",
+   "person": "Graça Machel",
+   "location": "South Africa",
+   "date": "1998 CE",
+   "answers": [
+    "Nelson Mandela",
+    "Rolihllahla Mandela",
+    "Mandela"
+   ],
+   "fame": 298,
+   "source": "wikidata",
+   "knownAs": "Graça Machel",
+   "id": "m0197"
+  },
+  {
+   "category": "marry",
+   "person": "Winnie Madikizela",
+   "location": "South Africa",
+   "date": "1958 CE",
+   "answers": [
+    "Nelson Mandela",
+    "Rolihllahla Mandela",
+    "Mandela"
+   ],
+   "fame": 298,
+   "source": "wikidata",
+   "knownAs": "Winnie Madikizela-Mandela",
+   "id": "m0198"
+  },
+  {
+   "category": "marry",
+   "person": "Mary Ann Todd",
+   "location": "United States",
+   "date": "1842 CE",
+   "answers": [
+    "Abraham Lincoln",
+    "Abe Lincoln",
+    "Lincoln"
+   ],
+   "fame": 297,
+   "source": "wikidata",
+   "knownAs": "Mary Todd Lincoln",
+   "id": "m0199"
+  },
+  {
+   "category": "marry",
+   "person": "Joséphine de Beauharnais",
+   "location": "France",
+   "date": "1796 CE",
+   "answers": [
+    "Napoleon",
+    "Napoleone di Buonaparte",
+    "Napulione Buonaparte",
+    "Napoleon Bonaparte",
+    "Bonaparte",
+    "Napoleon I",
+    "di Buonaparte"
+   ],
+   "fame": 289,
+   "source": "wikidata",
+   "knownAs": "Joséphine de Beauharnais",
+   "id": "m0200"
+  },
+  {
+   "category": "marry",
+   "person": "Marie Louise of Austria",
+   "location": "France",
+   "date": "1810 CE",
+   "answers": [
+    "Napoleon",
+    "Napoleone di Buonaparte",
+    "Napulione Buonaparte",
+    "Napoleon Bonaparte",
+    "Bonaparte",
+    "Napoleon I",
+    "di Buonaparte"
+   ],
+   "fame": 289,
+   "source": "wikidata",
+   "knownAs": "Marie Louise, Duchess of Parma",
+   "id": "m0201"
+  },
+  {
+   "category": "marry",
+   "person": "Calpurnia",
+   "location": "Ancient Rome",
+   "date": "58 BCE",
+   "answers": [
+    "Julius Caesar",
+    "Caesar"
+   ],
+   "fame": 285,
+   "source": "wikidata",
+   "knownAs": "Calpurnia",
+   "id": "m0202"
+  },
+  {
+   "category": "marry",
+   "person": "Laura Lane Welch",
+   "location": "United States",
+   "date": "1977 CE",
+   "answers": [
+    "George W. Bush",
+    "George Walker Bush",
+    "Dubya",
+    "George Bush",
+    "Bush"
+   ],
+   "fame": 282,
+   "source": "wikidata",
+   "knownAs": "Laura Bush",
+   "id": "m0203"
+  },
+  {
+   "category": "marry",
+   "person": "Jill Tracy Jacobs",
+   "location": "United States",
+   "date": "1977 CE",
+   "answers": [
+    "Joe Biden",
+    "Joseph Robinette Biden Jr.",
+    "Joseph Biden",
+    "Biden"
+   ],
+   "fame": 279,
+   "source": "wikidata",
+   "knownAs": "Jill Biden",
+   "id": "m0204"
+  },
+  {
+   "category": "marry",
+   "person": "Neilia Hunter",
+   "location": "United States",
+   "date": "1966 CE",
+   "answers": [
+    "Joe Biden",
+    "Joseph Robinette Biden Jr.",
+    "Joseph Biden",
+    "Biden"
+   ],
+   "fame": 279,
+   "source": "wikidata",
+   "knownAs": "Neilia Hunter",
+   "id": "m0205"
+  },
+  {
+   "category": "marry",
+   "person": "Martha Dandridge",
+   "location": "United States",
+   "date": "1759 CE",
+   "answers": [
+    "George Washington",
+    "Washington"
+   ],
+   "fame": 275,
+   "source": "wikidata",
+   "knownAs": "Martha Washington",
+   "id": "m0206"
+  },
+  {
+   "category": "marry",
+   "person": "Stateira",
+   "location": "Macedonia",
+   "date": "324 BCE",
+   "answers": [
+    "Alexander the Great",
+    "Alexander"
+   ],
+   "fame": 267,
+   "source": "wikidata",
+   "knownAs": "Stateira",
+   "id": "m0207"
+  },
+  {
+   "category": "marry",
+   "person": "Roxana",
+   "location": "Macedonia",
+   "date": "328 BCE",
+   "answers": [
+    "Alexander the Great",
+    "Alexander"
+   ],
+   "fame": 267,
+   "source": "wikidata",
+   "knownAs": "Roxana",
+   "id": "m0208"
+  },
+  {
+   "category": "marry",
+   "person": "Clementine Hozier",
+   "location": "United Kingdom",
+   "date": "1908 CE",
+   "answers": [
+    "Winston Churchill",
+    "Winston Leonard Spencer Churchill",
+    "Churchill"
+   ],
+   "fame": 266,
+   "source": "wikidata",
+   "knownAs": "Clementine Churchill",
+   "id": "m0209"
+  },
+  {
+   "category": "marry",
+   "person": "Latife Uşşakî",
+   "location": "Turkey",
+   "date": "1923 CE",
+   "answers": [
+    "Mustafa Kemal Atatürk",
+    "Ali Rıza oğlu Mustafa",
+    "Ataturk",
+    "Kemal Ataturk",
+    "Mustafa Kemal",
+    "Mustafa Atatürk"
+   ],
+   "fame": 253,
+   "source": "wikidata",
+   "knownAs": "Latife Uşşakî",
+   "id": "m0210"
+  },
+  {
+   "category": "marry",
+   "person": "Jacqueline Lee Bouvier",
+   "location": "United States",
+   "date": "1953 CE",
+   "answers": [
+    "John F. Kennedy",
+    "John Fitzgerald Kennedy",
+    "JFK",
+    "Jack Kennedy",
+    "John Kennedy",
+    "Kennedy"
+   ],
+   "fame": 252,
+   "source": "wikidata",
+   "knownAs": "Jacqueline Kennedy Onassis",
+   "id": "m0211"
+  },
+  {
+   "category": "marry",
+   "person": "Anna Eleanor Roosevelt",
+   "location": "United States",
+   "date": "1905 CE",
+   "answers": [
+    "Franklin Delano Roosevelt",
+    "FDR",
+    "Franklin D. Roosevelt",
+    "Franklin Roosevelt",
+    "Roosevelt"
+   ],
+   "fame": 250,
+   "source": "wikidata",
+   "knownAs": "Eleanor Roosevelt",
+   "id": "m0212"
+  },
+  {
+   "category": "marry",
+   "person": "Livia",
+   "location": "Ancient Rome",
+   "date": "38 BCE",
+   "answers": [
+    "Augustus",
+    "C. Octavius C.f.",
+    "Caesar Augustus",
+    "Octavian",
+    "Octavius"
+   ],
+   "fame": 248,
+   "source": "wikidata",
+   "knownAs": "Livia",
+   "id": "m0213"
+  },
+  {
+   "category": "marry",
+   "person": "Jiang Qing",
+   "location": "People's Republic of China",
+   "date": "1939 CE",
+   "answers": [
+    "Mao Zedong",
+    "Mao Tse-tung",
+    "Mao"
+   ],
+   "fame": 236,
+   "source": "wikidata",
+   "knownAs": "Jiang Qing",
+   "id": "m0214"
+  },
+  {
+   "category": "marry",
+   "person": "Hillary Diane Rodham",
+   "location": "United States",
+   "date": "1975 CE",
+   "answers": [
+    "Bill Clinton",
+    "William Jefferson Blythe III",
+    "William Clinton",
+    "Clinton"
+   ],
+   "fame": 225,
+   "source": "wikidata",
+   "knownAs": "Hillary Clinton",
+   "id": "m0215"
+  },
+  {
+   "category": "marry",
+   "person": "Julie Gayet",
+   "location": "France",
+   "date": "2022 CE",
+   "answers": [
+    "François Hollande",
+    "François Gérard Georges Nicolas Hollande",
+    "Hollande"
+   ],
+   "fame": 217,
+   "source": "wikidata",
+   "knownAs": "Julie Gayet",
+   "id": "m0216"
+  },
+  {
+   "category": "marry",
+   "person": "Olena Kiyashko",
+   "location": "Ukraine",
+   "date": "2003 CE",
+   "answers": [
+    "Volodymyr Zelenskyy",
+    "Zelensky",
+    "Zelenskiy",
+    "Zelenskyi",
+    "Volodymyr Zelensky",
+    "Zelenskyy"
+   ],
+   "fame": 215,
+   "source": "wikidata",
+   "knownAs": "Olena Zelenska",
+   "id": "m0217"
+  },
+  {
+   "category": "marry",
+   "person": "Denis Thatcher",
+   "location": "United Kingdom",
+   "date": "1951 CE",
+   "answers": [
+    "Margaret Thatcher",
+    "Margaret Hilda Roberts",
+    "Thatcher",
+    "Margaret Roberts"
+   ],
+   "fame": 211,
+   "source": "wikidata",
+   "knownAs": "Denis Thatcher",
+   "id": "m0218"
+  },
+  {
+   "category": "marry",
+   "person": "Brigitte Marie-Claude Trogneux",
+   "location": "France",
+   "date": "2007 CE",
+   "answers": [
+    "Emmanuel Macron",
+    "Emmanuel Jean-Michel Frédéric Macron",
+    "Macron"
+   ],
+   "fame": 205,
+   "source": "wikidata",
+   "knownAs": "Brigitte Macron",
+   "id": "m0219"
+  },
+  {
+   "category": "marry",
+   "person": "Raisa Titarenko",
+   "location": "Soviet Union",
+   "date": "1953 CE",
+   "answers": [
+    "Mikhail Gorbachev",
+    "Gorby",
+    "Gorbachev"
+   ],
+   "fame": 204,
+   "source": "wikidata",
+   "knownAs": "Raisa Gorbacheva",
+   "id": "m0220"
+  },
+  {
+   "category": "marry",
+   "person": "Eleanor Rosalynn Smith",
+   "location": "United States",
+   "date": "1946 CE",
+   "answers": [
+    "Jimmy Carter",
+    "James Earl Carter Jr.",
+    "James Carter",
+    "Carter"
+   ],
+   "fame": 202,
+   "source": "wikidata",
+   "knownAs": "Rosalynn Carter",
+   "id": "m0221"
+  },
+  {
+   "category": "marry",
+   "person": "Bess Wallace",
+   "location": "United States",
+   "date": "1919 CE",
+   "answers": [
+    "Harry S. Truman",
+    "Harry Truman",
+    "Truman"
+   ],
+   "fame": 200,
+   "source": "wikidata",
+   "knownAs": "Bess Truman",
+   "id": "m0222"
+  },
+  {
+   "category": "marry",
+   "person": "Barbara Pierce",
+   "location": "United States",
+   "date": "1945 CE",
+   "answers": [
+    "George H. W. Bush",
+    "George Herbert Walker Bush",
+    "George Bush",
+    "Bush"
+   ],
+   "fame": 198,
+   "source": "wikidata",
+   "knownAs": "Barbara Bush",
+   "id": "m0223"
+  },
+  {
+   "category": "marry",
+   "person": "Edith Kermit Carow",
+   "location": "United States",
+   "date": "1886 CE",
+   "answers": [
+    "Theodore Roosevelt",
+    "Theodore Roosevelt Jr.",
+    "Teddy Roosevelt",
+    "TR",
+    "Roosevelt"
+   ],
+   "fame": 196,
+   "source": "wikidata",
+   "knownAs": "Edith Roosevelt",
+   "id": "m0224"
+  },
+  {
+   "category": "marry",
+   "person": "Thelma Catherine Ryan",
+   "location": "United States",
+   "date": "1940 CE",
+   "answers": [
+    "Richard Nixon",
+    "Richard Milhous Nixon",
+    "Nixon"
+   ],
+   "fame": 194,
+   "source": "wikidata",
+   "knownAs": "Pat Nixon",
+   "id": "m0225"
+  },
+  {
+   "category": "marry",
+   "person": "Doug Emhoff",
+   "location": "United States",
+   "date": "2014 CE",
+   "answers": [
+    "Kamala Harris",
+    "Kamala Devi Harris",
+    "Harris"
+   ],
+   "fame": 194,
+   "source": "wikidata",
+   "knownAs": "Doug Emhoff",
+   "id": "m0226"
+  },
+  {
+   "category": "marry",
+   "person": "Carla Bruni",
+   "location": "France",
+   "date": "2008 CE",
+   "answers": [
+    "Nicolas Sarkozy",
+    "Nicolas Paul Stéphane Sarközy de Nagy-Bocsa",
+    "Sarkozy"
+   ],
+   "fame": 193,
+   "source": "wikidata",
+   "knownAs": "Carla Bruni",
+   "id": "m0227"
+  },
+  {
+   "category": "marry",
+   "person": "Mamie Doud",
+   "location": "United States",
+   "date": "1916 CE",
+   "answers": [
+    "Dwight D. Eisenhower",
+    "David Dwight Eisenhower",
+    "Ike",
+    "Dwight Eisenhower",
+    "Eisenhower",
+    "David Eisenhower"
+   ],
+   "fame": 192,
+   "source": "wikidata",
+   "knownAs": "Mamie Eisenhower",
+   "id": "m0228"
+  },
+  {
+   "category": "marry",
+   "person": "Peng Liyuan",
+   "location": "People's Republic of China",
+   "date": "1987 CE",
+   "answers": [
+    "Xi Jinping",
+    "Xi"
+   ],
+   "fame": 192,
+   "source": "wikidata",
+   "knownAs": "Peng Liyuan",
+   "id": "m0229"
+  },
+  {
+   "category": "marry",
+   "person": "Edith Bolling",
+   "location": "United States",
+   "date": "1915 CE",
+   "answers": [
+    "Woodrow Wilson",
+    "Wilson"
+   ],
+   "fame": 191,
+   "source": "wikidata",
+   "knownAs": "Edith Bolling Galt Wilson",
+   "id": "m0230"
+  },
+  {
+   "category": "marry",
+   "person": "Ellen Axson",
+   "location": "United States",
+   "date": "1885 CE",
+   "answers": [
+    "Woodrow Wilson",
+    "Wilson"
+   ],
+   "fame": 191,
+   "source": "wikidata",
+   "knownAs": "Ellen Axson Wilson",
+   "id": "m0231"
+  },
+  {
+   "category": "marry",
+   "person": "Masako Owada",
+   "location": "Japan",
+   "date": "1993 CE",
+   "answers": [
+    "Naruhito"
+   ],
+   "fame": 189,
+   "source": "wikidata",
+   "knownAs": "Empress Masako",
+   "id": "m0232"
+  },
+  {
+   "category": "marry",
+   "person": "Abigail Smith",
+   "location": "United States",
+   "date": "1764 CE",
+   "answers": [
+    "John Adams",
+    "Adams"
+   ],
+   "fame": 187,
+   "source": "wikidata",
+   "knownAs": "Abigail Adams",
+   "id": "m0233"
+  },
+  {
+   "category": "marry",
+   "person": "Emine Gülbaran",
+   "location": "Turkey",
+   "date": "1978 CE",
+   "answers": [
+    "Recep Tayyip Erdoğan",
+    "Recep Erdoğan",
+    "Erdoğan"
+   ],
+   "fame": 186,
+   "source": "wikidata",
+   "knownAs": "Emine Erdoğan",
+   "id": "m0234"
+  },
+  {
+   "category": "marry",
+   "person": "Eudoxia Lopukhina",
+   "location": "Tsardom of Russia",
+   "date": "1689 CE",
+   "answers": [
+    "Peter the Great",
+    "Peter I",
+    "Peter"
+   ],
+   "fame": 183,
+   "source": "wikidata",
+   "knownAs": "Eudoxia Lopukhina",
+   "id": "m0235"
+  },
+  {
+   "category": "marry",
+   "person": "Marta Skavronska",
+   "location": "Tsardom of Russia",
+   "date": "1707 CE",
+   "answers": [
+    "Peter the Great",
+    "Peter I",
+    "Peter"
+   ],
+   "fame": 183,
+   "source": "wikidata",
+   "knownAs": "Catherine I of Russia",
+   "id": "m0236"
+  },
+  {
+   "category": "marry",
+   "person": "Albert of Saxe-Coburg and Gotha",
+   "location": "United Kingdom",
+   "date": "1840 CE",
+   "answers": [
+    "Victoria",
+    "Princess Alexandrina Victoria of Kent"
+   ],
+   "fame": 178,
+   "source": "wikidata",
+   "knownAs": "Prince Albert of Saxe-Coburg and Gotha",
+   "id": "m0237"
+  },
+  {
+   "category": "marry",
+   "person": "Ri Sol-ju",
+   "location": "North Korea",
+   "date": "2009 CE",
+   "answers": [
+    "Kim Jong-un",
+    "Kim Jongun"
+   ],
+   "fame": 178,
+   "source": "wikidata",
+   "knownAs": "Ri Sol-ju",
+   "id": "m0238"
+  },
+  {
+   "category": "marry",
+   "person": "Dolley Payne",
+   "location": "United States",
+   "date": "1794 CE",
+   "answers": [
+    "James Madison",
+    "Madison"
+   ],
+   "fame": 177,
+   "source": "wikidata",
+   "knownAs": "Dolley Madison",
+   "id": "m0239"
+  },
+  {
+   "category": "marry",
+   "person": "Claudia Alta Taylor",
+   "location": "United States",
+   "date": "1934 CE",
+   "answers": [
+    "Lyndon B. Johnson",
+    "LBJ",
+    "Lyndon Johnson",
+    "Johnson"
+   ],
+   "fame": 176,
+   "source": "wikidata",
+   "knownAs": "Lady Bird Johnson",
+   "id": "m0240"
+  },
+  {
+   "category": "marry",
+   "person": "Elizabeth Anne Bloomer",
+   "location": "United States",
+   "date": "1948 CE",
+   "answers": [
+    "Gerald Ford",
+    "Leslie Lynch King Jr.",
+    "Ford"
+   ],
+   "fame": 175,
+   "source": "wikidata",
+   "knownAs": "Betty Ford",
+   "id": "m0241"
+  },
+  {
+   "category": "marry",
+   "person": "Mark Antony",
+   "location": "Ancient Rome",
+   "date": "32 BCE",
+   "answers": [
+    "Cleopatra"
+   ],
+   "fame": 175,
+   "source": "wikidata",
+   "knownAs": "Mark Antony",
+   "id": "m0242"
+  },
+  {
+   "category": "marry",
+   "person": "Ptolemy XIV of Egypt",
+   "location": "Ancient Egypt",
+   "date": "46 BCE",
+   "answers": [
+    "Cleopatra"
+   ],
+   "fame": 175,
+   "source": "wikidata",
+   "knownAs": "Ptolemy XIV of Egypt",
+   "id": "m0243"
+  },
+  {
+   "category": "marry",
+   "person": "Ptolemy XIII Theos Philopator",
+   "location": "Ancient Egypt",
+   "date": "50 BCE",
+   "answers": [
+    "Cleopatra"
+   ],
+   "fame": 175,
+   "source": "wikidata",
+   "knownAs": "Ptolemy XIII Theos Philopator",
+   "id": "m0244"
+  },
+  {
+   "category": "marry",
+   "person": "Feroze Jehangir Ghandy",
+   "location": "India",
+   "date": "1942 CE",
+   "answers": [
+    "Indira Gandhi",
+    "Gandhi"
+   ],
+   "fame": 175,
+   "source": "wikidata",
+   "knownAs": "Feroze Gandhi",
+   "id": "m0245"
+  },
+  {
+   "category": "marry",
+   "person": "Sajida Talfah",
+   "location": "Iraq",
+   "date": "1958 CE",
+   "answers": [
+    "Saddam Hussein",
+    "Saddam",
+    "Hussein"
+   ],
+   "fame": 172,
+   "source": "wikidata",
+   "knownAs": "Sajida Talfah",
+   "id": "m0246"
+  },
+  {
+   "category": "marry",
+   "person": "Svetlana Linnik",
+   "location": "Russia",
+   "date": "1993 CE",
+   "answers": [
+    "Dmitry Medvedev",
+    "Dmitri Medvedev",
+    "Medvedev"
+   ],
+   "fame": 170,
+   "source": "wikidata",
+   "knownAs": "Svetlana Medvedeva",
+   "id": "m0247"
+  },
+  {
+   "category": "marry",
+   "person": "Louisa Catherine Johnson",
+   "location": "United States",
+   "date": "1797 CE",
+   "answers": [
+    "John Quincy Adams",
+    "John Adams",
+    "Adams"
+   ],
+   "fame": 167,
+   "source": "wikidata",
+   "knownAs": "Louisa Adams",
+   "id": "m0248"
+  },
+  {
+   "category": "marry",
+   "person": "Rachel Donelson",
+   "location": "United States",
+   "date": "1794 CE",
+   "answers": [
+    "Andrew Jackson",
+    "Jackson"
+   ],
+   "fame": 166,
+   "source": "wikidata",
+   "knownAs": "Rachel Jackson",
+   "id": "m0249"
+  },
+  {
+   "category": "marry",
+   "person": "Lou Henry",
+   "location": "United States",
+   "date": "1899 CE",
+   "answers": [
+    "Herbert Hoover",
+    "Herbert Clark Hoover",
+    "Hoover"
+   ],
+   "fame": 164,
+   "source": "wikidata",
+   "knownAs": "Lou Henry Hoover",
+   "id": "m0250"
+  },
+  {
+   "category": "marry",
+   "person": "Siti Hasmah Mohamad Ali",
+   "location": "Malaysia",
+   "date": "1956 CE",
+   "answers": [
+    "Mahathir Mohamad",
+    "Mahathir bin Mohamad",
+    "Mahathir"
+   ],
+   "fame": 163,
+   "source": "wikidata",
+   "knownAs": "Siti Hasmah Mohamad Ali",
+   "id": "m0251"
+  },
+  {
+   "category": "marry",
+   "person": "Kim Jong-suk",
+   "location": "North Korea",
+   "date": "1940 CE",
+   "answers": [
+    "Kim Il-sung"
+   ],
+   "fame": 162,
+   "source": "wikidata",
+   "knownAs": "Kim Jong-suk",
+   "id": "m0252"
+  },
+  {
+   "category": "marry",
+   "person": "Grace Anna Goodhue",
+   "location": "United States",
+   "date": "1905 CE",
+   "answers": [
+    "Calvin Coolidge",
+    "John Calvin",
+    "Coolidge"
+   ],
+   "fame": 162,
+   "source": "wikidata",
+   "knownAs": "Grace Coolidge",
+   "id": "m0253"
+  },
+  {
+   "category": "marry",
+   "person": "Naina Girina",
+   "location": "Soviet Union",
+   "date": "1956 CE",
+   "answers": [
+    "Boris Yeltsin",
+    "Yeltsin"
+   ],
+   "fame": 162,
+   "source": "wikidata",
+   "knownAs": "Naina Yeltsina",
+   "id": "m0254"
+  },
+  {
+   "category": "marry",
+   "person": "Julia Boggs Dent",
+   "location": "United States",
+   "date": "1848 CE",
+   "answers": [
+    "Ulysses S. Grant",
+    "Hiram Ulysses Grant",
+    "Ulysses Grant",
+    "Grant",
+    "Hiram Grant"
+   ],
+   "fame": 161,
+   "source": "wikidata",
+   "knownAs": "Julia Grant",
+   "id": "m0255"
+  },
+  {
+   "category": "marry",
+   "person": "Elizabeth Kortright",
+   "location": "United States",
+   "date": "1786 CE",
+   "answers": [
+    "James Monroe",
+    "Monroe"
+   ],
+   "fame": 159,
+   "source": "wikidata",
+   "knownAs": "Elizabeth Monroe",
+   "id": "m0256"
+  },
+  {
+   "category": "marry",
+   "person": "Cherie Booth",
+   "location": "United Kingdom",
+   "date": "1980 CE",
+   "answers": [
+    "Tony Blair",
+    "Blair"
+   ],
+   "fame": 156,
+   "source": "wikidata",
+   "knownAs": "Cherie Blair",
+   "id": "m0257"
+  },
+  {
+   "category": "marry",
+   "person": "Suha Tawil",
+   "location": "Palestine",
+   "date": "1990 CE",
+   "answers": [
+    "Yasser Arafat",
+    "Arafat"
+   ],
+   "fame": 155,
+   "source": "wikidata",
+   "knownAs": "Suha Arafat",
+   "id": "m0258"
+  },
+  {
+   "category": "marry",
+   "person": "Karl Peter Ulrich of Holstein-Gottorp",
+   "location": "Russian Empire",
+   "date": "1745 CE",
+   "answers": [
+    "Catherine II of Russia",
+    "Sophie Friederike Auguste von Anhalt-Zerbst",
+    "Catherine II"
+   ],
+   "fame": 154,
+   "source": "wikidata",
+   "knownAs": "Peter III of Russia",
+   "id": "m0259"
+  },
+  {
+   "category": "marry",
+   "person": "Asma Akhras",
+   "location": "Syria",
+   "date": "2000 CE",
+   "answers": [
+    "Bashar al-Assad",
+    "Assad"
+   ],
+   "fame": 153,
+   "source": "wikidata",
+   "knownAs": "Asma al-Assad",
+   "id": "m0260"
+  },
+  {
+   "category": "marry",
+   "person": "Helen Herron",
+   "location": "United States",
+   "date": "1886 CE",
+   "answers": [
+    "William Howard Taft",
+    "William Taft",
+    "Taft"
+   ],
+   "fame": 148,
+   "source": "wikidata",
+   "knownAs": "Helen Herron Taft",
+   "id": "m0261"
+  },
+  {
+   "category": "marry",
+   "person": "Lucretia Rudolph",
+   "location": "United States",
+   "date": "1858 CE",
+   "answers": [
+    "James Abram Garfield",
+    "James Garfield",
+    "Garfield"
+   ],
+   "fame": 148,
+   "source": "wikidata",
+   "knownAs": "Lucretia Garfield",
+   "id": "m0262"
+  },
+  {
+   "category": "marry",
+   "person": "Frank Clara Folsom",
+   "location": "United States",
+   "date": "1886 CE",
+   "answers": [
+    "Grover Cleveland",
+    "Stephen Grover Cleveland",
+    "Cleveland",
+    "Stephen Cleveland"
+   ],
+   "fame": 146,
+   "source": "wikidata",
+   "knownAs": "Frances Cleveland",
+   "id": "m0263"
+  },
+  {
+   "category": "marry",
+   "person": "Sarah Childress",
+   "location": "United States",
+   "date": "1824 CE",
+   "answers": [
+    "James K. Polk",
+    "James Knox Polk",
+    "James Polk",
+    "Polk"
+   ],
+   "fame": 146,
+   "source": "wikidata",
+   "knownAs": "Sarah Childress Polk",
+   "id": "m0264"
+  },
+  {
+   "category": "marry",
+   "person": "Eliza McCardle",
+   "location": "United States",
+   "date": "1827 CE",
+   "answers": [
+    "Andrew Johnson",
+    "Johnson"
+   ],
+   "fame": 145,
+   "source": "wikidata",
+   "knownAs": "Eliza McCardle Johnson",
+   "id": "m0265"
+  },
+  {
+   "category": "marry",
+   "person": "Margaret Smith",
+   "location": "United States",
+   "date": "1810 CE",
+   "answers": [
+    "Zachary Taylor",
+    "Taylor"
+   ],
+   "fame": 144,
+   "source": "wikidata",
+   "knownAs": "Margaret Taylor",
+   "id": "m0266"
+  },
+  {
+   "category": "marry",
+   "person": "Letitia Christian",
+   "location": "United States",
+   "date": "1813 CE",
+   "answers": [
+    "John Tyler",
+    "Tyler"
+   ],
+   "fame": 144,
+   "source": "wikidata",
+   "knownAs": "Letitia Christian Tyler",
+   "id": "m0267"
+  },
+  {
+   "category": "marry",
+   "person": "Julia Gardiner",
+   "location": "United States",
+   "date": "1844 CE",
+   "answers": [
+    "John Tyler",
+    "Tyler"
+   ],
+   "fame": 144,
+   "source": "wikidata",
+   "knownAs": "Julia Gardiner Tyler",
+   "id": "m0268"
+  },
+  {
+   "category": "marry",
+   "person": "Florence Mabel Kling",
+   "location": "United States",
+   "date": "1891 CE",
+   "answers": [
+    "Warren G. Harding",
+    "Warren Gamaliel Harding",
+    "Warren Harding",
+    "Harding"
+   ],
+   "fame": 142,
+   "source": "wikidata",
+   "knownAs": "Florence Harding",
+   "id": "m0269"
+  },
+  {
+   "category": "marry",
+   "person": "Ida Saxton",
+   "location": "United States",
+   "date": "1871 CE",
+   "answers": [
+    "William McKinley",
+    "McKinley"
+   ],
+   "fame": 142,
+   "source": "wikidata",
+   "knownAs": "Ida Saxton McKinley",
+   "id": "m0270"
+  },
+  {
+   "category": "marry",
+   "person": "Cilia Adela Flores",
+   "location": "Venezuela",
+   "date": "2013 CE",
+   "answers": [
+    "Nicolás Maduro",
+    "Maduro"
+   ],
+   "fame": 141,
+   "source": "wikidata",
+   "knownAs": "Cilia Flores",
+   "id": "m0271"
+  },
+  {
+   "category": "marry",
+   "person": "Abigail Powers",
+   "location": "United States",
+   "date": "1826 CE",
+   "answers": [
+    "Millard Fillmore",
+    "Fillmore"
+   ],
+   "fame": 141,
+   "source": "wikidata",
+   "knownAs": "Abigail Fillmore",
+   "id": "m0272"
+  },
+  {
+   "category": "marry",
+   "person": "Anna Tuthill Symmes",
+   "location": "United States",
+   "date": "1795 CE",
+   "answers": [
+    "William Henry Harrison",
+    "William Harrison",
+    "Harrison"
+   ],
+   "fame": 141,
+   "source": "wikidata",
+   "knownAs": "Anna Harrison",
+   "id": "m0273"
+  },
+  {
+   "category": "marry",
+   "person": "Johanna Maria Magdalena Behrend",
+   "location": "German Reich",
+   "date": "1931 CE",
+   "answers": [
+    "Joseph Goebbels",
+    "Paul Joseph Goebbels",
+    "Goebbels",
+    "Paul Goebbels"
+   ],
+   "fame": 140,
+   "source": "wikidata",
+   "knownAs": "Magda Goebbels",
+   "id": "m0274"
+  },
+  {
+   "category": "marry",
+   "person": "Lucy Webb",
+   "location": "United States",
+   "date": "1852 CE",
+   "answers": [
+    "Rutherford B. Hayes",
+    "Rutherford Birchard Hayes",
+    "Rutherford Hayes",
+    "Hayes"
+   ],
+   "fame": 140,
+   "source": "wikidata",
+   "knownAs": "Lucy Webb Hayes",
+   "id": "m0275"
+  },
+  {
+   "category": "marry",
+   "person": "Soong May-ling",
+   "location": "Republic of China",
+   "date": "1927 CE",
+   "answers": [
+    "Chiang Kai-shek",
+    "Chiang"
+   ],
+   "fame": 139,
+   "source": "wikidata",
+   "knownAs": "Soong May-ling",
+   "id": "m0276"
+  },
+  {
+   "category": "marry",
+   "person": "Jane Means Appleton",
+   "location": "United States",
+   "date": "1834 CE",
+   "answers": [
+    "Franklin Pierce",
+    "Pierce"
+   ],
+   "fame": 139,
+   "source": "wikidata",
+   "knownAs": "Jane Pierce",
+   "id": "m0277"
+  },
+  {
+   "category": "marry",
+   "person": "Grace Ntombizodwa Marufu",
+   "location": "Zimbabwe",
+   "date": "1996 CE",
+   "answers": [
+    "Robert Mugabe",
+    "Robert Gabriel Mugabe",
+    "Mugabe"
+   ],
+   "fame": 139,
+   "source": "wikidata",
+   "knownAs": "Grace Mugabe",
+   "id": "m0278"
+  },
+  {
+   "category": "marry",
+   "person": "Claudia Octavia",
+   "location": "Ancient Rome",
+   "date": "53 CE",
+   "answers": [
+    "Nero",
+    "Lucius Domitius Ahenobarbus",
+    "Lucius Ahenobarbus"
+   ],
+   "fame": 138,
+   "source": "wikidata",
+   "knownAs": "Claudia Octavia",
+   "id": "m0279"
+  },
+  {
+   "category": "marry",
+   "person": "Poppaea Sabina",
+   "location": "Ancient Rome",
+   "date": "62 CE",
+   "answers": [
+    "Nero",
+    "Lucius Domitius Ahenobarbus",
+    "Lucius Ahenobarbus"
+   ],
+   "fame": 138,
+   "source": "wikidata",
+   "knownAs": "Poppaea Sabina",
+   "id": "m0280"
+  },
+  {
+   "category": "marry",
+   "person": "Alix of Hesse",
+   "location": "Russian Empire",
+   "date": "1894 CE",
+   "answers": [
+    "Nicholas II of Russia",
+    "Nicholas II"
+   ],
+   "fame": 137,
+   "source": "wikidata",
+   "knownAs": "Alexandra Feodorovna (Alix of Hesse)",
+   "id": "m0281"
+  },
+  {
+   "category": "marry",
+   "person": "Caroline Scott",
+   "location": "United States",
+   "date": "1853 CE",
+   "answers": [
+    "Benjamin Harrison",
+    "Harrison"
+   ],
+   "fame": 137,
+   "source": "wikidata",
+   "knownAs": "Caroline Harrison",
+   "id": "m0282"
+  },
+  {
+   "category": "marry",
+   "person": "Danielle Émilienne Isabelle Gouze",
+   "location": "France",
+   "date": "1944 CE",
+   "answers": [
+    "François Mitterrand",
+    "François Marie Adrien Maurice Mitterrand",
+    "Mitterrand"
+   ],
+   "fame": 135,
+   "source": "wikidata",
+   "knownAs": "Danielle Mitterrand",
+   "id": "m0283"
+  },
+  {
+   "category": "marry",
+   "person": "Cindy Lou Hensley",
+   "location": "United States",
+   "date": "1980 CE",
+   "answers": [
+    "John McCain",
+    "John Sidney McCain III",
+    "McCain"
+   ],
+   "fame": 132,
+   "source": "wikidata",
+   "knownAs": "Cindy McCain",
+   "id": "m0284"
+  },
+  {
+   "category": "kill",
+   "person": "Leonidas I",
+   "location": "Sparta",
+   "date": "480 BCE",
+   "answers": [
+    "Xerxes I",
+    "Xerxes"
+   ],
+   "fame": 94,
+   "source": "hand",
+   "how": "Killed fighting Xerxes's army at Thermopylae",
+   "id": "k0285"
+  },
+  {
+   "category": "kill",
+   "person": "Cyrus the Great",
+   "location": "Achaemenid Empire",
+   "date": "530 BCE",
+   "answers": [
+    "Tomyris"
+   ],
+   "fame": 64,
+   "source": "hand",
+   "how": "Killed in battle against the Massagetae queen (per Herodotus)",
+   "id": "k0286"
+  },
+  {
+   "category": "kill",
+   "person": "Polycrates",
+   "location": "Samos",
+   "date": "522 BCE",
+   "answers": [
+    "Oroetes"
+   ],
+   "fame": 11,
+   "source": "hand",
+   "how": "Lured and executed by the Persian satrap",
+   "id": "k0287"
+  },
+  {
+   "category": "kill",
+   "person": "Alcibiades",
+   "location": "Athens",
+   "date": "404 BCE",
+   "answers": [
+    "Pharnabazus",
+    "Lysander"
+   ],
+   "fame": 50,
+   "source": "hand",
+   "how": "Killed by the satrap's men at Lysander's request",
+   "id": "k0288"
+  },
+  {
+   "category": "kill",
+   "person": "Darius III",
+   "location": "Achaemenid Empire",
+   "date": "330 BCE",
+   "answers": [
+    "Alexander the Great",
+    "Alexander",
+    "Alexander III of Macedon",
+    "Bessus",
+    "Alexander III"
+   ],
+   "fame": 267,
+   "source": "hand",
+   "how": "Fleeing Alexander; stabbed by his own satrap Bessus",
+   "id": "k0289"
+  },
+  {
+   "category": "kill",
+   "person": "Agis IV",
+   "location": "Sparta",
+   "date": "241 BCE",
+   "answers": [
+    "Leonidas II"
+   ],
+   "fame": 29,
+   "source": "hand",
+   "how": "Executed by his co-king",
+   "id": "k0290"
+  },
+  {
+   "category": "kill",
+   "person": "Hasdrubal Barca",
+   "location": "Carthage",
+   "date": "207 BCE",
+   "answers": [
+    "Gaius Claudius Nero",
+    "Claudius Nero",
+    "Gaius Nero",
+    "Nero"
+   ],
+   "fame": 25,
+   "source": "hand",
+   "how": "Killed at the Metaurus",
+   "id": "k0291"
+  },
+  {
+   "category": "kill",
+   "person": "Xiang Yu",
+   "location": "Western Chu",
+   "date": "202 BCE",
+   "answers": [
+    "Liu Bang",
+    "Emperor Gaozu of Han",
+    "Gaozu",
+    "Liu"
+   ],
+   "fame": 72,
+   "source": "hand",
+   "how": "Suicide after defeat at Gaixia",
+   "id": "k0292"
+  },
+  {
+   "category": "kill",
+   "person": "Perseus of Macedon",
+   "location": "Macedon",
+   "date": "166 BCE",
+   "answers": [
+    "Aemilius Paullus",
+    "Lucius Aemilius Paullus",
+    "Paullus",
+    "Lucius Paullus"
+   ],
+   "fame": 31,
+   "source": "hand",
+   "how": "Died in Roman captivity after Pydna",
+   "id": "k0293"
+  },
+  {
+   "category": "kill",
+   "person": "Viriathus",
+   "location": "Lusitania",
+   "date": "139 BCE",
+   "answers": [
+    "Quintus Servilius Caepio",
+    "Caepio",
+    "Quintus Caepio"
+   ],
+   "fame": 24,
+   "source": "hand",
+   "how": "Murdered by his own envoys, bribed by Caepio",
+   "id": "k0294"
+  },
+  {
+   "category": "kill",
+   "person": "Jugurtha",
+   "location": "Numidia",
+   "date": "104 BCE",
+   "answers": [
+    "Gaius Marius",
+    "Marius"
+   ],
+   "fame": 72,
+   "source": "hand",
+   "how": "Paraded in Marius's triumph, died in prison",
+   "id": "k0295"
+  },
+  {
+   "category": "kill",
+   "person": "Spartacus",
+   "location": "Roman Republic",
+   "date": "71 BCE",
+   "answers": [
+    "Marcus Licinius Crassus",
+    "Crassus",
+    "Marcus Crassus"
+   ],
+   "fame": 74,
+   "source": "hand",
+   "how": "Killed in the final battle of the Third Servile War",
+   "id": "k0296"
+  },
+  {
+   "category": "kill",
+   "person": "Mithridates VI",
+   "location": "Pontus",
+   "date": "63 BCE",
+   "answers": [
+    "Pompey",
+    "Pompey the Great",
+    "Gnaeus Pompeius Magnus",
+    "Gnaeus Magnus",
+    "Magnus"
+   ],
+   "fame": 102,
+   "source": "hand",
+   "how": "Suicide after his defeat by Pompey and his son's revolt",
+   "id": "k0297"
+  },
+  {
+   "category": "kill",
+   "person": "Dumnorix",
+   "location": "Aedui",
+   "date": "54 BCE",
+   "answers": [
+    "Julius Caesar",
+    "Caesar"
+   ],
+   "fame": 285,
+   "source": "hand",
+   "how": "Killed by Caesar's cavalry while deserting",
+   "id": "k0298"
+  },
+  {
+   "category": "kill",
+   "person": "Crassus",
+   "location": "Roman Republic",
+   "date": "53 BCE",
+   "answers": [
+    "Surena",
+    "Orodes II"
+   ],
+   "fame": 32,
+   "source": "hand",
+   "how": "Killed after the defeat at Carrhae",
+   "id": "k0299"
+  },
+  {
+   "category": "kill",
+   "person": "Pompey",
+   "location": "Roman Republic",
+   "date": "48 BCE",
+   "answers": [
+    "Ptolemy XIII"
+   ],
+   "fame": 120,
+   "source": "hand",
+   "how": "Murdered on landing in Egypt on Ptolemy's orders",
+   "fameEstimated": true,
+   "id": "k0300"
+  },
+  {
+   "category": "kill",
+   "person": "Ptolemy XIII",
+   "location": "Ptolemaic Egypt",
+   "date": "47 BCE",
+   "answers": [
+    "Julius Caesar",
+    "Caesar"
+   ],
+   "fame": 285,
+   "source": "hand",
+   "how": "Drowned fleeing Caesar's army at the Nile",
+   "id": "k0301"
+  },
+  {
+   "category": "kill",
+   "person": "Vercingetorix",
+   "location": "Arverni",
+   "date": "46 BCE",
+   "answers": [
+    "Julius Caesar",
+    "Caesar"
+   ],
+   "fame": 285,
+   "source": "hand",
+   "how": "Executed after Caesar's triumph",
+   "id": "k0302"
+  },
+  {
+   "category": "kill",
+   "person": "Julius Caesar",
+   "location": "Roman Republic",
+   "date": "44 BCE",
+   "answers": [
+    "Brutus",
+    "Marcus Junius Brutus",
+    "Cassius",
+    "Gaius Cassius Longinus",
+    "Decimus Junius Brutus Albinus",
+    "Publius Servilius Casca",
+    "Tillius Cimber",
+    "Marcus Brutus",
+    "Gaius Longinus",
+    "Longinus",
+    "Decimus Albinus",
+    "Albinus",
+    "Publius Casca",
+    "Casca",
+    "Cimber"
+   ],
+   "fame": 76,
+   "source": "hand+wikidata",
+   "how": "Stabbed in the Senate",
+   "id": "k0303"
+  },
+  {
+   "category": "kill",
+   "person": "Cicero",
+   "location": "Roman Republic",
+   "date": "43 BCE",
+   "answers": [
+    "Mark Antony",
+    "Marcus Antonius",
+    "Antony",
+    "Antonius"
+   ],
+   "fame": 99,
+   "source": "hand",
+   "how": "Proscribed and killed at Antony's insistence",
+   "id": "k0304"
+  },
+  {
+   "category": "kill",
+   "person": "Arsinoe IV",
+   "location": "Ptolemaic Egypt",
+   "date": "41 BCE",
+   "answers": [
+    "Mark Antony",
+    "Antony",
+    "Cleopatra",
+    "Cleopatra VII"
+   ],
+   "fame": 175,
+   "source": "hand",
+   "how": "Executed by Antony at Cleopatra's request",
+   "id": "k0305"
+  },
+  {
+   "category": "kill",
+   "person": "Antigonus II Mattathias",
+   "location": "Hasmonean Kingdom",
+   "date": "37 BCE",
+   "answers": [
+    "Mark Antony",
+    "Antony",
+    "Herod the Great",
+    "Herod"
+   ],
+   "fame": 99,
+   "source": "hand",
+   "how": "Beheaded by Antony at Herod's request",
+   "id": "k0306"
+  },
+  {
+   "category": "kill",
+   "person": "Mark Antony",
+   "location": "Roman Republic",
+   "date": "30 BCE",
+   "answers": [
+    "Octavian",
+    "Augustus",
+    "Caesar Augustus",
+    "Octavius"
+   ],
+   "fame": 248,
+   "source": "hand",
+   "how": "Suicide as Octavian took Alexandria",
+   "id": "k0307"
+  },
+  {
+   "category": "kill",
+   "person": "Cleopatra VII",
+   "location": "Ptolemaic Egypt",
+   "date": "30 BCE",
+   "answers": [
+    "Octavian",
+    "Augustus",
+    "Caesar Augustus",
+    "Octavius"
+   ],
+   "fame": 248,
+   "source": "hand",
+   "how": "Suicide rather than be paraded by Octavian",
+   "id": "k0308"
+  },
+  {
+   "category": "kill",
+   "person": "Caesarion",
+   "location": "Ptolemaic Egypt",
+   "date": "30 BCE",
+   "answers": [
+    "Octavian",
+    "Augustus",
+    "Caesar Augustus",
+    "Octavius"
+   ],
+   "fame": 248,
+   "source": "hand",
+   "how": "Executed on Octavian's orders",
+   "id": "k0309"
+  },
+  {
+   "category": "kill",
+   "person": "Mariamne I",
+   "location": "Judea",
+   "date": "29 BCE",
+   "answers": [
+    "Herod the Great",
+    "Herod"
+   ],
+   "fame": 80,
+   "source": "hand",
+   "how": "Executed by her husband",
+   "id": "k0310"
+  },
+  {
+   "category": "kill",
+   "person": "Britannicus",
+   "location": "Roman Empire",
+   "date": "55 CE",
+   "answers": [
+    "Nero"
+   ],
+   "fame": 138,
+   "source": "hand",
+   "how": "Poisoned at Nero's order",
+   "id": "k0311"
+  },
+  {
+   "category": "kill",
+   "person": "Agrippina the Younger",
+   "location": "Roman Empire",
+   "date": "59 CE",
+   "answers": [
+    "Nero"
+   ],
+   "fame": 138,
+   "source": "hand",
+   "how": "Murdered on her son's order",
+   "id": "k0312"
+  },
+  {
+   "category": "kill",
+   "person": "Boudica",
+   "location": "Iceni",
+   "date": "c. 61 CE",
+   "answers": [
+    "Suetonius Paulinus",
+    "Gaius Suetonius Paulinus",
+    "Paulinus",
+    "Gaius Paulinus"
+   ],
+   "fame": 27,
+   "source": "hand",
+   "how": "Died after her defeat at Watling Street",
+   "id": "k0313"
+  },
+  {
+   "category": "kill",
+   "person": "Decebalus",
+   "location": "Dacia",
+   "date": "106 CE",
+   "answers": [
+    "Trajan"
+   ],
+   "fame": 116,
+   "source": "hand",
+   "how": "Suicide to avoid capture by Trajan's cavalry",
+   "id": "k0314"
+  },
+  {
+   "category": "kill",
+   "person": "Geta",
+   "location": "Roman Empire",
+   "date": "211 CE",
+   "answers": [
+    "Caracalla"
+   ],
+   "fame": 89,
+   "source": "hand+wikidata",
+   "how": "Murdered by his co-emperor brother",
+   "id": "k0315"
+  },
+  {
+   "category": "kill",
+   "person": "Decius",
+   "location": "Roman Empire",
+   "date": "251 CE",
+   "answers": [
+    "Cniva"
+   ],
+   "fame": 22,
+   "source": "hand",
+   "how": "Killed by the Goths at Abritus",
+   "id": "k0316"
+  },
+  {
+   "category": "kill",
+   "person": "Valerian",
+   "location": "Roman Empire",
+   "date": "c. 260 CE",
+   "answers": [
+    "Shapur I"
+   ],
+   "fame": 64,
+   "source": "hand",
+   "how": "Captured at Edessa, died in Persian captivity",
+   "id": "k0317"
+  },
+  {
+   "category": "kill",
+   "person": "Maximian",
+   "location": "Roman Empire",
+   "date": "310 CE",
+   "answers": [
+    "Constantine the Great",
+    "Constantine",
+    "Constantine I"
+   ],
+   "fame": 161,
+   "source": "hand",
+   "how": "Forced to kill himself after a failed revolt",
+   "id": "k0318"
+  },
+  {
+   "category": "kill",
+   "person": "Maxentius",
+   "location": "Roman Empire",
+   "date": "312 CE",
+   "answers": [
+    "Constantine the Great",
+    "Constantine",
+    "Constantine I"
+   ],
+   "fame": 161,
+   "source": "hand",
+   "how": "Drowned at the Milvian Bridge",
+   "id": "k0319"
+  },
+  {
+   "category": "kill",
+   "person": "Licinius",
+   "location": "Roman Empire",
+   "date": "325 CE",
+   "answers": [
+    "Constantine the Great",
+    "Constantine",
+    "Constantine I"
+   ],
+   "fame": 161,
+   "source": "hand+wikidata",
+   "how": "Executed after his surrender",
+   "id": "k0320"
+  },
+  {
+   "category": "kill",
+   "person": "Crispus",
+   "location": "Roman Empire",
+   "date": "326 CE",
+   "answers": [
+    "Constantine the Great",
+    "Constantine",
+    "Constantine I"
+   ],
+   "fame": 161,
+   "source": "hand",
+   "how": "Executed by his father",
+   "id": "k0321"
+  },
+  {
+   "category": "kill",
+   "person": "Julian",
+   "location": "Roman Empire",
+   "date": "363 CE",
+   "answers": [
+    "Shapur II"
+   ],
+   "fame": 62,
+   "source": "hand",
+   "how": "Mortally wounded fighting Shapur's army",
+   "id": "k0322"
+  },
+  {
+   "category": "kill",
+   "person": "Valens",
+   "location": "Roman Empire",
+   "date": "378 CE",
+   "answers": [
+    "Fritigern"
+   ],
+   "fame": 41,
+   "source": "hand",
+   "how": "Killed at Adrianople",
+   "id": "k0323"
+  },
+  {
+   "category": "kill",
+   "person": "Gratian",
+   "location": "Western Roman Empire",
+   "date": "383 CE",
+   "answers": [
+    "Magnus Maximus",
+    "Andragathius",
+    "Maximus"
+   ],
+   "fame": 50,
+   "source": "hand+wikidata",
+   "how": "Killed by Maximus's general Andragathius",
+   "id": "k0324"
+  },
+  {
+   "category": "kill",
+   "person": "Magnus Maximus",
+   "location": "Western Roman Empire",
+   "date": "388 CE",
+   "answers": [
+    "Theodosius I",
+    "Theodosius the Great",
+    "Theodosius"
+   ],
+   "fame": 95,
+   "source": "hand",
+   "how": "Executed after defeat by Theodosius",
+   "id": "k0325"
+  },
+  {
+   "category": "kill",
+   "person": "Eugenius",
+   "location": "Western Roman Empire",
+   "date": "394 CE",
+   "answers": [
+    "Theodosius I",
+    "Theodosius the Great",
+    "Theodosius"
+   ],
+   "fame": 95,
+   "source": "hand",
+   "how": "Executed after the Frigidus",
+   "id": "k0326"
+  },
+  {
+   "category": "kill",
+   "person": "Stilicho",
+   "location": "Western Roman Empire",
+   "date": "408 CE",
+   "answers": [
+    "Honorius"
+   ],
+   "fame": 76,
+   "source": "hand",
+   "how": "Executed on the emperor's order",
+   "id": "k0327"
+  },
+  {
+   "category": "kill",
+   "person": "Aetius",
+   "location": "Western Roman Empire",
+   "date": "454 CE",
+   "answers": [
+    "Valentinian III"
+   ],
+   "fame": 67,
+   "source": "hand+wikidata",
+   "how": "Stabbed by the emperor himself",
+   "id": "k0328"
+  },
+  {
+   "category": "kill",
+   "person": "Valentinian III",
+   "location": "Western Roman Empire",
+   "date": "455 CE",
+   "answers": [
+    "Petronius Maximus",
+    "Maximus"
+   ],
+   "fame": 57,
+   "source": "hand",
+   "how": "Assassinated at Maximus's instigation",
+   "id": "k0329"
+  },
+  {
+   "category": "kill",
+   "person": "Odoacer",
+   "location": "Kingdom of Italy",
+   "date": "493 CE",
+   "answers": [
+    "Theodoric the Great",
+    "Theodoric"
+   ],
+   "fame": 86,
+   "source": "hand",
+   "how": "Killed by Theodoric at a banquet",
+   "id": "k0330"
+  },
+  {
+   "category": "kill",
+   "person": "Maurice",
+   "location": "Byzantine Empire",
+   "date": "602 CE",
+   "answers": [
+    "Phocas"
+   ],
+   "fame": 59,
+   "source": "hand",
+   "how": "Executed by the usurper",
+   "id": "k0331"
+  },
+  {
+   "category": "kill",
+   "person": "Phocas",
+   "location": "Byzantine Empire",
+   "date": "610 CE",
+   "answers": [
+    "Heraclius"
+   ],
+   "fame": 90,
+   "source": "hand",
+   "how": "Executed by his successor",
+   "id": "k0332"
+  },
+  {
+   "category": "kill",
+   "person": "Marwan II",
+   "location": "Umayyad Caliphate",
+   "date": "750 CE",
+   "answers": [
+    "As-Saffah",
+    "Abu al-Abbas as-Saffah",
+    "Saffah"
+   ],
+   "fame": 52,
+   "source": "hand",
+   "how": "Hunted down and killed in Egypt by the Abbasids",
+   "id": "k0333"
+  },
+  {
+   "category": "kill",
+   "person": "Abu Muslim",
+   "location": "Abbasid Caliphate",
+   "date": "755 CE",
+   "answers": [
+    "Al-Mansur"
+   ],
+   "fame": 54,
+   "source": "hand",
+   "how": "Executed by the caliph",
+   "id": "k0334"
+  },
+  {
+   "category": "kill",
+   "person": "Nikephoros I",
+   "location": "Byzantine Empire",
+   "date": "811 CE",
+   "answers": [
+    "Krum"
+   ],
+   "fame": 49,
+   "source": "hand",
+   "how": "Killed at Pliska; his skull made into a cup",
+   "id": "k0335"
+  },
+  {
+   "category": "kill",
+   "person": "Al-Amin",
+   "location": "Abbasid Caliphate",
+   "date": "813 CE",
+   "answers": [
+    "Al-Ma'mun",
+    "Al-Mamun"
+   ],
+   "fame": 70,
+   "source": "hand",
+   "how": "Killed after his brother's siege of Baghdad",
+   "fameEstimated": true,
+   "id": "k0336"
+  },
+  {
+   "category": "kill",
+   "person": "Al-Mutawakkil",
+   "location": "Abbasid Caliphate",
+   "date": "861 CE",
+   "answers": [
+    "Al-Muntasir"
+   ],
+   "fame": 38,
+   "source": "hand",
+   "how": "Assassinated in a plot backed by his son",
+   "id": "k0337"
+  },
+  {
+   "category": "kill",
+   "person": "Ælla of Northumbria",
+   "location": "Northumbria",
+   "date": "867 CE",
+   "answers": [
+    "Ivar the Boneless",
+    "Ivar"
+   ],
+   "fame": 0,
+   "source": "hand",
+   "how": "Killed by the Great Heathen Army at York",
+   "id": "k0338"
+  },
+  {
+   "category": "kill",
+   "person": "Edmund the Martyr",
+   "location": "East Anglia",
+   "date": "869 CE",
+   "answers": [
+    "Ivar the Boneless",
+    "Ivar"
+   ],
+   "fame": 0,
+   "source": "hand",
+   "how": "Killed by the Great Heathen Army",
+   "id": "k0339"
+  },
+  {
+   "category": "kill",
+   "person": "Igor of Kiev",
+   "location": "Kievan Rus'",
+   "date": "945 CE",
+   "answers": [
+    "Mal of the Drevlians",
+    "Mal"
+   ],
+   "fame": 9,
+   "source": "hand",
+   "how": "Killed by the Drevlians while collecting tribute",
+   "id": "k0340"
+  },
+  {
+   "category": "kill",
+   "person": "Sviatoslav I",
+   "location": "Kievan Rus'",
+   "date": "972 CE",
+   "answers": [
+    "Kurya"
+   ],
+   "fame": 9,
+   "source": "hand",
+   "how": "Ambushed by the Pechenegs; his skull made into a cup",
+   "id": "k0341"
+  },
+  {
+   "category": "kill",
+   "person": "Olaf II of Norway",
+   "location": "Norway",
+   "date": "1030 CE",
+   "answers": [
+    "Cnut the Great",
+    "Cnut",
+    "Canute",
+    "Knut",
+    "Canute the Great"
+   ],
+   "fame": 78,
+   "source": "hand",
+   "how": "Killed at Stiklestad by forces loyal to Cnut",
+   "id": "k0342"
+  },
+  {
+   "category": "kill",
+   "person": "Duncan I",
+   "location": "Scotland",
+   "date": "1040 CE",
+   "answers": [
+    "Macbeth"
+   ],
+   "fame": 56,
+   "source": "hand",
+   "how": "Killed in battle against Macbeth",
+   "id": "k0343"
+  },
+  {
+   "category": "kill",
+   "person": "Macbeth",
+   "location": "Scotland",
+   "date": "1057 CE",
+   "answers": [
+    "Malcolm III",
+    "Malcolm Canmore",
+    "Canmore"
+   ],
+   "fame": 70,
+   "source": "hand",
+   "how": "Killed at Lumphanan",
+   "fameEstimated": true,
+   "id": "k0344"
+  },
+  {
+   "category": "kill",
+   "person": "Harald Hardrada",
+   "location": "Norway",
+   "date": "1066 CE",
+   "answers": [
+    "Harold Godwinson",
+    "Harold II",
+    "Godwinson"
+   ],
+   "fame": 76,
+   "source": "hand",
+   "how": "Killed at Stamford Bridge",
+   "id": "k0345"
+  },
+  {
+   "category": "kill",
+   "person": "Harold Godwinson",
+   "location": "England",
+   "date": "1066 CE",
+   "answers": [
+    "William the Conqueror",
+    "William I",
+    "William"
+   ],
+   "fame": 113,
+   "source": "hand",
+   "how": "Killed at Hastings",
+   "id": "k0346"
+  },
+  {
+   "category": "kill",
+   "person": "Andronikos I Komnenos",
+   "location": "Byzantine Empire",
+   "date": "1185 CE",
+   "answers": [
+    "Isaac II Angelos",
+    "Isaac Angelos",
+    "Angelos"
+   ],
+   "fame": 49,
+   "source": "hand",
+   "how": "Handed to the mob by his successor",
+   "id": "k0347"
+  },
+  {
+   "category": "kill",
+   "person": "Antoku",
+   "location": "Japan",
+   "date": "1185 CE",
+   "answers": [
+    "Minamoto no Yoshitsune",
+    "Yoshitsune"
+   ],
+   "fame": 37,
+   "source": "hand",
+   "how": "Drowned at Dan-no-ura",
+   "id": "k0348"
+  },
+  {
+   "category": "kill",
+   "person": "Raynald of Châtillon",
+   "location": "Oultrejordain",
+   "date": "1187 CE",
+   "answers": [
+    "Saladin",
+    "Salah ad-Din",
+    "Salahuddin",
+    "Salah al-Din"
+   ],
+   "fame": 159,
+   "source": "hand",
+   "how": "Executed by Saladin after Hattin",
+   "id": "k0349"
+  },
+  {
+   "category": "kill",
+   "person": "Minamoto no Yoshitsune",
+   "location": "Japan",
+   "date": "1189 CE",
+   "answers": [
+    "Minamoto no Yoritomo",
+    "Yoritomo"
+   ],
+   "fame": 50,
+   "source": "hand",
+   "how": "Forced into suicide by his brother's pressure",
+   "id": "k0350"
+  },
+  {
+   "category": "kill",
+   "person": "Prithviraj Chauhan",
+   "location": "Chahamana Kingdom",
+   "date": "1192 CE",
+   "answers": [
+    "Muhammad of Ghor",
+    "Muhammad Ghori",
+    "Ghori"
+   ],
+   "fame": 49,
+   "source": "hand",
+   "how": "Executed after the Second Battle of Tarain",
+   "id": "k0351"
+  },
+  {
+   "category": "kill",
+   "person": "Conrad of Montferrat",
+   "location": "Kingdom of Jerusalem",
+   "date": "1192 CE",
+   "answers": [
+    "Rashid ad-Din Sinan",
+    "Sinan",
+    "Rashid Sinan"
+   ],
+   "fame": 23,
+   "source": "hand",
+   "how": "Killed by Assassins sent by the Old Man of the Mountain",
+   "id": "k0352"
+  },
+  {
+   "category": "kill",
+   "person": "Toghrul",
+   "location": "Keraite Khanate",
+   "date": "1203 CE",
+   "answers": [
+    "Genghis Khan",
+    "Temüjin",
+    "Chinggis Khan",
+    "Jenghis Khan"
+   ],
+   "fame": 212,
+   "source": "hand",
+   "how": "Killed fleeing after his defeat by Genghis Khan",
+   "id": "k0353"
+  },
+  {
+   "category": "kill",
+   "person": "Alexios IV Angelos",
+   "location": "Byzantine Empire",
+   "date": "1204 CE",
+   "answers": [
+    "Alexios V Doukas",
+    "Alexios Doukas",
+    "Doukas"
+   ],
+   "fame": 50,
+   "source": "hand",
+   "how": "Strangled by his successor",
+   "id": "k0354"
+  },
+  {
+   "category": "kill",
+   "person": "Alexios V Doukas",
+   "location": "Byzantine Empire",
+   "date": "1204 CE",
+   "answers": [
+    "Baldwin I of Constantinople",
+    "Baldwin I",
+    "Baldwin of Flanders",
+    "Baldwin"
+   ],
+   "fame": 44,
+   "source": "hand",
+   "how": "Thrown from a column by the crusaders",
+   "id": "k0355"
+  },
+  {
+   "category": "kill",
+   "person": "Baldwin I of Constantinople",
+   "location": "Latin Empire",
+   "date": "1205 CE",
+   "answers": [
+    "Kaloyan"
+   ],
+   "fame": 9,
+   "source": "hand",
+   "how": "Died in Bulgarian captivity",
+   "id": "k0356"
+  },
+  {
+   "category": "kill",
+   "person": "Jamukha",
+   "location": "Jadaran",
+   "date": "1206 CE",
+   "answers": [
+    "Genghis Khan",
+    "Temüjin",
+    "Chinggis Khan",
+    "Jenghis Khan"
+   ],
+   "fame": 212,
+   "source": "hand",
+   "how": "Executed by his former blood brother",
+   "id": "k0357"
+  },
+  {
+   "category": "kill",
+   "person": "Peter II of Aragon",
+   "location": "Crown of Aragon",
+   "date": "1213 CE",
+   "answers": [
+    "Simon de Montfort",
+    "Montfort",
+    "de Montfort"
+   ],
+   "fame": 9,
+   "source": "hand",
+   "how": "Killed at Muret",
+   "id": "k0358"
+  },
+  {
+   "category": "kill",
+   "person": "Muhammad II of Khwarazm",
+   "location": "Khwarazmian Empire",
+   "date": "1220 CE",
+   "answers": [
+    "Genghis Khan",
+    "Temüjin",
+    "Chinggis Khan",
+    "Jenghis Khan"
+   ],
+   "fame": 212,
+   "source": "hand",
+   "how": "Died fleeing the Mongol conquest",
+   "id": "k0359"
+  },
+  {
+   "category": "kill",
+   "person": "Al-Musta'sim",
+   "location": "Abbasid Caliphate",
+   "date": "1258 CE",
+   "answers": [
+    "Hulagu Khan",
+    "Hulagu"
+   ],
+   "fame": 120,
+   "source": "hand",
+   "how": "Executed after the sack of Baghdad",
+   "fameEstimated": true,
+   "id": "k0360"
+  },
+  {
+   "category": "kill",
+   "person": "Simon de Montfort",
+   "location": "England",
+   "date": "1265 CE",
+   "answers": [
+    "Edward I",
+    "Edward Longshanks",
+    "Longshanks"
+   ],
+   "fame": 120,
+   "source": "hand",
+   "how": "Killed at Evesham",
+   "fameEstimated": true,
+   "id": "k0361"
+  },
+  {
+   "category": "kill",
+   "person": "Manfred of Sicily",
+   "location": "Kingdom of Sicily",
+   "date": "1266 CE",
+   "answers": [
+    "Charles of Anjou",
+    "Charles I of Anjou",
+    "Charles",
+    "Charles I"
+   ],
+   "fame": 1,
+   "source": "hand",
+   "how": "Killed at Benevento",
+   "id": "k0362"
+  },
+  {
+   "category": "kill",
+   "person": "Conradin",
+   "location": "Duchy of Swabia",
+   "date": "1268 CE",
+   "answers": [
+    "Charles of Anjou",
+    "Charles I of Anjou",
+    "Charles",
+    "Charles I"
+   ],
+   "fame": 1,
+   "source": "hand",
+   "how": "Beheaded in Naples",
+   "id": "k0363"
+  },
+  {
+   "category": "kill",
+   "person": "Llywelyn ap Gruffudd",
+   "location": "Wales",
+   "date": "1282 CE",
+   "answers": [
+    "Edward I",
+    "Edward Longshanks",
+    "Longshanks"
+   ],
+   "fame": 120,
+   "source": "hand",
+   "how": "Killed by Edward's forces at Orewin Bridge",
+   "fameEstimated": true,
+   "id": "k0364"
+  },
+  {
+   "category": "kill",
+   "person": "Dafydd ap Gruffydd",
+   "location": "Wales",
+   "date": "1283 CE",
+   "answers": [
+    "Edward I",
+    "Edward Longshanks",
+    "Longshanks"
+   ],
+   "fame": 120,
+   "source": "hand",
+   "how": "Hanged, drawn and quartered",
+   "fameEstimated": true,
+   "id": "k0365"
+  },
+  {
+   "category": "kill",
+   "person": "William Wallace",
+   "location": "Scotland",
+   "date": "1305 CE",
+   "answers": [
+    "Edward I",
+    "Edward Longshanks",
+    "Longshanks"
+   ],
+   "fame": 120,
+   "source": "hand",
+   "how": "Executed in London",
+   "fameEstimated": true,
+   "id": "k0366"
+  },
+  {
+   "category": "kill",
+   "person": "John Comyn",
+   "location": "Scotland",
+   "date": "1306 CE",
+   "answers": [
+    "Robert the Bruce",
+    "Robert I",
+    "Bruce",
+    "Robert"
+   ],
+   "fame": 3,
+   "source": "hand",
+   "how": "Stabbed in Greyfriars Kirk, Dumfries",
+   "id": "k0367"
+  },
+  {
+   "category": "kill",
+   "person": "Jacques de Molay",
+   "location": "Knights Templar",
+   "date": "1314 CE",
+   "answers": [
+    "Philip IV of France",
+    "Philip the Fair",
+    "Philip IV",
+    "Philip"
+   ],
+   "fame": 85,
+   "source": "hand",
+   "how": "Burned at the stake",
+   "id": "k0368"
+  },
+  {
+   "category": "kill",
+   "person": "Thomas of Lancaster",
+   "location": "England",
+   "date": "1322 CE",
+   "answers": [
+    "Edward II"
+   ],
+   "fame": 13,
+   "source": "hand",
+   "how": "Executed after Boroughbridge",
+   "id": "k0369"
+  },
+  {
+   "category": "kill",
+   "person": "Edward II",
+   "location": "England",
+   "date": "1327 CE",
+   "answers": [
+    "Roger Mortimer",
+    "Isabella of France",
+    "Mortimer",
+    "Isabella"
+   ],
+   "fame": 52,
+   "source": "hand",
+   "how": "Died in captivity after his deposition",
+   "id": "k0370"
+  },
+  {
+   "category": "kill",
+   "person": "John of Bohemia",
+   "location": "Kingdom of Bohemia",
+   "date": "1346 CE",
+   "answers": [
+    "Edward III",
+    "Edward the Black Prince",
+    "Edward"
+   ],
+   "fame": 120,
+   "source": "hand",
+   "how": "Killed at Crécy",
+   "fameEstimated": true,
+   "id": "k0371"
+  },
+  {
+   "category": "kill",
+   "person": "Richard II",
+   "location": "England",
+   "date": "1400 CE",
+   "answers": [
+    "Henry IV",
+    "Henry Bolingbroke",
+    "Bolingbroke"
+   ],
+   "fame": 72,
+   "source": "hand",
+   "how": "Died in captivity at Pontefract",
+   "id": "k0372"
+  },
+  {
+   "category": "kill",
+   "person": "Bayezid I",
+   "location": "Ottoman Empire",
+   "date": "1403 CE",
+   "answers": [
+    "Timur",
+    "Tamerlane",
+    "Timur Lenk"
+   ],
+   "fame": 163,
+   "source": "hand",
+   "how": "Died in captivity after Ankara",
+   "id": "k0373"
+  },
+  {
+   "category": "kill",
+   "person": "Louis of Orléans",
+   "location": "France",
+   "date": "1407 CE",
+   "answers": [
+    "John the Fearless",
+    "John"
+   ],
+   "fame": 50,
+   "source": "hand",
+   "how": "Assassinated in Paris",
+   "id": "k0374"
+  },
+  {
+   "category": "kill",
+   "person": "John the Fearless",
+   "location": "Burgundy",
+   "date": "1419 CE",
+   "answers": [
+    "Charles VII",
+    "Charles VII of France"
+   ],
+   "fame": 78,
+   "source": "hand",
+   "how": "Killed at Montereau by the Dauphin's men",
+   "id": "k0375"
+  },
+  {
+   "category": "kill",
+   "person": "Constantine XI Palaiologos",
+   "location": "Byzantine Empire",
+   "date": "1453 CE",
+   "answers": [
+    "Mehmed II",
+    "Mehmed the Conqueror",
+    "Mehmet II",
+    "Mehmet the Conqueror",
+    "Mehmed"
+   ],
+   "fame": 123,
+   "source": "hand",
+   "how": "Died in the Fall of Constantinople",
+   "id": "k0376"
+  },
+  {
+   "category": "kill",
+   "person": "Henry VI",
+   "location": "England",
+   "date": "1471 CE",
+   "answers": [
+    "Edward IV"
+   ],
+   "fame": 120,
+   "source": "hand",
+   "how": "Killed in the Tower of London",
+   "fameEstimated": true,
+   "id": "k0377"
+  },
+  {
+   "category": "kill",
+   "person": "Charles the Bold",
+   "location": "Burgundy",
+   "date": "1477 CE",
+   "answers": [
+    "René II",
+    "René II of Lorraine"
+   ],
+   "fame": 26,
+   "source": "hand",
+   "how": "Killed at Nancy",
+   "id": "k0378"
+  },
+  {
+   "category": "kill",
+   "person": "Richard III",
+   "location": "England",
+   "date": "1485 CE",
+   "answers": [
+    "Henry VII",
+    "Henry Tudor",
+    "Tudor"
+   ],
+   "fame": 1,
+   "source": "hand",
+   "how": "Killed at Bosworth",
+   "id": "k0379"
+  },
+  {
+   "category": "kill",
+   "person": "James IV",
+   "location": "Scotland",
+   "date": "1513 CE",
+   "answers": [
+    "Henry VIII",
+    "Thomas Howard",
+    "Howard"
+   ],
+   "fame": 6,
+   "source": "hand",
+   "how": "Killed at Flodden",
+   "id": "k0380"
+  },
+  {
+   "category": "kill",
+   "person": "Montezuma II",
+   "location": "Aztec Empire",
+   "date": "1520 CE",
+   "answers": [
+    "Hernán Cortés",
+    "Cortés",
+    "Cortez",
+    "Hernando Cortez"
+   ],
+   "fame": 173,
+   "source": "hand",
+   "how": "Died in Spanish captivity",
+   "id": "k0381"
+  },
+  {
+   "category": "kill",
+   "person": "Cuauhtémoc",
+   "location": "Aztec Empire",
+   "date": "1525 CE",
+   "answers": [
+    "Hernán Cortés",
+    "Cortés",
+    "Cortez",
+    "Hernando Cortez"
+   ],
+   "fame": 173,
+   "source": "hand",
+   "how": "Executed on an expedition to Honduras",
+   "id": "k0382"
+  },
+  {
+   "category": "kill",
+   "person": "Ibrahim Lodi",
+   "location": "Delhi Sultanate",
+   "date": "1526 CE",
+   "answers": [
+    "Babur",
+    "Babar"
+   ],
+   "fame": 108,
+   "source": "hand",
+   "how": "Killed at the First Battle of Panipat",
+   "id": "k0383"
+  },
+  {
+   "category": "kill",
+   "person": "Louis II of Hungary",
+   "location": "Hungary",
+   "date": "1526 CE",
+   "answers": [
+    "Suleiman the Magnificent",
+    "Suleiman I",
+    "Suleiman",
+    "Suleyman",
+    "Suleyman the Magnificent"
+   ],
+   "fame": 154,
+   "source": "hand",
+   "how": "Died fleeing the defeat at Mohács",
+   "id": "k0384"
+  },
+  {
+   "category": "kill",
+   "person": "Huáscar",
+   "location": "Inca Empire",
+   "date": "1532 CE",
+   "answers": [
+    "Atahualpa",
+    "Atahuallpa"
+   ],
+   "fame": 71,
+   "source": "hand",
+   "how": "Killed on his brother's orders",
+   "id": "k0385"
+  },
+  {
+   "category": "kill",
+   "person": "Atahualpa",
+   "location": "Inca Empire",
+   "date": "1533 CE",
+   "answers": [
+    "Francisco Pizarro",
+    "Pizarro"
+   ],
+   "fame": 90,
+   "source": "hand",
+   "how": "Executed by the conquistadors",
+   "id": "k0386"
+  },
+  {
+   "category": "kill",
+   "person": "Thomas More",
+   "location": "England",
+   "date": "1535 CE",
+   "answers": [
+    "Henry VIII"
+   ],
+   "fame": 180,
+   "source": "hand",
+   "how": "Beheaded",
+   "fameEstimated": true,
+   "id": "k0387"
+  },
+  {
+   "category": "kill",
+   "person": "Anne Boleyn",
+   "location": "England",
+   "date": "1536 CE",
+   "answers": [
+    "Henry VIII"
+   ],
+   "fame": 180,
+   "source": "hand",
+   "how": "Beheaded",
+   "fameEstimated": true,
+   "id": "k0388"
+  },
+  {
+   "category": "kill",
+   "person": "Thomas Cromwell",
+   "location": "England",
+   "date": "1540 CE",
+   "answers": [
+    "Henry VIII"
+   ],
+   "fame": 180,
+   "source": "hand",
+   "how": "Beheaded",
+   "fameEstimated": true,
+   "id": "k0389"
+  },
+  {
+   "category": "kill",
+   "person": "Catherine Howard",
+   "location": "England",
+   "date": "1542 CE",
+   "answers": [
+    "Henry VIII"
+   ],
+   "fame": 180,
+   "source": "hand",
+   "how": "Beheaded",
+   "fameEstimated": true,
+   "id": "k0390"
+  },
+  {
+   "category": "kill",
+   "person": "Şehzade Mustafa",
+   "location": "Ottoman Empire",
+   "date": "1553 CE",
+   "answers": [
+    "Suleiman the Magnificent",
+    "Suleiman I",
+    "Suleiman",
+    "Suleyman",
+    "Suleyman the Magnificent"
+   ],
+   "fame": 154,
+   "source": "hand",
+   "how": "Strangled on his father's order",
+   "id": "k0391"
+  },
+  {
+   "category": "kill",
+   "person": "Lady Jane Grey",
+   "location": "England",
+   "date": "1554 CE",
+   "answers": [
+    "Mary I",
+    "Bloody Mary",
+    "Mary"
+   ],
+   "fame": 103,
+   "source": "hand",
+   "how": "Beheaded",
+   "id": "k0392"
+  },
+  {
+   "category": "kill",
+   "person": "Hemu",
+   "location": "Sur Empire",
+   "date": "1556 CE",
+   "answers": [
+    "Akbar",
+    "Bairam Khan",
+    "Akbar the Great"
+   ],
+   "fame": 169,
+   "source": "hand",
+   "how": "Beheaded after the Second Battle of Panipat",
+   "id": "k0393"
+  },
+  {
+   "category": "kill",
+   "person": "Imagawa Yoshimoto",
+   "location": "Japan",
+   "date": "1560 CE",
+   "answers": [
+    "Oda Nobunaga",
+    "Nobunaga",
+    "Oda"
+   ],
+   "fame": 81,
+   "source": "hand",
+   "how": "Killed at Okehazama",
+   "id": "k0394"
+  },
+  {
+   "category": "kill",
+   "person": "Lamoral, Count of Egmont",
+   "location": "Habsburg Netherlands",
+   "date": "1568 CE",
+   "answers": [
+    "Duke of Alba",
+    "Fernando Álvarez de Toledo",
+    "Alba",
+    "Toledo",
+    "de Toledo"
+   ],
+   "fame": 2,
+   "source": "hand",
+   "how": "Beheaded in Brussels",
+   "id": "k0395"
+  },
+  {
+   "category": "kill",
+   "person": "Gaspard de Coligny",
+   "location": "France",
+   "date": "1572 CE",
+   "answers": [
+    "Duke of Guise",
+    "Henry, Duke of Guise",
+    "Catherine de' Medici",
+    "Henry of Guise",
+    "Guise",
+    "Medici"
+   ],
+   "fame": 91,
+   "source": "hand",
+   "how": "Killed in the St. Bartholomew's Day massacre",
+   "id": "k0396"
+  },
+  {
+   "category": "kill",
+   "person": "Túpac Amaru",
+   "location": "Neo-Inca State",
+   "date": "1572 CE",
+   "answers": [
+    "Francisco de Toledo",
+    "Toledo",
+    "de Toledo"
+   ],
+   "fame": 15,
+   "source": "hand",
+   "how": "Executed in Cusco",
+   "id": "k0397"
+  },
+  {
+   "category": "kill",
+   "person": "Ivan Ivanovich",
+   "location": "Tsardom of Russia",
+   "date": "1581 CE",
+   "answers": [
+    "Ivan the Terrible",
+    "Ivan IV",
+    "Ivan Grozny",
+    "Ivan"
+   ],
+   "fame": 117,
+   "source": "hand",
+   "how": "Struck down by his father",
+   "id": "k0398"
+  },
+  {
+   "category": "kill",
+   "person": "Oda Nobunaga",
+   "location": "Japan",
+   "date": "1582 CE",
+   "answers": [
+    "Akechi Mitsuhide",
+    "Mitsuhide",
+    "Akechi"
+   ],
+   "fame": 36,
+   "source": "hand",
+   "how": "Forced into suicide at Honnō-ji",
+   "id": "k0399"
+  },
+  {
+   "category": "kill",
+   "person": "Takeda Katsuyori",
+   "location": "Japan",
+   "date": "1582 CE",
+   "answers": [
+    "Oda Nobunaga",
+    "Nobunaga",
+    "Tokugawa Ieyasu",
+    "Oda",
+    "Tokugawa",
+    "Ieyasu"
+   ],
+   "fame": 85,
+   "source": "hand",
+   "how": "Suicide after the invasion of Kai",
+   "id": "k0400"
+  },
+  {
+   "category": "kill",
+   "person": "Akechi Mitsuhide",
+   "location": "Japan",
+   "date": "1582 CE",
+   "answers": [
+    "Toyotomi Hideyoshi",
+    "Hideyoshi",
+    "Toyotomi"
+   ],
+   "fame": 78,
+   "source": "hand",
+   "how": "Killed fleeing after Yamazaki",
+   "id": "k0401"
+  },
+  {
+   "category": "kill",
+   "person": "William the Silent",
+   "location": "Dutch Republic",
+   "date": "1584 CE",
+   "answers": [
+    "Philip II of Spain",
+    "Philip II",
+    "Balthasar Gérard",
+    "Gérard"
+   ],
+   "fame": 111,
+   "source": "hand+wikidata",
+   "how": "Shot by an assassin answering Philip's bounty",
+   "id": "k0402"
+  },
+  {
+   "category": "kill",
+   "person": "Mary, Queen of Scots",
+   "location": "Scotland",
+   "date": "1587 CE",
+   "answers": [
+    "Elizabeth I",
+    "Elizabeth"
+   ],
+   "fame": 3,
+   "source": "hand",
+   "how": "Beheaded at Fotheringhay",
+   "id": "k0403"
+  },
+  {
+   "category": "kill",
+   "person": "Henry, Duke of Guise",
+   "location": "France",
+   "date": "1588 CE",
+   "answers": [
+    "Henry III of France",
+    "Henry III"
+   ],
+   "fame": 77,
+   "source": "hand",
+   "how": "Killed by the king's guards at Blois",
+   "id": "k0404"
+  },
+  {
+   "category": "kill",
+   "person": "Ishida Mitsunari",
+   "location": "Japan",
+   "date": "1600 CE",
+   "answers": [
+    "Tokugawa Ieyasu",
+    "Ieyasu",
+    "Tokugawa"
+   ],
+   "fame": 85,
+   "source": "hand",
+   "how": "Executed after Sekigahara",
+   "id": "k0405"
+  },
+  {
+   "category": "kill",
+   "person": "Feodor II",
+   "location": "Tsardom of Russia",
+   "date": "1605 CE",
+   "answers": [
+    "False Dmitry I",
+    "Dmitry"
+   ],
+   "fame": 70,
+   "source": "hand",
+   "how": "Murdered by the pretender's supporters",
+   "fameEstimated": true,
+   "id": "k0406"
+  },
+  {
+   "category": "kill",
+   "person": "Toyotomi Hideyori",
+   "location": "Japan",
+   "date": "1615 CE",
+   "answers": [
+    "Tokugawa Ieyasu",
+    "Ieyasu",
+    "Tokugawa"
+   ],
+   "fame": 85,
+   "source": "hand",
+   "how": "Suicide at the fall of Osaka Castle",
+   "id": "k0407"
+  },
+  {
+   "category": "kill",
+   "person": "Concino Concini",
+   "location": "France",
+   "date": "1617 CE",
+   "answers": [
+    "Louis XIII"
+   ],
+   "fame": 120,
+   "source": "hand",
+   "how": "Shot on the young king's order",
+   "fameEstimated": true,
+   "id": "k0408"
+  },
+  {
+   "category": "kill",
+   "person": "Gustavus Adolphus",
+   "location": "Sweden",
+   "date": "1632 CE",
+   "answers": [
+    "Albrecht von Wallenstein",
+    "Wallenstein",
+    "von Wallenstein"
+   ],
+   "fame": 53,
+   "source": "hand",
+   "how": "Killed at Lützen",
+   "id": "k0409"
+  },
+  {
+   "category": "kill",
+   "person": "Albrecht von Wallenstein",
+   "location": "Holy Roman Empire",
+   "date": "1634 CE",
+   "answers": [
+    "Ferdinand II",
+    "Ferdinand II, Holy Roman Emperor"
+   ],
+   "fame": 71,
+   "source": "hand",
+   "how": "Assassinated with the emperor's approval",
+   "id": "k0410"
+  },
+  {
+   "category": "kill",
+   "person": "Chongzhen Emperor",
+   "location": "Ming dynasty",
+   "date": "1644 CE",
+   "answers": [
+    "Li Zicheng",
+    "Li"
+   ],
+   "fame": 34,
+   "source": "hand",
+   "how": "Suicide as Li Zicheng's rebels took Beijing",
+   "id": "k0411"
+  },
+  {
+   "category": "kill",
+   "person": "Opechancanough",
+   "location": "Powhatan Confederacy",
+   "date": "1646 CE",
+   "answers": [
+    "William Berkeley",
+    "Berkeley"
+   ],
+   "fame": 2,
+   "source": "hand",
+   "how": "Shot while a prisoner of the Virginia governor",
+   "id": "k0412"
+  },
+  {
+   "category": "kill",
+   "person": "Charles I",
+   "location": "England",
+   "date": "1649 CE",
+   "answers": [
+    "Oliver Cromwell",
+    "Cromwell"
+   ],
+   "fame": 125,
+   "source": "hand",
+   "how": "Beheaded",
+   "id": "k0413"
+  },
+  {
+   "category": "kill",
+   "person": "Dara Shikoh",
+   "location": "Mughal Empire",
+   "date": "1659 CE",
+   "answers": [
+    "Aurangzeb",
+    "Alamgir"
+   ],
+   "fame": 96,
+   "source": "hand",
+   "how": "Executed by his brother",
+   "id": "k0414"
+  },
+  {
+   "category": "kill",
+   "person": "Yongli Emperor",
+   "location": "Southern Ming",
+   "date": "1662 CE",
+   "answers": [
+    "Wu Sangui",
+    "Wu"
+   ],
+   "fame": 30,
+   "source": "hand",
+   "how": "Strangled in Kunming",
+   "id": "k0415"
+  },
+  {
+   "category": "kill",
+   "person": "Metacom",
+   "location": "Wampanoag",
+   "date": "1676 CE",
+   "answers": [
+    "Benjamin Church",
+    "Church"
+   ],
+   "fame": 13,
+   "source": "hand",
+   "how": "Shot by a soldier in Church's company",
+   "id": "k0416"
+  },
+  {
+   "category": "kill",
+   "person": "Duke of Monmouth",
+   "location": "England",
+   "date": "1685 CE",
+   "answers": [
+    "James II"
+   ],
+   "fame": 2,
+   "source": "hand",
+   "how": "Beheaded after Sedgemoor",
+   "id": "k0417"
+  },
+  {
+   "category": "kill",
+   "person": "Sambhaji",
+   "location": "Maratha Empire",
+   "date": "1689 CE",
+   "answers": [
+    "Aurangzeb",
+    "Alamgir"
+   ],
+   "fame": 96,
+   "source": "hand",
+   "how": "Tortured and executed",
+   "id": "k0418"
+  },
+  {
+   "category": "kill",
+   "person": "Alexei Petrovich",
+   "location": "Tsardom of Russia",
+   "date": "1718 CE",
+   "answers": [
+    "Peter the Great",
+    "Peter I",
+    "Peter"
+   ],
+   "fame": 183,
+   "source": "hand",
+   "how": "Died after interrogation under torture",
+   "id": "k0419"
+  },
+  {
+   "category": "kill",
+   "person": "Sultan Husayn",
+   "location": "Safavid Iran",
+   "date": "1726 CE",
+   "answers": [
+    "Ashraf Hotak",
+    "Hotak"
+   ],
+   "fame": 70,
+   "source": "hand",
+   "how": "Beheaded by the Afghan ruler",
+   "fameEstimated": true,
+   "id": "k0420"
+  },
+  {
+   "category": "kill",
+   "person": "Siraj ud-Daulah",
+   "location": "Bengal",
+   "date": "1757 CE",
+   "answers": [
+    "Mir Jafar",
+    "Miran",
+    "Jafar"
+   ],
+   "fame": 25,
+   "source": "hand",
+   "how": "Killed after Plassey by Mir Jafar's son",
+   "id": "k0421"
+  },
+  {
+   "category": "kill",
+   "person": "Peter III",
+   "location": "Russian Empire",
+   "date": "1762 CE",
+   "answers": [
+    "Catherine the Great",
+    "Catherine II",
+    "Catherine"
+   ],
+   "fame": 180,
+   "source": "hand",
+   "how": "Killed in captivity after his wife's coup",
+   "fameEstimated": true,
+   "id": "k0422"
+  },
+  {
+   "category": "kill",
+   "person": "Ivan VI",
+   "location": "Russian Empire",
+   "date": "1764 CE",
+   "answers": [
+    "Catherine the Great",
+    "Catherine II",
+    "Catherine"
+   ],
+   "fame": 180,
+   "source": "hand",
+   "how": "Killed by guards under standing orders",
+   "fameEstimated": true,
+   "id": "k0423"
+  },
+  {
+   "category": "kill",
+   "person": "Georges Danton",
+   "location": "France",
+   "date": "1794 CE",
+   "answers": [
+    "Maximilien Robespierre",
+    "Robespierre"
+   ],
+   "fame": 133,
+   "source": "hand",
+   "how": "Guillotined",
+   "id": "k0424"
+  },
+  {
+   "category": "kill",
+   "person": "Lotf Ali Khan",
+   "location": "Zand dynasty",
+   "date": "1794 CE",
+   "answers": [
+    "Agha Mohammad Khan",
+    "Agha Mohammad Khan Qajar",
+    "Agha Mohammad",
+    "Agha Qajar",
+    "Qajar"
+   ],
+   "fame": 55,
+   "source": "hand",
+   "how": "Blinded and killed after capture",
+   "id": "k0425"
+  },
+  {
+   "category": "kill",
+   "person": "Tipu Sultan",
+   "location": "Kingdom of Mysore",
+   "date": "1799 CE",
+   "answers": [
+    "Richard Wellesley",
+    "Arthur Wellesley",
+    "Wellesley"
+   ],
+   "fame": 4,
+   "source": "hand",
+   "how": "Killed defending Seringapatam",
+   "id": "k0426"
+  },
+  {
+   "category": "kill",
+   "person": "Duke of Enghien",
+   "location": "France",
+   "date": "1804 CE",
+   "answers": [
+    "Napoleon",
+    "Napoleon Bonaparte",
+    "Bonaparte",
+    "Napoleon I"
+   ],
+   "fame": 289,
+   "source": "hand",
+   "how": "Seized abroad and shot",
+   "id": "k0427"
+  },
+  {
+   "category": "kill",
+   "person": "Andreas Hofer",
+   "location": "Tyrol",
+   "date": "1810 CE",
+   "answers": [
+    "Napoleon",
+    "Napoleon Bonaparte",
+    "Bonaparte",
+    "Napoleon I"
+   ],
+   "fame": 289,
+   "source": "hand",
+   "how": "Shot at Mantua on Napoleon's order",
+   "id": "k0428"
+  },
+  {
+   "category": "kill",
+   "person": "Tecumseh",
+   "location": "Tecumseh's Confederacy",
+   "date": "1813 CE",
+   "answers": [
+    "William Henry Harrison",
+    "William Harrison",
+    "Harrison"
+   ],
+   "fame": 141,
+   "source": "hand",
+   "how": "Killed at the Thames",
+   "id": "k0429"
+  },
+  {
+   "category": "kill",
+   "person": "Joachim Murat",
+   "location": "Kingdom of Naples",
+   "date": "1815 CE",
+   "answers": [
+    "Ferdinand I of the Two Sicilies",
+    "Ferdinand IV of Naples",
+    "Ferdinand I",
+    "Ferdinand IV"
+   ],
+   "fame": 52,
+   "source": "hand",
+   "how": "Shot after a failed landing in Calabria",
+   "id": "k0430"
+  },
+  {
+   "category": "kill",
+   "person": "Michel Ney",
+   "location": "France",
+   "date": "1815 CE",
+   "answers": [
+    "Louis XVIII"
+   ],
+   "fame": 120,
+   "source": "hand",
+   "how": "Shot for treason",
+   "fameEstimated": true,
+   "id": "k0431"
+  },
+  {
+   "category": "kill",
+   "person": "Karađorđe",
+   "location": "Serbia",
+   "date": "1817 CE",
+   "answers": [
+    "Miloš Obrenović",
+    "Obrenović"
+   ],
+   "fame": 2,
+   "source": "hand",
+   "how": "Murdered on his rival's order",
+   "id": "k0432"
+  },
+  {
+   "category": "kill",
+   "person": "Ali Pasha of Yanina",
+   "location": "Pashalik of Yanina",
+   "date": "1822 CE",
+   "answers": [
+    "Mahmud II"
+   ],
+   "fame": 79,
+   "source": "hand",
+   "how": "Killed by the sultan's forces",
+   "id": "k0433"
+  },
+  {
+   "category": "kill",
+   "person": "Shaka",
+   "location": "Zulu Kingdom",
+   "date": "1828 CE",
+   "answers": [
+    "Dingane"
+   ],
+   "fame": 70,
+   "source": "hand",
+   "how": "Stabbed by his half-brothers",
+   "fameEstimated": true,
+   "id": "k0434"
+  },
+  {
+   "category": "kill",
+   "person": "Maximilian I of Mexico",
+   "location": "Mexico",
+   "date": "1867 CE",
+   "answers": [
+    "Benito Juárez",
+    "Juárez"
+   ],
+   "fame": 120,
+   "source": "hand",
+   "how": "Shot at Querétaro",
+   "fameEstimated": true,
+   "id": "k0435"
+  },
+  {
+   "category": "kill",
+   "person": "Tewodros II",
+   "location": "Ethiopia",
+   "date": "1868 CE",
+   "answers": [
+    "Robert Napier",
+    "Napier"
+   ],
+   "fame": 3,
+   "source": "hand",
+   "how": "Suicide as Napier's army stormed Magdala",
+   "id": "k0436"
+  },
+  {
+   "category": "kill",
+   "person": "Charles George Gordon",
+   "location": "Sudan",
+   "date": "1885 CE",
+   "answers": [
+    "Muhammad Ahmad",
+    "The Mahdi"
+   ],
+   "fame": 3,
+   "source": "hand",
+   "how": "Killed at the fall of Khartoum",
+   "id": "k0437"
+  },
+  {
+   "category": "kill",
+   "person": "Yohannes IV",
+   "location": "Ethiopia",
+   "date": "1889 CE",
+   "answers": [
+    "Abdallahi ibn Muhammad",
+    "Khalifa Abdallahi",
+    "Abdallahi"
+   ],
+   "fame": 27,
+   "source": "hand",
+   "how": "Killed at Gallabat",
+   "id": "k0438"
+  },
+  {
+   "category": "kill",
+   "person": "Francisco Madero",
+   "location": "Mexico",
+   "date": "1913 CE",
+   "answers": [
+    "Victoriano Huerta",
+    "Huerta"
+   ],
+   "fame": 45,
+   "source": "hand",
+   "how": "Shot after Huerta's coup",
+   "id": "k0439"
+  },
+  {
+   "category": "kill",
+   "person": "Nicholas II",
+   "location": "Russian Empire",
+   "date": "1918 CE",
+   "answers": [
+    "Vladimir Lenin",
+    "Lenin",
+    "Yakov Yurovsky",
+    "Vladimir Ilyich Lenin",
+    "Yurovsky"
+   ],
+   "fame": 297,
+   "source": "hand",
+   "how": "Shot by the Bolsheviks at Yekaterinburg",
+   "id": "k0440"
+  },
+  {
+   "category": "kill",
+   "person": "Emiliano Zapata",
+   "location": "Mexico",
+   "date": "1919 CE",
+   "answers": [
+    "Venustiano Carranza",
+    "Carranza"
+   ],
+   "fame": 70,
+   "source": "hand",
+   "how": "Ambushed by Carranza's troops",
+   "fameEstimated": true,
+   "id": "k0441"
+  },
+  {
+   "category": "kill",
+   "person": "Venustiano Carranza",
+   "location": "Mexico",
+   "date": "1920 CE",
+   "answers": [
+    "Álvaro Obregón",
+    "Obregón"
+   ],
+   "fame": 54,
+   "source": "hand",
+   "how": "Killed fleeing Obregón's revolt",
+   "id": "k0442"
+  },
+  {
+   "category": "kill",
+   "person": "Augusto César Sandino",
+   "location": "Nicaragua",
+   "date": "1934 CE",
+   "answers": [
+    "Anastasio Somoza García",
+    "Somoza"
+   ],
+   "fame": 41,
+   "source": "hand",
+   "how": "Shot by the National Guard",
+   "id": "k0443"
+  },
+  {
+   "category": "kill",
+   "person": "Ernst Röhm",
+   "location": "Germany",
+   "date": "1934 CE",
+   "answers": [
+    "Adolf Hitler",
+    "Hitler"
+   ],
+   "fame": 329,
+   "source": "hand",
+   "how": "Shot in the Night of the Long Knives",
+   "id": "k0444"
+  },
+  {
+   "category": "kill",
+   "person": "Gregor Strasser",
+   "location": "Germany",
+   "date": "1934 CE",
+   "answers": [
+    "Adolf Hitler",
+    "Hitler"
+   ],
+   "fame": 329,
+   "source": "hand",
+   "how": "Shot in the Night of the Long Knives",
+   "id": "k0445"
+  },
+  {
+   "category": "kill",
+   "person": "Grigory Zinoviev",
+   "location": "Soviet Union",
+   "date": "1936 CE",
+   "answers": [
+    "Joseph Stalin",
+    "Stalin",
+    "Josef Stalin",
+    "Iosif Stalin"
+   ],
+   "fame": 281,
+   "source": "hand",
+   "how": "Shot after the first Moscow show trial",
+   "id": "k0446"
+  },
+  {
+   "category": "kill",
+   "person": "Mikhail Tukhachevsky",
+   "location": "Soviet Union",
+   "date": "1937 CE",
+   "answers": [
+    "Joseph Stalin",
+    "Stalin",
+    "Josef Stalin",
+    "Iosif Stalin"
+   ],
+   "fame": 281,
+   "source": "hand",
+   "how": "Shot in the Great Purge",
+   "id": "k0447"
+  },
+  {
+   "category": "kill",
+   "person": "Nikolai Bukharin",
+   "location": "Soviet Union",
+   "date": "1938 CE",
+   "answers": [
+    "Joseph Stalin",
+    "Stalin",
+    "Josef Stalin",
+    "Iosif Stalin"
+   ],
+   "fame": 281,
+   "source": "hand",
+   "how": "Shot after a show trial",
+   "id": "k0448"
+  },
+  {
+   "category": "kill",
+   "person": "Leon Trotsky",
+   "location": "Soviet Union",
+   "date": "1940 CE",
+   "answers": [
+    "Joseph Stalin",
+    "Stalin",
+    "Ramón Mercader",
+    "Josef Stalin",
+    "Iosif Stalin",
+    "Mercader"
+   ],
+   "fame": 281,
+   "source": "hand+wikidata",
+   "how": "Killed with an ice axe in Mexico",
+   "id": "k0449"
+  },
+  {
+   "category": "kill",
+   "person": "Reinhard Heydrich",
+   "location": "Nazi Germany",
+   "date": "1942 CE",
+   "answers": [
+    "Edvard Beneš",
+    "Benes",
+    "Jozef Gabčík",
+    "Jan Kubiš",
+    "Gabčík",
+    "Kubiš"
+   ],
+   "fame": 71,
+   "source": "hand+wikidata",
+   "how": "Killed in an attack ordered by the Czechoslovak government-in-exile",
+   "id": "k0450"
+  },
+  {
+   "category": "kill",
+   "person": "Galeazzo Ciano",
+   "location": "Italy",
+   "date": "1944 CE",
+   "answers": [
+    "Benito Mussolini",
+    "Mussolini"
+   ],
+   "fame": 180,
+   "source": "hand",
+   "how": "Shot for treason",
+   "fameEstimated": true,
+   "id": "k0451"
+  },
+  {
+   "category": "kill",
+   "person": "Erwin Rommel",
+   "location": "Nazi Germany",
+   "date": "1944 CE",
+   "answers": [
+    "Adolf Hitler",
+    "Hitler"
+   ],
+   "fame": 329,
+   "source": "hand",
+   "how": "Forced to take poison",
+   "id": "k0452"
+  },
+  {
+   "category": "kill",
+   "person": "Lavrentiy Beria",
+   "location": "Soviet Union",
+   "date": "1953 CE",
+   "answers": [
+    "Nikita Khrushchev",
+    "Khrushchev",
+    "Pavel Batitsky",
+    "Khruschev",
+    "Krushchev",
+    "Kruschev",
+    "Batitsky"
+   ],
+   "fame": 171,
+   "source": "hand+wikidata",
+   "how": "Shot after Khrushchev's move against him",
+   "id": "k0453"
+  },
+  {
+   "category": "kill",
+   "person": "Faisal II",
+   "location": "Iraq",
+   "date": "1958 CE",
+   "answers": [
+    "Abd al-Karim Qasim",
+    "Qasim",
+    "Kassem"
+   ],
+   "fame": 48,
+   "source": "hand",
+   "how": "Killed in the 14 July Revolution",
+   "id": "k0454"
+  },
+  {
+   "category": "kill",
+   "person": "Imre Nagy",
+   "location": "Hungary",
+   "date": "1958 CE",
+   "answers": [
+    "János Kádár",
+    "Kádár",
+    "Nikita Khrushchev",
+    "Khruschev",
+    "Krushchev",
+    "Kruschev",
+    "Khrushchev"
+   ],
+   "fame": 171,
+   "source": "hand",
+   "how": "Hanged after the 1956 uprising",
+   "id": "k0455"
+  },
+  {
+   "category": "kill",
+   "person": "Patrice Lumumba",
+   "location": "Congo",
+   "date": "1961 CE",
+   "answers": [
+    "Moïse Tshombe",
+    "Tshombe",
+    "Mobutu Sese Seko",
+    "Mobutu",
+    "Mobutu Seko",
+    "Seko"
+   ],
+   "fame": 91,
+   "source": "hand",
+   "how": "Shot in Katanga",
+   "id": "k0456"
+  },
+  {
+   "category": "kill",
+   "person": "Sylvanus Olympio",
+   "location": "Togo",
+   "date": "1963 CE",
+   "answers": [
+    "Gnassingbé Eyadéma",
+    "Eyadéma"
+   ],
+   "fame": 70,
+   "source": "hand",
+   "how": "Shot in a coup",
+   "fameEstimated": true,
+   "id": "k0457"
+  },
+  {
+   "category": "kill",
+   "person": "Abd al-Karim Qasim",
+   "location": "Iraq",
+   "date": "1963 CE",
+   "answers": [
+    "Abdul Salam Arif",
+    "Arif"
+   ],
+   "fame": 48,
+   "source": "hand",
+   "how": "Shot after the Ramadan Revolution",
+   "id": "k0458"
+  },
+  {
+   "category": "kill",
+   "person": "Ngô Đình Diệm",
+   "location": "South Vietnam",
+   "date": "1963 CE",
+   "answers": [
+    "Dương Văn Minh",
+    "Big Minh",
+    "Dương Minh",
+    "Minh",
+    "Van Minh"
+   ],
+   "fame": 36,
+   "source": "hand",
+   "how": "Killed in a coup",
+   "id": "k0459"
+  },
+  {
+   "category": "kill",
+   "person": "Che Guevara",
+   "location": "Cuba",
+   "date": "1967 CE",
+   "answers": [
+    "René Barrientos",
+    "Barrientos",
+    "Mario Terán",
+    "Terán"
+   ],
+   "fame": 20,
+   "source": "hand+wikidata",
+   "how": "Executed in Bolivia",
+   "id": "k0460"
+  },
+  {
+   "category": "kill",
+   "person": "Salvador Allende",
+   "location": "Chile",
+   "date": "1973 CE",
+   "answers": [
+    "Augusto Pinochet",
+    "Pinochet"
+   ],
+   "fame": 120,
+   "source": "hand",
+   "how": "Died during Pinochet's coup",
+   "id": "k0461"
+  },
+  {
+   "category": "kill",
+   "person": "Mohammad Daoud Khan",
+   "location": "Afghanistan",
+   "date": "1978 CE",
+   "answers": [
+    "Nur Muhammad Taraki",
+    "Taraki",
+    "Nur Taraki"
+   ],
+   "fame": 56,
+   "source": "hand",
+   "how": "Killed in the Saur Revolution",
+   "id": "k0462"
+  },
+  {
+   "category": "kill",
+   "person": "Zulfikar Ali Bhutto",
+   "location": "Pakistan",
+   "date": "1979 CE",
+   "answers": [
+    "Muhammad Zia-ul-Haq",
+    "Zia-ul-Haq",
+    "Zia"
+   ],
+   "fame": 73,
+   "source": "hand",
+   "how": "Hanged after Zia's coup",
+   "id": "k0463"
+  },
+  {
+   "category": "kill",
+   "person": "Nur Muhammad Taraki",
+   "location": "Afghanistan",
+   "date": "1979 CE",
+   "answers": [
+    "Hafizullah Amin",
+    "Amin"
+   ],
+   "fame": 53,
+   "source": "hand",
+   "how": "Smothered on his deputy's order",
+   "id": "k0464"
+  },
+  {
+   "category": "kill",
+   "person": "Hafizullah Amin",
+   "location": "Afghanistan",
+   "date": "1979 CE",
+   "answers": [
+    "Leonid Brezhnev",
+    "Brezhnev"
+   ],
+   "fame": 140,
+   "source": "hand",
+   "how": "Killed in the Soviet assault on his palace",
+   "id": "k0465"
+  },
+  {
+   "category": "kill",
+   "person": "Thomas Sankara",
+   "location": "Burkina Faso",
+   "date": "1987 CE",
+   "answers": [
+    "Blaise Compaoré",
+    "Compaoré"
+   ],
+   "fame": 66,
+   "source": "hand",
+   "how": "Killed in a coup",
+   "id": "k0466"
+  },
+  {
+   "category": "kill",
+   "person": "Nicolae Ceaușescu",
+   "location": "Romania",
+   "date": "1989 CE",
+   "answers": [
+    "Ion Iliescu",
+    "Iliescu"
+   ],
+   "fame": 71,
+   "source": "hand",
+   "how": "Shot after a summary trial",
+   "id": "k0467"
+  },
+  {
+   "category": "kill",
+   "person": "Samuel Doe",
+   "location": "Liberia",
+   "date": "1990 CE",
+   "answers": [
+    "Prince Johnson"
+   ],
+   "fame": 0,
+   "source": "hand",
+   "how": "Captured and killed by Johnson's rebels",
+   "id": "k0468"
+  },
+  {
+   "category": "kill",
+   "person": "Mohammad Najibullah",
+   "location": "Afghanistan",
+   "date": "1996 CE",
+   "answers": [
+    "Mullah Omar",
+    "Mohammed Omar"
+   ],
+   "fame": 69,
+   "source": "hand",
+   "how": "Killed when the Taliban took Kabul",
+   "id": "k0469"
+  },
+  {
+   "category": "kill",
+   "person": "Saddam Hussein",
+   "location": "Iraq",
+   "date": "2006 CE",
+   "answers": [
+    "George W. Bush",
+    "Bush",
+    "Nouri al-Maliki",
+    "Dubya",
+    "George Bush",
+    "Maliki"
+   ],
+   "fame": 282,
+   "source": "hand",
+   "how": "Hanged after the US-led invasion",
+   "id": "k0470"
+  },
+  {
+   "category": "kill",
+   "person": "Osama bin Laden",
+   "location": "al-Qaeda",
+   "date": "2011 CE",
+   "answers": [
+    "Barack Obama",
+    "Obama"
+   ],
+   "fame": 343,
+   "source": "hand",
+   "how": "Killed in a US raid in Abbottabad",
+   "id": "k0471"
+  },
+  {
+   "category": "kill",
+   "person": "Abu Bakr al-Baghdadi",
+   "location": "Islamic State",
+   "date": "2019 CE",
+   "answers": [
+    "Donald Trump",
+    "Trump"
+   ],
+   "fame": 340,
+   "source": "hand",
+   "how": "Died in a US raid",
+   "id": "k0472"
+  },
+  {
+   "category": "kill",
+   "person": "Qasem Soleimani",
+   "location": "Iran",
+   "date": "2020 CE",
+   "answers": [
+    "Donald Trump",
+    "Trump"
+   ],
+   "fame": 340,
+   "source": "hand",
+   "how": "Killed in a US drone strike",
+   "id": "k0473"
+  },
+  {
+   "category": "kill",
+   "person": "Ayman al-Zawahiri",
+   "location": "al-Qaeda",
+   "date": "2022 CE",
+   "answers": [
+    "Joe Biden",
+    "Biden",
+    "Joseph Biden"
+   ],
+   "fame": 279,
+   "source": "hand",
+   "how": "Killed in a US drone strike",
+   "id": "k0474"
+  },
+  {
+   "category": "kill",
+   "person": "Josiah",
+   "location": "Kingdom of Judah",
+   "date": "609 BCE",
+   "answers": [
+    "Necho II",
+    "Necho"
+   ],
+   "fame": 46,
+   "source": "hand",
+   "how": "Killed at Megiddo",
+   "id": "k0475"
+  },
+  {
+   "category": "kill",
+   "person": "Dong Zhuo",
+   "location": "Han dynasty",
+   "date": "192 CE",
+   "answers": [
+    "Lü Bu",
+    "Wang Yun",
+    "Lü",
+    "Wang"
+   ],
+   "fame": 35,
+   "source": "hand",
+   "how": "Killed by his adopted son",
+   "id": "k0476"
+  },
+  {
+   "category": "kill",
+   "person": "Lü Bu",
+   "location": "Han dynasty",
+   "date": "199 CE",
+   "answers": [
+    "Cao Cao",
+    "Cao"
+   ],
+   "fame": 70,
+   "source": "hand",
+   "how": "Executed after Xiapi",
+   "id": "k0477"
+  },
+  {
+   "category": "kill",
+   "person": "Guan Yu",
+   "location": "Han dynasty",
+   "date": "220 CE",
+   "answers": [
+    "Sun Quan",
+    "Sun"
+   ],
+   "fame": 47,
+   "source": "hand",
+   "how": "Captured and executed",
+   "id": "k0478"
+  },
+  {
+   "category": "kill",
+   "person": "Yue Fei",
+   "location": "Song dynasty",
+   "date": "1142 CE",
+   "answers": [
+    "Qin Hui",
+    "Emperor Gaozong of Song",
+    "Gaozong",
+    "Qin"
+   ],
+   "fame": 31,
+   "source": "hand",
+   "how": "Executed on false charges",
+   "id": "k0479"
+  },
+  {
+   "category": "kill",
+   "person": "Archduke Franz Ferdinand of Austria",
+   "location": "Austria-Hungary",
+   "date": "1914 CE",
+   "answers": [
+    "Gavrilo Princip",
+    "Princip"
+   ],
+   "fame": 100,
+   "source": "wikidata",
+   "id": "k0480"
+  },
+  {
+   "category": "kill",
+   "person": "Alexander Hamilton",
+   "location": "United States",
+   "date": "1804 CE",
+   "answers": [
+    "Aaron Burr",
+    "Burr"
+   ],
+   "fame": 76,
+   "source": "wikidata",
+   "id": "k0481"
+  },
+  {
+   "category": "kill",
+   "person": "John F. Kennedy",
+   "location": "United States",
+   "date": "1963 CE",
+   "answers": [
+    "Lee Harvey Oswald",
+    "James Files",
+    "Lee Oswald",
+    "Oswald",
+    "Files"
+   ],
+   "fame": 75,
+   "source": "wikidata",
+   "id": "k0482"
+  },
+  {
+   "category": "kill",
+   "person": "Abraham Lincoln",
+   "location": "United States",
+   "date": "1865 CE",
+   "answers": [
+    "John Wilkes Booth",
+    "John Booth",
+    "Booth"
+   ],
+   "fame": 63,
+   "source": "wikidata",
+   "id": "k0483"
+  },
+  {
+   "category": "kill",
+   "person": "Jean-Paul Marat",
+   "location": "French First Republic",
+   "date": "1793 CE",
+   "answers": [
+    "Charlotte Corday",
+    "Corday"
+   ],
+   "fame": 57,
+   "source": "wikidata",
+   "id": "k0484"
+  },
+  {
+   "category": "kill",
+   "person": "Robert F. Kennedy",
+   "location": "United States",
+   "date": "1968 CE",
+   "answers": [
+    "Sirhan Sirhan",
+    "Sirhan"
+   ],
+   "fame": 40,
+   "source": "wikidata",
+   "id": "k0485"
+  },
+  {
+   "category": "kill",
+   "person": "William McKinley",
+   "location": "United States",
+   "date": "1901 CE",
+   "answers": [
+    "Leon Czolgosz",
+    "Czolgosz"
+   ],
+   "fame": 37,
+   "source": "wikidata",
+   "id": "k0486"
+  },
+  {
+   "category": "kill",
+   "person": "Yitzhak Rabin",
+   "location": "Israel",
+   "date": "1995 CE",
+   "answers": [
+    "Yigal Amir",
+    "Amir"
+   ],
+   "fame": 35,
+   "source": "wikidata",
+   "id": "k0487"
+  },
+  {
+   "category": "kill",
+   "person": "Umar ibn Al-Khattāb",
+   "location": "Rashidun Caliphate",
+   "date": "644 CE",
+   "answers": [
+    "Abu Lu'lu'a Firuz",
+    "Firuz"
+   ],
+   "fame": 35,
+   "source": "wikidata",
+   "id": "k0488"
+  },
+  {
+   "category": "kill",
+   "person": "Seleucus I Nicator",
+   "location": "Seleucid Empire",
+   "date": "281 BCE",
+   "answers": [
+    "Ptolemy Ceraunus",
+    "Ceraunus"
+   ],
+   "fame": 35,
+   "source": "wikidata",
+   "id": "k0489"
+  },
+  {
+   "category": "kill",
+   "person": "Empress Elisabeth of Austria",
+   "location": "Austria-Hungary",
+   "date": "1898 CE",
+   "answers": [
+    "Luigi Lucheni",
+    "Lucheni"
+   ],
+   "fame": 33,
+   "source": "wikidata",
+   "id": "k0490"
+  },
+  {
+   "category": "kill",
+   "person": "Umberto I of Italy",
+   "location": "Kingdom of Italy",
+   "date": "1900 CE",
+   "answers": [
+    "Gaetano Bresci",
+    "Bresci"
+   ],
+   "fame": 32,
+   "source": "wikidata",
+   "id": "k0491"
+  },
+  {
+   "category": "kill",
+   "person": "Henry IV of France",
+   "location": "Kingdom of France",
+   "date": "1610 CE",
+   "answers": [
+    "François Ravaillac",
+    "Ravaillac"
+   ],
+   "fame": 31,
+   "source": "wikidata",
+   "id": "k0492"
+  },
+  {
+   "category": "kill",
+   "person": "James Abram Garfield",
+   "location": "United States",
+   "date": "1881 CE",
+   "answers": [
+    "Charles J. Guiteau",
+    "Charles Guiteau",
+    "Guiteau"
+   ],
+   "fame": 28,
+   "source": "wikidata",
+   "id": "k0493"
+  },
+  {
+   "category": "kill",
+   "person": "Philip II of Macedon",
+   "location": "Macedonia",
+   "date": "336 BCE",
+   "answers": [
+    "Pausanias of Orestis",
+    "Pausanias"
+   ],
+   "fame": 26,
+   "source": "wikidata",
+   "id": "k0494"
+  },
+  {
+   "category": "kill",
+   "person": "Park Chung-hee",
+   "location": "South Korea",
+   "date": "1979 CE",
+   "answers": [
+    "Kim Jae-gyu"
+   ],
+   "fame": 25,
+   "source": "wikidata",
+   "id": "k0495"
+  },
+  {
+   "category": "kill",
+   "person": "Henry III of France",
+   "location": "Kingdom of France",
+   "date": "1589 CE",
+   "answers": [
+    "Jacques Clément",
+    "Clément"
+   ],
+   "fame": 24,
+   "source": "wikidata",
+   "id": "k0496"
+  },
+  {
+   "category": "kill",
+   "person": "Alī ibn Abī Ṭālib",
+   "location": "Rashidun Caliphate",
+   "date": "661 CE",
+   "answers": [
+    "Abd al-Rahman ibn Muljam",
+    "Ibn Muljam"
+   ],
+   "fame": 22,
+   "source": "wikidata",
+   "id": "k0497"
+  },
+  {
+   "category": "kill",
+   "person": "King Faisal bin Abdulaziz Al Saud",
+   "location": "Saudi Arabia",
+   "date": "1975 CE",
+   "answers": [
+    "Faisal bin Musaid"
+   ],
+   "fame": 22,
+   "source": "wikidata",
+   "id": "k0498"
+  },
+  {
+   "category": "kill",
+   "person": "Xerxes I",
+   "location": "Achaemenid Empire",
+   "date": "465 BCE",
+   "answers": [
+    "Artabanus"
+   ],
+   "fame": 20,
+   "source": "wikidata",
+   "id": "k0499"
+  },
+  {
+   "category": "kill",
+   "person": "Symon Petliura",
+   "location": "Ukrainian People's Republic",
+   "date": "1926 CE",
+   "answers": [
+    "Sholem Schwarzbard",
+    "Schwarzbard"
+   ],
+   "fame": 20,
+   "source": "wikidata",
+   "id": "k0500"
+  },
+  {
+   "category": "kill",
+   "person": "Paul Doumer",
+   "location": "France",
+   "date": "1932 CE",
+   "answers": [
+    "Paul Gorguloff",
+    "Gorguloff"
+   ],
+   "fame": 20,
+   "source": "wikidata",
+   "id": "k0501"
+  },
+  {
+   "category": "kill",
+   "person": "Anwar Sadat",
+   "location": "Egypt",
+   "date": "1981 CE",
+   "answers": [
+    "Khalid al-Islambuli",
+    "Islambuli"
+   ],
+   "fame": 19,
+   "source": "wikidata",
+   "id": "k0502"
+  },
+  {
+   "category": "kill",
+   "person": "Shinzō Abe",
+   "location": "Japan",
+   "date": "2022 CE",
+   "answers": [
+    "Tetsuya Yamagami",
+    "Tetsuya",
+    "Yamagami"
+   ],
+   "fame": 18,
+   "source": "wikidata",
+   "id": "k0503"
+  },
+  {
+   "category": "kill",
+   "person": "Sergei Kirov",
+   "location": "Soviet Union",
+   "date": "1934 CE",
+   "answers": [
+    "Leonid Nikolaev",
+    "Nikolaev"
+   ],
+   "fame": 16,
+   "source": "wikidata",
+   "id": "k0504"
+  },
+  {
+   "category": "kill",
+   "person": "Pyotr Stolypin",
+   "location": "Russia",
+   "date": "1911 CE",
+   "answers": [
+    "Dmitry Bogrov",
+    "Bogrov"
+   ],
+   "fame": 16,
+   "source": "wikidata",
+   "id": "k0505"
+  },
+  {
+   "category": "kill",
+   "person": "Commodus",
+   "location": "Ancient Rome",
+   "date": "192 CE",
+   "answers": [
+    "Narcissus"
+   ],
+   "fame": 15,
+   "source": "wikidata",
+   "id": "k0506"
+  },
+  {
+   "category": "kill",
+   "person": "Zoran Đinđić",
+   "location": "Serbia",
+   "date": "2003 CE",
+   "answers": [
+    "Zvezdan Jovanović",
+    "Jovanović"
+   ],
+   "fame": 14,
+   "source": "wikidata",
+   "id": "k0507"
+  },
+  {
+   "category": "kill",
+   "person": "Julius Nepos",
+   "location": "Ancient Rome",
+   "date": "480 CE",
+   "answers": [
+    "Ovida"
+   ],
+   "fame": 13,
+   "source": "wikidata",
+   "id": "k0508"
+  },
+  {
+   "category": "kill",
+   "person": "Jean Jaurès",
+   "location": "France",
+   "date": "1914 CE",
+   "answers": [
+    "Raoul Villain",
+    "Villain"
+   ],
+   "fame": 13,
+   "source": "wikidata",
+   "id": "k0509"
+  },
+  {
+   "category": "kill",
+   "person": "Gustav III of Sweden",
+   "location": "Sweden",
+   "date": "1792 CE",
+   "answers": [
+    "Jacob Johan Anckarström",
+    "Jacob Anckarström",
+    "Anckarström"
+   ],
+   "fame": 12,
+   "source": "wikidata",
+   "id": "k0510"
+  },
+  {
+   "category": "kill",
+   "person": "George I of Greece",
+   "location": "Kingdom of Greece",
+   "date": "1913 CE",
+   "answers": [
+    "Alexandros Schinas",
+    "Schinas"
+   ],
+   "fame": 10,
+   "source": "wikidata",
+   "id": "k0511"
+  },
+  {
+   "category": "kill",
+   "person": "Khosrow II",
+   "location": "Sasanian Empire",
+   "date": "628 CE",
+   "answers": [
+    "Mihr Hormozd",
+    "Hormozd"
+   ],
+   "fame": 8,
+   "source": "wikidata",
+   "id": "k0512"
+  },
+  {
+   "category": "kill",
+   "person": "Rajiv Gandhi",
+   "location": "India",
+   "date": "1991 CE",
+   "answers": [
+    "Thenmozhi Rajaratnam",
+    "Rajaratnam"
+   ],
+   "fame": 8,
+   "source": "wikidata",
+   "id": "k0513"
+  },
+  {
+   "category": "kill",
+   "person": "Indira Gandhi",
+   "location": "India",
+   "date": "1984 CE",
+   "answers": [
+    "Satwant Singh",
+    "Beant Singh"
+   ],
+   "fame": 8,
+   "source": "wikidata",
+   "id": "k0514"
+  },
+  {
+   "category": "kill",
+   "person": "Rafiq Hariri",
+   "location": "Lebanon",
+   "date": "2005 CE",
+   "answers": [
+    "Salim Ayyash",
+    "Ayyash"
+   ],
+   "fame": 7,
+   "source": "wikidata",
+   "id": "k0515"
+  },
+  {
+   "category": "kill",
+   "person": "Mohammad-Ali Rajai",
+   "location": "Iran",
+   "date": "1981 CE",
+   "answers": [
+    "Massoud Keshmiri",
+    "Keshmiri"
+   ],
+   "fame": 6,
+   "source": "wikidata",
+   "id": "k0516"
+  },
+  {
+   "category": "kill",
+   "person": "Alexander Kolchak",
+   "location": "Russian State",
+   "date": "1920 CE",
+   "answers": [
+    "Ivan Bursak",
+    "Bursak"
+   ],
+   "fame": 1,
+   "source": "wikidata",
+   "id": "k0517"
+  },
+  {
+   "category": "kill",
+   "person": "Galba",
+   "location": "Ancient Rome",
+   "date": "69 CE",
+   "answers": [
+    "Camurius"
+   ],
+   "fame": 1,
+   "source": "wikidata",
+   "id": "k0518"
+  },
+  {
+   "category": "kill",
+   "person": "Abdullah I of Jordan",
+   "location": "Jordan",
+   "date": "1951 CE",
+   "answers": [
+    "Mustapha Shukri Usho",
+    "Mustapha Usho",
+    "Usho"
+   ],
+   "fame": 1,
+   "source": "wikidata",
+   "id": "k0519"
+  }
+ ]
+}

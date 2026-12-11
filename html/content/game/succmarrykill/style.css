@@ -1,0 +1,155 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:        #0a0a0a;
+  --bg-card:   #111111;
+  --border:    rgba(255,255,255,0.09);
+  --text:      #e1e8e0;
+  --text-dim:  #7a7a76;
+  --accent:    #6ad360;
+  --miss:      #d36060;
+  --radius:    10px;
+  --font-body: "DM Sans", sans-serif;
+  --font-mono: "DM Mono", monospace;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-weight: 300;
+  min-height: 100dvh;
+}
+
+/* ── Header ─────────────────────────────────────────── */
+.top-bar {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 56px; padding: 0 1rem;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+.logo { font-family: var(--font-mono); font-weight: 500; font-size: 1.4rem; letter-spacing: 0.08em; }
+.icon-btn {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: none; color: var(--text); border: 1px solid var(--border);
+  font-size: 1rem; cursor: pointer;
+}
+.icon-btn:hover { border-color: var(--accent); }
+
+/* ── Layout ─────────────────────────────────────────── */
+.container { max-width: 560px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+
+.intro { text-align: center; margin-bottom: 1.5rem; }
+.puzzle-meta { font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-dim); }
+.tagline { margin: 0.5rem 0 1rem; }
+
+.progress { display: flex; justify-content: center; gap: 0.5rem; }
+.dot { width: 12px; height: 12px; border-radius: 50%; border: 1px solid var(--text-dim); }
+.dot.correct { background: var(--accent); border-color: var(--accent); }
+.dot.missed  { background: var(--miss);   border-color: var(--miss); }
+.dot.close   { background: #e0b84f;       border-color: #e0b84f; }
+
+/* ── Question cards ─────────────────────────────────── */
+.questions { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+.card-head { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-dim); }
+.q-person { margin-top: 0.6rem; font-size: 1.5rem; font-weight: 500; line-height: 1.2; color: var(--text-dim); }
+.q-meta { margin: 0.15rem 0 0.85rem; font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-dim); }
+.q-meta:empty { margin-top: 0; }
+.q-form { display: flex; gap: 0.5rem; }
+.q-input {
+  flex: 1; padding: 0.5rem 0.75rem;
+  background: var(--bg); color: var(--text);
+  border: 1px solid var(--border); border-radius: 6px;
+  font: inherit;
+}
+.q-submit {
+  padding: 0.5rem 1rem; border: none; border-radius: 6px;
+  background: var(--accent); color: #000; font: inherit; font-weight: 500; cursor: pointer;
+}
+:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.countdown { margin-top: 2rem; text-align: center; font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-dim); }
+
+/* ── Modals ─────────────────────────────────────────── */
+.modal {
+  margin: auto; max-width: 400px; width: 90%;
+  background: var(--bg-card); color: var(--text);
+  border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 1.5rem;
+}
+.modal::backdrop { background: rgba(0,0,0,0.7); }
+.modal h2 { font-weight: 500; margin-bottom: 0.75rem; }
+.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); text-align: center; gap: 0.5rem; }
+.stats-grid strong { display: block; font-family: var(--font-mono); font-size: 1.5rem; }
+.stats-grid span { font-size: 0.75rem; color: var(--text-dim); }
+.close-btn {
+  margin-top: 1.25rem; width: 100%; padding: 0.5rem;
+  background: none; color: var(--text); border: 1px solid var(--border); border-radius: 6px;
+  font: inherit; cursor: pointer;
+}
+
+/* ── Succ Marry Kill: categories, feedback, results ─── */
+:root { --succeed: #6ad360; --marry: #e0b84f; --kill: #d36060; }
+.logo { font-size: 1.15rem; }
+.logo .m { color: var(--marry); }
+.logo .k { color: var(--kill); }
+.logo, .logo .m, .logo .k { white-space: nowrap; }
+.logo { color: var(--succeed); text-transform: uppercase; }
+
+.c-succeed { color: var(--succeed); } .c-marry { color: var(--marry); } .c-kill { color: var(--kill); }
+
+.card-head { align-items: center; gap: 0.5rem; }
+/* Category as a dark spine down the card's left edge, read bottom to top */
+.card[data-cat] { position: relative; overflow: hidden; padding-left: calc(2rem + 1rem); }
+.q-cat {
+  position: absolute; top: 0; bottom: 0; left: 0; width: 2rem;
+  display: flex; align-items: center; justify-content: center;
+  background: #050505; border-right: 1px solid var(--border);
+  writing-mode: vertical-rl; text-orientation: upright;
+  text-transform: uppercase; letter-spacing: 0.1em;
+  font-family: var(--font-mono); font-size: 0.8rem; font-weight: 500;
+}
+/* Status floats top-right so the name starts at the top of the card and wraps around it */
+.card[data-cat] .card-head { float: right; margin: 0 0 0.25rem 0.75rem; }
+.q-status:empty { display: none; }
+.q-right { margin-left: auto; }
+.card[data-cat] .q-person { color: var(--text); margin-top: 0; }
+.card[data-cat] .q-form { clear: both; }
+
+.q-feedback { margin-top: 0.5rem; font-size: 0.9rem; color: var(--text-dim); min-height: 0; }
+.q-feedback:empty { display: none; }
+.card.correct .q-status { color: var(--succeed); }
+.card.missed  .q-status { color: var(--kill); }
+.card.close   .q-status { color: var(--marry); }
+.card.correct { background: rgba(106,211,96,0.08); }
+.card.missed  { background: rgba(211,96,96,0.08); }
+.card.close   { background: rgba(224,184,79,0.10); }
+.q-close {
+  padding: 2px 8px; cursor: pointer; white-space: nowrap;
+  font: inherit; font-size: 0.75rem; color: var(--marry);
+  background: transparent; border: 1px solid var(--marry); border-radius: 999px;
+}
+.q-right { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+.card-head:has(.q-right) { align-items: flex-start; }
+.q-close:hover { background: rgba(224,184,79,0.12); }
+.q-close[hidden] { display: none; }
+.card.shake { animation: shake 0.3s; }
+@keyframes shake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+
+.modal p + p { margin-top: 0.6rem; }
+
+.results {
+  margin-top: 1.5rem; padding: 1.25rem; text-align: center;
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
+}
+.results h2 { font-weight: 500; }
+.results-grid { font-size: 1.6rem; letter-spacing: 0.2rem; margin: 0.5rem 0 1rem; }
+
+@media (prefers-reduced-motion: reduce) { .card.shake { animation: none; } }

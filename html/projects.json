@@ -186,6 +186,15 @@
     "thumb": "img/thumb/cg.jpg",
     "hero": "img/project/wip.jpg",
     "wip": true
+  },
+  {
+    "id": "games",
+    "title": "Games",
+    "description": "Casual web app games I've created",
+    "tags": ["Creative", "Javascript"],
+    "thumb": "img/thumb/sra.jpg",
+    "hero": "img/project/wip.jpg",
+    "wip": true
   }
   
 

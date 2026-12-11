@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SUCC MARRY KILL — Daily History Puzzle</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,300;9..40,500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="top-bar">
+    <button class="icon-btn" data-open="help-modal" aria-label="How to play">?</button>
+    <h1 class="logo">Succ <span class="m">Marry</span> <span class="k">Kill</span></h1>
+    <button class="icon-btn" data-open="stats-modal" aria-label="Statistics">▥</button>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="puzzle-meta">
+        <span id="puzzle-number">Puzzle #—</span> · <span id="puzzle-date"></span>
+      </p>
+      <p class="tagline">Six figures from history. Who succeeded, married, or killed them?</p>
+      <div class="progress" id="progress" aria-label="Progress"></div>
+    </section>
+
+    <ol class="questions" id="questions"></ol>
+
+    <section class="results" id="results" hidden>
+      <h2 id="results-score"></h2>
+      <p class="results-grid" id="results-grid"></p>
+      <button class="q-submit" id="share-btn" type="button">Copy result</button>
+    </section>
+
+    <p class="countdown">Next puzzle in <span id="countdown">--:--:--</span></p>
+  </main>
+
+  <!-- Question card template: cloned 6× by app.js -->
+  <template id="question-template">
+    <li class="card">
+      <div class="card-head">
+        <span class="q-cat"></span>
+        <div class="q-right">
+          <span class="q-status"></span>
+          <button class="q-close" type="button" hidden>🌀 Close enough</button>
+        </div>
+      </div>
+      <p class="q-person">Coming soon</p>
+      <p class="q-meta"></p>
+      <form class="q-form">
+        <input class="q-input" type="text" placeholder="Your answer" autocomplete="off" disabled />
+        <button class="q-submit" type="submit" disabled>Guess</button>
+      </form>
+      <p class="q-feedback" aria-live="polite"></p>
+    </li>
+  </template>
+
+  <dialog class="modal" id="help-modal">
+    <h2>How to play</h2>
+    <p>Each card shows a historical figure, a place and a year, tagged <b class="c-succeed">Succ</b>, <b class="c-marry">Marry</b> or <b class="c-kill">Kill</b>.</p>
+    <p>Name the leader who succeeded, married or killed them. You get one guess per card. Spelling is forgiving, and common alternate names count.</p>
+    <p>Missed it but your answer was close? Tap <b>🌀 Close enough</b> to count it as a yellow. It runs on the honor system.</p>
+    <p>Cards get harder as you go: they are ordered from the most to the least famous answer.</p>
+    <p>A new puzzle unlocks every day at midnight.</p>
+    <button class="close-btn" data-close>Close</button>
+  </dialog>
+
+  <dialog class="modal" id="stats-modal">
+    <h2>Statistics</h2>
+    <div class="stats-grid">
+      <div><strong id="stat-played">0</strong><span>Played</span></div>
+      <div><strong id="stat-win">0%</strong><span>Win %</span></div>
+      <div><strong id="stat-streak">0</strong><span>Streak</span></div>
+      <div><strong id="stat-max">0</strong><span>Max streak</span></div>
+    </div>
+    <button class="close-btn" data-close>Close</button>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
