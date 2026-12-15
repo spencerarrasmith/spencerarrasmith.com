@@ -1,0 +1,4212 @@
+{
+ "version": 2,
+ "category": "marry",
+ "cards": [
+  {
+   "id": "m-880e83",
+   "person": "Michelle LaVaughn Robinson",
+   "location": "United States",
+   "date": "1992 CE",
+   "answers": [
+    "Barack Obama",
+    "Barack Hussein Obama II",
+    "Obama"
+   ],
+   "knownAs": "Michelle Obama",
+   "fame": 343,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-1c04ab",
+   "person": "Melanija Knavs",
+   "location": "United States",
+   "date": "2005 CE",
+   "answers": [
+    "Donald Trump",
+    "Donald John Trump",
+    "Trump"
+   ],
+   "knownAs": "Melania Trump",
+   "fame": 340,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-d32672",
+   "person": "Marla Maples",
+   "location": "United States",
+   "date": "1993 CE",
+   "answers": [
+    "Donald Trump",
+    "Donald John Trump",
+    "Trump"
+   ],
+   "knownAs": "Marla Maples",
+   "fame": 340,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-eda058",
+   "person": "Ivana Maria Zelníčková",
+   "location": "United States",
+   "date": "1977 CE",
+   "answers": [
+    "Donald Trump",
+    "Donald John Trump",
+    "Trump"
+   ],
+   "knownAs": "Ivana Trump",
+   "fame": 340,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-b62908",
+   "person": "Eva Braun",
+   "location": "Nazi Germany",
+   "date": "1945 CE",
+   "answers": [
+    "Adolf Hitler",
+    "Hitler"
+   ],
+   "knownAs": "Eva Braun",
+   "fame": 329,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-4723ff",
+   "person": "Lyudmila Ocheretnaya",
+   "location": "Russia",
+   "date": "1983 CE",
+   "answers": [
+    "Vladimir Putin",
+    "Putin"
+   ],
+   "knownAs": "Lyudmila Ocheretnaya",
+   "fame": 317,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-22c2af",
+   "person": "Jane Wyman",
+   "location": "United States",
+   "date": "1940 CE",
+   "answers": [
+    "Ronald Reagan",
+    "Ronald Wilson Reagan",
+    "Reagan"
+   ],
+   "knownAs": "Jane Wyman",
+   "fame": 306,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-88ec53",
+   "person": "Anne Frances Robbins",
+   "location": "United States",
+   "date": "1952 CE",
+   "answers": [
+    "Ronald Reagan",
+    "Ronald Wilson Reagan",
+    "Reagan"
+   ],
+   "knownAs": "Nancy Reagan",
+   "fame": 306,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-c39b36",
+   "person": "Graça Machel",
+   "location": "South Africa",
+   "date": "1998 CE",
+   "answers": [
+    "Nelson Mandela",
+    "Rolihllahla Mandela",
+    "Mandela"
+   ],
+   "knownAs": "Graça Machel",
+   "fame": 298,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-ee3957",
+   "person": "Winnie Madikizela",
+   "location": "South Africa",
+   "date": "1958 CE",
+   "answers": [
+    "Nelson Mandela",
+    "Rolihllahla Mandela",
+    "Mandela"
+   ],
+   "knownAs": "Winnie Madikizela-Mandela",
+   "fame": 298,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-71451b",
+   "person": "Mary Ann Todd",
+   "location": "United States",
+   "date": "1842 CE",
+   "answers": [
+    "Abraham Lincoln",
+    "Abe Lincoln",
+    "Lincoln"
+   ],
+   "knownAs": "Mary Todd Lincoln",
+   "fame": 297,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-f30f2e",
+   "person": "Joséphine de Beauharnais",
+   "location": "France",
+   "date": "1796 CE",
+   "answers": [
+    "Napoleon",
+    "Napoleone di Buonaparte",
+    "Napulione Buonaparte",
+    "Napoleon Bonaparte",
+    "Bonaparte",
+    "Napoleon I",
+    "di Buonaparte"
+   ],
+   "knownAs": "Joséphine de Beauharnais",
+   "fame": 289,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-689508",
+   "person": "Marie Louise of Austria",
+   "location": "France",
+   "date": "1810 CE",
+   "answers": [
+    "Napoleon",
+    "Napoleone di Buonaparte",
+    "Napulione Buonaparte",
+    "Napoleon Bonaparte",
+    "Bonaparte",
+    "Napoleon I",
+    "di Buonaparte"
+   ],
+   "knownAs": "Marie Louise, Duchess of Parma",
+   "fame": 289,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-72b768",
+   "person": "Calpurnia",
+   "location": "Ancient Rome",
+   "date": "58 BCE",
+   "answers": [
+    "Julius Caesar",
+    "Caesar"
+   ],
+   "knownAs": "Calpurnia",
+   "fame": 285,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-49594d",
+   "person": "Laura Lane Welch",
+   "location": "United States",
+   "date": "1977 CE",
+   "answers": [
+    "George W. Bush",
+    "George Walker Bush",
+    "Dubya",
+    "George Bush",
+    "Bush"
+   ],
+   "knownAs": "Laura Bush",
+   "fame": 282,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-70391b",
+   "person": "Jill Tracy Jacobs",
+   "location": "United States",
+   "date": "1977 CE",
+   "answers": [
+    "Joe Biden",
+    "Joseph Robinette Biden Jr.",
+    "Joseph Biden",
+    "Biden"
+   ],
+   "knownAs": "Jill Biden",
+   "fame": 279,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-9bb4a0",
+   "person": "Neilia Hunter",
+   "location": "United States",
+   "date": "1966 CE",
+   "answers": [
+    "Joe Biden",
+    "Joseph Robinette Biden Jr.",
+    "Joseph Biden",
+    "Biden"
+   ],
+   "knownAs": "Neilia Hunter",
+   "fame": 279,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-6920c9",
+   "person": "Martha Dandridge",
+   "location": "United States",
+   "date": "1759 CE",
+   "answers": [
+    "George Washington",
+    "Washington"
+   ],
+   "knownAs": "Martha Washington",
+   "fame": 275,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-4b66b3",
+   "person": "Stateira",
+   "location": "Macedonia",
+   "date": "324 BCE",
+   "answers": [
+    "Alexander the Great",
+    "Alexander"
+   ],
+   "knownAs": "Stateira",
+   "fame": 267,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-59a217",
+   "person": "Roxana",
+   "location": "Macedonia",
+   "date": "328 BCE",
+   "answers": [
+    "Alexander the Great",
+    "Alexander"
+   ],
+   "knownAs": "Roxana",
+   "fame": 267,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-c2a880",
+   "person": "Clementine Hozier",
+   "location": "United Kingdom",
+   "date": "1908 CE",
+   "answers": [
+    "Winston Churchill",
+    "Winston Leonard Spencer Churchill",
+    "Churchill"
+   ],
+   "knownAs": "Clementine Churchill",
+   "fame": 266,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-941a0c",
+   "person": "Latife Uşşakî",
+   "location": "Turkey",
+   "date": "1923 CE",
+   "answers": [
+    "Mustafa Kemal Atatürk",
+    "Ali Rıza oğlu Mustafa",
+    "Ataturk",
+    "Kemal Ataturk",
+    "Mustafa Kemal",
+    "Mustafa Atatürk"
+   ],
+   "knownAs": "Latife Uşşakî",
+   "fame": 253,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-2e8bfc",
+   "person": "Jacqueline Lee Bouvier",
+   "location": "United States",
+   "date": "1953 CE",
+   "answers": [
+    "John F. Kennedy",
+    "John Fitzgerald Kennedy",
+    "JFK",
+    "Jack Kennedy",
+    "John Kennedy",
+    "Kennedy"
+   ],
+   "knownAs": "Jacqueline Kennedy Onassis",
+   "fame": 252,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-12fd9b",
+   "person": "Anna Eleanor Roosevelt",
+   "location": "United States",
+   "date": "1905 CE",
+   "answers": [
+    "Franklin Delano Roosevelt",
+    "FDR",
+    "Franklin D. Roosevelt",
+    "Franklin Roosevelt",
+    "Roosevelt"
+   ],
+   "knownAs": "Eleanor Roosevelt",
+   "fame": 250,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-c81185",
+   "person": "Livia",
+   "location": "Ancient Rome",
+   "date": "38 BCE",
+   "answers": [
+    "Augustus",
+    "C. Octavius C.f.",
+    "Caesar Augustus",
+    "Octavian",
+    "Octavius"
+   ],
+   "knownAs": "Livia",
+   "fame": 248,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-ae01a5",
+   "person": "Scribonia",
+   "location": "Roman Republic",
+   "date": "40 BCE",
+   "answers": [
+    "Augustus",
+    "Octavian",
+    "Caesar Augustus",
+    "Octavius"
+   ],
+   "fame": 240,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-ba3848",
+   "person": "Jiang Qing",
+   "location": "People's Republic of China",
+   "date": "1939 CE",
+   "answers": [
+    "Mao Zedong",
+    "Mao Tse-tung",
+    "Mao"
+   ],
+   "knownAs": "Jiang Qing",
+   "fame": 236,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-71bd9c",
+   "person": "Hillary Diane Rodham",
+   "location": "United States",
+   "date": "1975 CE",
+   "answers": [
+    "Bill Clinton",
+    "William Jefferson Blythe III",
+    "William Clinton",
+    "Clinton"
+   ],
+   "knownAs": "Hillary Clinton",
+   "fame": 225,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-a9930f",
+   "person": "Julie Gayet",
+   "location": "France",
+   "date": "2022 CE",
+   "answers": [
+    "François Hollande",
+    "François Gérard Georges Nicolas Hollande",
+    "Hollande"
+   ],
+   "knownAs": "Julie Gayet",
+   "fame": 217,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-e3b273",
+   "person": "Olena Kiyashko",
+   "location": "Ukraine",
+   "date": "2003 CE",
+   "answers": [
+    "Volodymyr Zelenskyy",
+    "Zelensky",
+    "Zelenskiy",
+    "Zelenskyi",
+    "Volodymyr Zelensky",
+    "Zelenskyy"
+   ],
+   "knownAs": "Olena Zelenska",
+   "fame": 215,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-5f4aab",
+   "person": "Börte",
+   "location": "Mongol Empire",
+   "date": "c. 1178 CE",
+   "answers": [
+    "Genghis Khan",
+    "Temüjin",
+    "Chinggis Khan",
+    "Jenghis Khan"
+   ],
+   "fame": 212,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-2fdd55",
+   "person": "Denis Thatcher",
+   "location": "United Kingdom",
+   "date": "1951 CE",
+   "answers": [
+    "Margaret Thatcher",
+    "Margaret Hilda Roberts",
+    "Thatcher",
+    "Margaret Roberts"
+   ],
+   "knownAs": "Denis Thatcher",
+   "fame": 211,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-8c384c",
+   "person": "Brigitte Marie-Claude Trogneux",
+   "location": "France",
+   "date": "2007 CE",
+   "answers": [
+    "Emmanuel Macron",
+    "Emmanuel Jean-Michel Frédéric Macron",
+    "Macron"
+   ],
+   "knownAs": "Brigitte Macron",
+   "fame": 205,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-b0dbbe",
+   "person": "Raisa Titarenko",
+   "location": "Soviet Union",
+   "date": "1953 CE",
+   "answers": [
+    "Mikhail Gorbachev",
+    "Gorby",
+    "Gorbachev"
+   ],
+   "knownAs": "Raisa Gorbacheva",
+   "fame": 204,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-6234c5",
+   "person": "Eleanor Rosalynn Smith",
+   "location": "United States",
+   "date": "1946 CE",
+   "answers": [
+    "Jimmy Carter",
+    "James Earl Carter Jr.",
+    "James Carter",
+    "Carter"
+   ],
+   "knownAs": "Rosalynn Carter",
+   "fame": 202,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-4828bb",
+   "person": "Bess Wallace",
+   "location": "United States",
+   "date": "1919 CE",
+   "answers": [
+    "Harry S. Truman",
+    "Harry Truman",
+    "Truman"
+   ],
+   "knownAs": "Bess Truman",
+   "fame": 200,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-7cb69a",
+   "person": "Barbara Pierce",
+   "location": "United States",
+   "date": "1945 CE",
+   "answers": [
+    "George H. W. Bush",
+    "George Herbert Walker Bush",
+    "George Bush",
+    "Bush"
+   ],
+   "knownAs": "Barbara Bush",
+   "fame": 198,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-9c6464",
+   "person": "Edith Kermit Carow",
+   "location": "United States",
+   "date": "1886 CE",
+   "answers": [
+    "Theodore Roosevelt",
+    "Theodore Roosevelt Jr.",
+    "Teddy Roosevelt",
+    "TR",
+    "Roosevelt"
+   ],
+   "knownAs": "Edith Roosevelt",
+   "fame": 196,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-3df7eb",
+   "person": "Thelma Catherine Ryan",
+   "location": "United States",
+   "date": "1940 CE",
+   "answers": [
+    "Richard Nixon",
+    "Richard Milhous Nixon",
+    "Nixon"
+   ],
+   "knownAs": "Pat Nixon",
+   "fame": 194,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-345fa5",
+   "person": "Doug Emhoff",
+   "location": "United States",
+   "date": "2014 CE",
+   "answers": [
+    "Kamala Harris",
+    "Kamala Devi Harris",
+    "Harris"
+   ],
+   "knownAs": "Doug Emhoff",
+   "fame": 194,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-aed938",
+   "person": "Carla Bruni",
+   "location": "France",
+   "date": "2008 CE",
+   "answers": [
+    "Nicolas Sarkozy",
+    "Nicolas Paul Stéphane Sarközy de Nagy-Bocsa",
+    "Sarkozy"
+   ],
+   "knownAs": "Carla Bruni",
+   "fame": 193,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-506aee",
+   "person": "Mamie Doud",
+   "location": "United States",
+   "date": "1916 CE",
+   "answers": [
+    "Dwight D. Eisenhower",
+    "David Dwight Eisenhower",
+    "Ike",
+    "Dwight Eisenhower",
+    "Eisenhower",
+    "David Eisenhower"
+   ],
+   "knownAs": "Mamie Eisenhower",
+   "fame": 192,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-2cfc8b",
+   "person": "Peng Liyuan",
+   "location": "People's Republic of China",
+   "date": "1987 CE",
+   "answers": [
+    "Xi Jinping",
+    "Xi"
+   ],
+   "knownAs": "Peng Liyuan",
+   "fame": 192,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-9e106a",
+   "person": "Edith Bolling",
+   "location": "United States",
+   "date": "1915 CE",
+   "answers": [
+    "Woodrow Wilson",
+    "Wilson"
+   ],
+   "knownAs": "Edith Bolling Galt Wilson",
+   "fame": 191,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-41c77e",
+   "person": "Ellen Axson",
+   "location": "United States",
+   "date": "1885 CE",
+   "answers": [
+    "Woodrow Wilson",
+    "Wilson"
+   ],
+   "knownAs": "Ellen Axson Wilson",
+   "fame": 191,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-06b465",
+   "person": "Catherine of Aragon",
+   "location": "Kingdom of England",
+   "date": "1509 CE",
+   "answers": [
+    "Henry VIII of England",
+    "Henry VIII"
+   ],
+   "fame": 190,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-2554d0",
+   "person": "Jane Seymour",
+   "location": "Kingdom of England",
+   "date": "1536 CE",
+   "answers": [
+    "Henry VIII of England",
+    "Henry VIII"
+   ],
+   "fame": 190,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-03a99e",
+   "person": "Anne of Cleves",
+   "location": "Kingdom of England",
+   "date": "1540 CE",
+   "answers": [
+    "Henry VIII of England",
+    "Henry VIII"
+   ],
+   "fame": 190,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-53f247",
+   "person": "Catherine Parr",
+   "location": "Kingdom of England",
+   "date": "1543 CE",
+   "answers": [
+    "Henry VIII of England",
+    "Henry VIII"
+   ],
+   "fame": 190,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-bbfdf0",
+   "person": "Masako Owada",
+   "location": "Japan",
+   "date": "1993 CE",
+   "answers": [
+    "Naruhito"
+   ],
+   "knownAs": "Empress Masako",
+   "fame": 189,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-c3e889",
+   "person": "Abigail Smith",
+   "location": "United States",
+   "date": "1764 CE",
+   "answers": [
+    "John Adams",
+    "Adams"
+   ],
+   "knownAs": "Abigail Adams",
+   "fame": 187,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-b0833c",
+   "person": "Emine Gülbaran",
+   "location": "Turkey",
+   "date": "1978 CE",
+   "answers": [
+    "Recep Tayyip Erdoğan",
+    "Recep Erdoğan",
+    "Erdoğan"
+   ],
+   "knownAs": "Emine Erdoğan",
+   "fame": 186,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-4f48b1",
+   "person": "Desiderata",
+   "location": "Frankish Kingdom",
+   "date": "770 CE",
+   "answers": [
+    "Charlemagne",
+    "Charles the Great"
+   ],
+   "fame": 185,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-35f8b5",
+   "person": "Hildegard of the Vinzgau",
+   "location": "Frankish Kingdom",
+   "date": "771 CE",
+   "answers": [
+    "Charlemagne",
+    "Charles the Great"
+   ],
+   "fame": 185,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-753022",
+   "person": "Fastrada",
+   "location": "Frankish Kingdom",
+   "date": "783 CE",
+   "answers": [
+    "Charlemagne",
+    "Charles the Great"
+   ],
+   "fame": 185,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-f653e0",
+   "person": "Maria Theresa of Spain",
+   "location": "Kingdom of France",
+   "date": "1660 CE",
+   "answers": [
+    "Louis XIV of France",
+    "Louis XIV"
+   ],
+   "fame": 185,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-247b1f",
+   "person": "Madame de Maintenon",
+   "location": "Kingdom of France",
+   "date": "1683 CE",
+   "answers": [
+    "Louis XIV of France",
+    "Louis XIV"
+   ],
+   "fame": 185,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-49e0e8",
+   "person": "Eudoxia Lopukhina",
+   "location": "Tsardom of Russia",
+   "date": "1689 CE",
+   "answers": [
+    "Peter the Great",
+    "Peter I",
+    "Peter"
+   ],
+   "knownAs": "Eudoxia Lopukhina",
+   "fame": 183,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-a5ecc6",
+   "person": "Marta Skavronska",
+   "location": "Tsardom of Russia",
+   "date": "1707 CE",
+   "answers": [
+    "Peter the Great",
+    "Peter I",
+    "Peter"
+   ],
+   "knownAs": "Catherine I of Russia",
+   "fame": 183,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-c45326",
+   "person": "Cassandane",
+   "location": "Achaemenid Empire",
+   "date": "c. 559 BCE",
+   "answers": [
+    "Cyrus the Great",
+    "Cyrus II",
+    "Cyrus"
+   ],
+   "fame": 180,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-ae2078",
+   "person": "Fausta",
+   "location": "Roman Empire",
+   "date": "307 CE",
+   "answers": [
+    "Constantine the Great",
+    "Constantine I",
+    "Constantine"
+   ],
+   "fame": 180,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-467528",
+   "person": "Matilda of Flanders",
+   "location": "Duchy of Normandy",
+   "date": "c. 1051 CE",
+   "answers": [
+    "William the Conqueror",
+    "William I of England",
+    "William"
+   ],
+   "fame": 180,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-9fbd9b",
+   "person": "Albert of Saxe-Coburg and Gotha",
+   "location": "United Kingdom",
+   "date": "1840 CE",
+   "answers": [
+    "Victoria",
+    "Princess Alexandrina Victoria of Kent"
+   ],
+   "knownAs": "Prince Albert of Saxe-Coburg and Gotha",
+   "fame": 178,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-3284f0",
+   "person": "Ri Sol-ju",
+   "location": "North Korea",
+   "date": "2009 CE",
+   "answers": [
+    "Kim Jong-un",
+    "Kim Jongun"
+   ],
+   "knownAs": "Ri Sol-ju",
+   "fame": 178,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-8f881c",
+   "person": "Dolley Payne",
+   "location": "United States",
+   "date": "1794 CE",
+   "answers": [
+    "James Madison",
+    "Madison"
+   ],
+   "knownAs": "Dolley Madison",
+   "fame": 177,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-a2d3a6",
+   "person": "Claudia Alta Taylor",
+   "location": "United States",
+   "date": "1934 CE",
+   "answers": [
+    "Lyndon B. Johnson",
+    "LBJ",
+    "Lyndon Johnson",
+    "Johnson"
+   ],
+   "knownAs": "Lady Bird Johnson",
+   "fame": 176,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-957f70",
+   "person": "Elizabeth Anne Bloomer",
+   "location": "United States",
+   "date": "1948 CE",
+   "answers": [
+    "Gerald Ford",
+    "Leslie Lynch King Jr.",
+    "Ford"
+   ],
+   "knownAs": "Betty Ford",
+   "fame": 175,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-a24f5e",
+   "person": "Mark Antony",
+   "location": "Ancient Rome",
+   "date": "32 BCE",
+   "answers": [
+    "Cleopatra"
+   ],
+   "knownAs": "Mark Antony",
+   "fame": 175,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-4414c9",
+   "person": "Ptolemy XIV of Egypt",
+   "location": "Ancient Egypt",
+   "date": "46 BCE",
+   "answers": [
+    "Cleopatra"
+   ],
+   "knownAs": "Ptolemy XIV of Egypt",
+   "fame": 175,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-12d16d",
+   "person": "Ptolemy XIII Theos Philopator",
+   "location": "Ancient Egypt",
+   "date": "50 BCE",
+   "answers": [
+    "Cleopatra"
+   ],
+   "knownAs": "Ptolemy XIII Theos Philopator",
+   "fame": 175,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-fa6599",
+   "person": "Feroze Jehangir Ghandy",
+   "location": "India",
+   "date": "1942 CE",
+   "answers": [
+    "Indira Gandhi",
+    "Gandhi"
+   ],
+   "knownAs": "Feroze Gandhi",
+   "fame": 175,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-0081e1",
+   "person": "Sajida Talfah",
+   "location": "Iraq",
+   "date": "1958 CE",
+   "answers": [
+    "Saddam Hussein",
+    "Saddam",
+    "Hussein"
+   ],
+   "knownAs": "Sajida Talfah",
+   "fame": 172,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-bca93c",
+   "person": "Svetlana Linnik",
+   "location": "Russia",
+   "date": "1993 CE",
+   "answers": [
+    "Dmitry Medvedev",
+    "Dmitri Medvedev",
+    "Medvedev"
+   ],
+   "knownAs": "Svetlana Medvedeva",
+   "fame": 170,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-ccd095",
+   "person": "Statilia Messalina",
+   "location": "Roman Empire",
+   "date": "66 CE",
+   "answers": [
+    "Nero"
+   ],
+   "fame": 170,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-da8a97",
+   "person": "Louisa Catherine Johnson",
+   "location": "United States",
+   "date": "1797 CE",
+   "answers": [
+    "John Quincy Adams",
+    "John Adams",
+    "Adams"
+   ],
+   "knownAs": "Louisa Adams",
+   "fame": 167,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-eb1d8b",
+   "person": "Rachel Donelson",
+   "location": "United States",
+   "date": "1794 CE",
+   "answers": [
+    "Andrew Jackson",
+    "Jackson"
+   ],
+   "knownAs": "Rachel Jackson",
+   "fame": 166,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-55488e",
+   "person": "Lou Henry",
+   "location": "United States",
+   "date": "1899 CE",
+   "answers": [
+    "Herbert Hoover",
+    "Herbert Clark Hoover",
+    "Hoover"
+   ],
+   "knownAs": "Lou Henry Hoover",
+   "fame": 164,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-65c58a",
+   "person": "Siti Hasmah Mohamad Ali",
+   "location": "Malaysia",
+   "date": "1956 CE",
+   "answers": [
+    "Mahathir Mohamad",
+    "Mahathir bin Mohamad",
+    "Mahathir"
+   ],
+   "knownAs": "Siti Hasmah Mohamad Ali",
+   "fame": 163,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-cc332e",
+   "person": "Kim Jong-suk",
+   "location": "North Korea",
+   "date": "1940 CE",
+   "answers": [
+    "Kim Il-sung"
+   ],
+   "knownAs": "Kim Jong-suk",
+   "fame": 162,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-6aebcd",
+   "person": "Grace Anna Goodhue",
+   "location": "United States",
+   "date": "1905 CE",
+   "answers": [
+    "Calvin Coolidge",
+    "John Calvin",
+    "Coolidge"
+   ],
+   "knownAs": "Grace Coolidge",
+   "fame": 162,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-dac30d",
+   "person": "Naina Girina",
+   "location": "Soviet Union",
+   "date": "1956 CE",
+   "answers": [
+    "Boris Yeltsin",
+    "Yeltsin"
+   ],
+   "knownAs": "Naina Yeltsina",
+   "fame": 162,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-6a0f83",
+   "person": "Julia Boggs Dent",
+   "location": "United States",
+   "date": "1848 CE",
+   "answers": [
+    "Ulysses S. Grant",
+    "Hiram Ulysses Grant",
+    "Ulysses Grant",
+    "Grant",
+    "Hiram Grant"
+   ],
+   "knownAs": "Julia Grant",
+   "fame": 161,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-655f30",
+   "person": "Saray Mulk Khanum",
+   "location": "Timurid Empire",
+   "date": "c. 1370 CE",
+   "answers": [
+    "Timur",
+    "Tamerlane",
+    "Bibi Khanym",
+    "Timur Lenk"
+   ],
+   "fame": 160,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-be3e5b",
+   "person": "Elisabeth Christine of Brunswick-Wolfenbüttel-Bevern",
+   "location": "Kingdom of Prussia",
+   "date": "1733 CE",
+   "answers": [
+    "Frederick the Great",
+    "Frederick II of Prussia",
+    "Frederick"
+   ],
+   "fame": 160,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-45caa5",
+   "person": "Marie Antoinette",
+   "location": "Kingdom of France",
+   "date": "1770 CE",
+   "answers": [
+    "Louis XVI of France",
+    "Louis XVI"
+   ],
+   "fame": 160,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-3fbc42",
+   "person": "Elizabeth Kortright",
+   "location": "United States",
+   "date": "1786 CE",
+   "answers": [
+    "James Monroe",
+    "Monroe"
+   ],
+   "knownAs": "Elizabeth Monroe",
+   "fame": 159,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-311d83",
+   "person": "Cherie Booth",
+   "location": "United Kingdom",
+   "date": "1980 CE",
+   "answers": [
+    "Tony Blair",
+    "Blair"
+   ],
+   "knownAs": "Cherie Blair",
+   "fame": 156,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-97fe84",
+   "person": "Suha Tawil",
+   "location": "Palestine",
+   "date": "1990 CE",
+   "answers": [
+    "Yasser Arafat",
+    "Arafat"
+   ],
+   "knownAs": "Suha Arafat",
+   "fame": 155,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-35cd20",
+   "person": "Karl Peter Ulrich of Holstein-Gottorp",
+   "location": "Russian Empire",
+   "date": "1745 CE",
+   "answers": [
+    "Catherine II of Russia",
+    "Sophie Friederike Auguste von Anhalt-Zerbst",
+    "Catherine II"
+   ],
+   "knownAs": "Peter III of Russia",
+   "fame": 154,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-c759ea",
+   "person": "Hürrem Sultan",
+   "location": "Ottoman Empire",
+   "date": "c. 1534 CE",
+   "answers": [
+    "Suleiman the Magnificent",
+    "Suleiman I",
+    "Suleyman",
+    "Suleyman the Magnificent",
+    "Suleiman"
+   ],
+   "fame": 154,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-297125",
+   "person": "Asma Akhras",
+   "location": "Syria",
+   "date": "2000 CE",
+   "answers": [
+    "Bashar al-Assad",
+    "Assad"
+   ],
+   "knownAs": "Asma al-Assad",
+   "fame": 153,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-17d3b9",
+   "person": "Octavia the Younger",
+   "location": "Roman Republic",
+   "date": "40 BCE",
+   "answers": [
+    "Mark Antony",
+    "Marcus Antonius",
+    "Antony"
+   ],
+   "fame": 150,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-e5f790",
+   "person": "Faustina the Younger",
+   "location": "Roman Empire",
+   "date": "145 CE",
+   "answers": [
+    "Marcus Aurelius",
+    "Aurelius"
+   ],
+   "fame": 150,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-e1c9fe",
+   "person": "Theodora",
+   "location": "Byzantine Empire",
+   "date": "525 CE",
+   "answers": [
+    "Justinian I",
+    "Justinian the Great"
+   ],
+   "fame": 150,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-712515",
+   "person": "Chabi",
+   "location": "Mongol Empire",
+   "date": "c. 1240 CE",
+   "answers": [
+    "Kublai Khan",
+    "Kublai"
+   ],
+   "fame": 150,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-d326e4",
+   "person": "Isabella of Portugal",
+   "location": "Spanish Empire",
+   "date": "1526 CE",
+   "answers": [
+    "Charles V, Holy Roman Emperor",
+    "Charles V",
+    "Charles I of Spain"
+   ],
+   "fame": 150,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-c9cbf7",
+   "person": "Anastasia Romanovna",
+   "location": "Tsardom of Russia",
+   "date": "1547 CE",
+   "answers": [
+    "Ivan the Terrible",
+    "Ivan IV",
+    "Ivan Grozny",
+    "Ivan"
+   ],
+   "fame": 150,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-7c39c8",
+   "person": "Helen Herron",
+   "location": "United States",
+   "date": "1886 CE",
+   "answers": [
+    "William Howard Taft",
+    "William Taft",
+    "Taft"
+   ],
+   "knownAs": "Helen Herron Taft",
+   "fame": 148,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-479d57",
+   "person": "Lucretia Rudolph",
+   "location": "United States",
+   "date": "1858 CE",
+   "answers": [
+    "James Abram Garfield",
+    "James Garfield",
+    "Garfield"
+   ],
+   "knownAs": "Lucretia Garfield",
+   "fame": 148,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-519186",
+   "person": "Frank Clara Folsom",
+   "location": "United States",
+   "date": "1886 CE",
+   "answers": [
+    "Grover Cleveland",
+    "Stephen Grover Cleveland",
+    "Cleveland",
+    "Stephen Cleveland"
+   ],
+   "knownAs": "Frances Cleveland",
+   "fame": 146,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-14aa5e",
+   "person": "Sarah Childress",
+   "location": "United States",
+   "date": "1824 CE",
+   "answers": [
+    "James K. Polk",
+    "James Knox Polk",
+    "James Polk",
+    "Polk"
+   ],
+   "knownAs": "Sarah Childress Polk",
+   "fame": 146,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-200865",
+   "person": "Eliza McCardle",
+   "location": "United States",
+   "date": "1827 CE",
+   "answers": [
+    "Andrew Johnson",
+    "Johnson"
+   ],
+   "knownAs": "Eliza McCardle Johnson",
+   "fame": 145,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-da7cd3",
+   "person": "Margaret Smith",
+   "location": "United States",
+   "date": "1810 CE",
+   "answers": [
+    "Zachary Taylor",
+    "Taylor"
+   ],
+   "knownAs": "Margaret Taylor",
+   "fame": 144,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-2e92ec",
+   "person": "Letitia Christian",
+   "location": "United States",
+   "date": "1813 CE",
+   "answers": [
+    "John Tyler",
+    "Tyler"
+   ],
+   "knownAs": "Letitia Christian Tyler",
+   "fame": 144,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-5234b6",
+   "person": "Julia Gardiner",
+   "location": "United States",
+   "date": "1844 CE",
+   "answers": [
+    "John Tyler",
+    "Tyler"
+   ],
+   "knownAs": "Julia Gardiner Tyler",
+   "fame": 144,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-f84266",
+   "person": "Florence Mabel Kling",
+   "location": "United States",
+   "date": "1891 CE",
+   "answers": [
+    "Warren G. Harding",
+    "Warren Gamaliel Harding",
+    "Warren Harding",
+    "Harding"
+   ],
+   "knownAs": "Florence Harding",
+   "fame": 142,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-610bdb",
+   "person": "Ida Saxton",
+   "location": "United States",
+   "date": "1871 CE",
+   "answers": [
+    "William McKinley",
+    "McKinley"
+   ],
+   "knownAs": "Ida Saxton McKinley",
+   "fame": 142,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-882b74",
+   "person": "Cilia Adela Flores",
+   "location": "Venezuela",
+   "date": "2013 CE",
+   "answers": [
+    "Nicolás Maduro",
+    "Maduro"
+   ],
+   "knownAs": "Cilia Flores",
+   "fame": 141,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-2d6574",
+   "person": "Abigail Powers",
+   "location": "United States",
+   "date": "1826 CE",
+   "answers": [
+    "Millard Fillmore",
+    "Fillmore"
+   ],
+   "knownAs": "Abigail Fillmore",
+   "fame": 141,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-018efd",
+   "person": "Anna Tuthill Symmes",
+   "location": "United States",
+   "date": "1795 CE",
+   "answers": [
+    "William Henry Harrison",
+    "William Harrison",
+    "Harrison"
+   ],
+   "knownAs": "Anna Harrison",
+   "fame": 141,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-cc68b8",
+   "person": "Johanna Maria Magdalena Behrend",
+   "location": "German Reich",
+   "date": "1931 CE",
+   "answers": [
+    "Joseph Goebbels",
+    "Paul Joseph Goebbels",
+    "Goebbels",
+    "Paul Goebbels"
+   ],
+   "knownAs": "Magda Goebbels",
+   "fame": 140,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-08a89e",
+   "person": "Lucy Webb",
+   "location": "United States",
+   "date": "1852 CE",
+   "answers": [
+    "Rutherford B. Hayes",
+    "Rutherford Birchard Hayes",
+    "Rutherford Hayes",
+    "Hayes"
+   ],
+   "knownAs": "Lucy Webb Hayes",
+   "fame": 140,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-7b0df1",
+   "person": "Francis Stephen of Lorraine",
+   "location": "Habsburg monarchy",
+   "date": "1736 CE",
+   "answers": [
+    "Maria Theresa",
+    "Maria Theresa of Austria",
+    "Theresa"
+   ],
+   "fame": 140,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-e376c6",
+   "person": "Soong May-ling",
+   "location": "Republic of China",
+   "date": "1927 CE",
+   "answers": [
+    "Chiang Kai-shek",
+    "Chiang"
+   ],
+   "knownAs": "Soong May-ling",
+   "fame": 139,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-cec11f",
+   "person": "Jane Means Appleton",
+   "location": "United States",
+   "date": "1834 CE",
+   "answers": [
+    "Franklin Pierce",
+    "Pierce"
+   ],
+   "knownAs": "Jane Pierce",
+   "fame": 139,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-fb3638",
+   "person": "Grace Ntombizodwa Marufu",
+   "location": "Zimbabwe",
+   "date": "1996 CE",
+   "answers": [
+    "Robert Mugabe",
+    "Robert Gabriel Mugabe",
+    "Mugabe"
+   ],
+   "knownAs": "Grace Mugabe",
+   "fame": 139,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-b83906",
+   "person": "Claudia Octavia",
+   "location": "Ancient Rome",
+   "date": "53 CE",
+   "answers": [
+    "Nero",
+    "Lucius Domitius Ahenobarbus",
+    "Lucius Ahenobarbus"
+   ],
+   "knownAs": "Claudia Octavia",
+   "fame": 138,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-41102c",
+   "person": "Poppaea Sabina",
+   "location": "Ancient Rome",
+   "date": "62 CE",
+   "answers": [
+    "Nero",
+    "Lucius Domitius Ahenobarbus",
+    "Lucius Ahenobarbus"
+   ],
+   "knownAs": "Poppaea Sabina",
+   "fame": 138,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-ee5c01",
+   "person": "Alix of Hesse",
+   "location": "Russian Empire",
+   "date": "1894 CE",
+   "answers": [
+    "Nicholas II of Russia",
+    "Nicholas II"
+   ],
+   "knownAs": "Alexandra Feodorovna (Alix of Hesse)",
+   "fame": 137,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-96c8c8",
+   "person": "Caroline Scott",
+   "location": "United States",
+   "date": "1853 CE",
+   "answers": [
+    "Benjamin Harrison",
+    "Harrison"
+   ],
+   "knownAs": "Caroline Harrison",
+   "fame": 137,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-58ddcb",
+   "person": "Danielle Émilienne Isabelle Gouze",
+   "location": "France",
+   "date": "1944 CE",
+   "answers": [
+    "François Mitterrand",
+    "François Marie Adrien Maurice Mitterrand",
+    "Mitterrand"
+   ],
+   "knownAs": "Danielle Mitterrand",
+   "fame": 135,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-787f5c",
+   "person": "Cindy Lou Hensley",
+   "location": "United States",
+   "date": "1980 CE",
+   "answers": [
+    "John McCain",
+    "John Sidney McCain III",
+    "McCain"
+   ],
+   "knownAs": "Cindy McCain",
+   "fame": 132,
+   "source": "wikidata"
+  },
+  {
+   "id": "m-c3e490",
+   "person": "Milonia Caesonia",
+   "location": "Roman Empire",
+   "date": "39 CE",
+   "answers": [
+    "Caligula"
+   ],
+   "fame": 132,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-ef353a",
+   "person": "Messalina",
+   "location": "Roman Empire",
+   "date": "38 CE",
+   "answers": [
+    "Claudius"
+   ],
+   "fame": 130,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-006bea",
+   "person": "Agrippina the Younger",
+   "location": "Roman Empire",
+   "date": "49 CE",
+   "answers": [
+    "Claudius"
+   ],
+   "fame": 130,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-deedb5",
+   "person": "Lady Bian",
+   "location": "Han dynasty",
+   "date": "c. 180 CE",
+   "answers": [
+    "Cao Cao"
+   ],
+   "fame": 130,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-c28079",
+   "person": "Ildico",
+   "location": "Hunnic Empire",
+   "date": "453 CE",
+   "answers": [
+    "Attila",
+    "Attila the Hun"
+   ],
+   "fame": 130,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-0539fc",
+   "person": "Mariam-uz-Zamani",
+   "location": "Mughal Empire",
+   "date": "1562 CE",
+   "answers": [
+    "Akbar",
+    "Akbar the Great"
+   ],
+   "fame": 130,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-98ef6b",
+   "person": "Elizabeth Bourchier",
+   "location": "Kingdom of England",
+   "date": "1620 CE",
+   "answers": [
+    "Oliver Cromwell",
+    "Cromwell"
+   ],
+   "fame": 125,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-c24d3b",
+   "person": "Vibia Sabina",
+   "location": "Roman Empire",
+   "date": "100 CE",
+   "answers": [
+    "Hadrian"
+   ],
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-4d4f9c",
+   "person": "Bruttia Crispina",
+   "location": "Roman Empire",
+   "date": "178 CE",
+   "answers": [
+    "Commodus"
+   ],
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-979e66",
+   "person": "Zubaidah bint Ja'far",
+   "location": "Abbasid Caliphate",
+   "date": "782 CE",
+   "answers": [
+    "Harun al-Rashid",
+    "Harun ar-Rashid",
+    "Rashid"
+   ],
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-2b5418",
+   "person": "Eadgyth",
+   "location": "East Francia",
+   "date": "929 CE",
+   "answers": [
+    "Otto the Great",
+    "Otto I",
+    "Otto"
+   ],
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-932df7",
+   "person": "Adelaide of Italy",
+   "location": "Holy Roman Empire",
+   "date": "951 CE",
+   "answers": [
+    "Otto the Great",
+    "Otto I",
+    "Otto"
+   ],
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-30a580",
+   "person": "Emma of Normandy",
+   "location": "Kingdom of England",
+   "date": "1017 CE",
+   "answers": [
+    "Cnut the Great",
+    "Canute",
+    "Knut",
+    "Canute the Great",
+    "Cnut"
+   ],
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-955ef4",
+   "person": "Beatrice I, Countess of Burgundy",
+   "location": "Holy Roman Empire",
+   "date": "1156 CE",
+   "answers": [
+    "Frederick Barbarossa",
+    "Frederick I, Holy Roman Emperor",
+    "Barbarossa"
+   ],
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-0a83a4",
+   "person": "Claude of France",
+   "location": "Kingdom of France",
+   "date": "1514 CE",
+   "answers": [
+    "Francis I of France",
+    "Francis I"
+   ],
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-bc1914",
+   "person": "Henry Stuart, Lord Darnley",
+   "location": "Kingdom of Scotland",
+   "date": "1565 CE",
+   "answers": [
+    "Mary, Queen of Scots",
+    "Mary Stuart"
+   ],
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-950452",
+   "person": "Anne of Denmark",
+   "location": "Kingdom of Scotland",
+   "date": "1589 CE",
+   "answers": [
+    "James VI and I",
+    "James VI of Scotland",
+    "James I of England"
+   ],
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-c8d75a",
+   "person": "Henrietta Maria",
+   "location": "Kingdom of England",
+   "date": "1625 CE",
+   "answers": [
+    "Charles I of England",
+    "Charles I"
+   ],
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-3471f7",
+   "person": "Charlotte of Mecklenburg-Strelitz",
+   "location": "Kingdom of Great Britain",
+   "date": "1761 CE",
+   "answers": [
+    "George III",
+    "George III of the United Kingdom"
+   ],
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-466415",
+   "person": "Pompeia Plotina",
+   "location": "Roman Empire",
+   "date": "c. 78 CE",
+   "answers": [
+    "Trajan"
+   ],
+   "fame": 116,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-b1244d",
+   "person": "Olympias",
+   "location": "Macedon",
+   "date": "357 BCE",
+   "answers": [
+    "Philip II of Macedon",
+    "Philip II"
+   ],
+   "fame": 115,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-edb993",
+   "person": "Ealhswith",
+   "location": "Kingdom of Wessex",
+   "date": "868 CE",
+   "answers": [
+    "Alfred the Great",
+    "Alfred"
+   ],
+   "fame": 115,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-a414c4",
+   "person": "Atossa",
+   "location": "Achaemenid Empire",
+   "date": "522 BCE",
+   "answers": [
+    "Darius I",
+    "Darius the Great"
+   ],
+   "fame": 113,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-d5e9c6",
+   "person": "Berengaria of Navarre",
+   "location": "Kingdom of England",
+   "date": "1191 CE",
+   "answers": [
+    "Richard I of England",
+    "Richard the Lionheart",
+    "Richard I"
+   ],
+   "fame": 113,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-ffeb62",
+   "person": "Elisabeth of Valois",
+   "location": "Spanish Empire",
+   "date": "1559 CE",
+   "answers": [
+    "Philip II of Spain",
+    "Philip II"
+   ],
+   "fame": 111,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-d87c7c",
+   "person": "Flavia Domitilla",
+   "location": "Roman Empire",
+   "date": "c. 38 CE",
+   "answers": [
+    "Vespasian"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-b93a41",
+   "person": "Clotilde",
+   "location": "Frankish Kingdom",
+   "date": "493 CE",
+   "answers": [
+    "Clovis I",
+    "Clovis"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-f0bcfd",
+   "person": "Anna Porphyrogenita",
+   "location": "Kievan Rus'",
+   "date": "c. 989 CE",
+   "answers": [
+    "Vladimir the Great",
+    "Vladimir I",
+    "Volodymyr the Great",
+    "Vladimir"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-24997c",
+   "person": "Isabella of Angoulême",
+   "location": "Kingdom of England",
+   "date": "1200 CE",
+   "answers": [
+    "John, King of England",
+    "King John"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-2eb4a2",
+   "person": "Margaret of Provence",
+   "location": "Kingdom of France",
+   "date": "1234 CE",
+   "answers": [
+    "Louis IX of France",
+    "Louis IX"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-336f4d",
+   "person": "Isabella of England",
+   "location": "Holy Roman Empire",
+   "date": "1235 CE",
+   "answers": [
+    "Frederick II, Holy Roman Emperor",
+    "Frederick II"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-0d4ff3",
+   "person": "Eleanor of Castile",
+   "location": "Kingdom of England",
+   "date": "1254 CE",
+   "answers": [
+    "Edward I of England",
+    "Edward Longshanks",
+    "Edward I"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-6f0f9d",
+   "person": "Margaret of France",
+   "location": "Kingdom of England",
+   "date": "1299 CE",
+   "answers": [
+    "Edward I of England",
+    "Edward Longshanks",
+    "Edward I"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-7fb869",
+   "person": "Philippa of Hainault",
+   "location": "Kingdom of England",
+   "date": "1328 CE",
+   "answers": [
+    "Edward III of England",
+    "Edward III"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-04b897",
+   "person": "Catherine of Valois",
+   "location": "Kingdom of England",
+   "date": "1420 CE",
+   "answers": [
+    "Henry V of England",
+    "Henry V"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-6cb7c6",
+   "person": "Isabella I of Castile",
+   "location": "Crown of Castile",
+   "date": "1469 CE",
+   "answers": [
+    "Ferdinand II of Aragon",
+    "Ferdinand the Catholic",
+    "Ferdinand II"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-587706",
+   "person": "Philip II of Spain",
+   "location": "Kingdom of England",
+   "date": "1554 CE",
+   "answers": [
+    "Mary I of England",
+    "Mary I",
+    "Bloody Mary",
+    "Mary Tudor"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-60beed",
+   "person": "Margaret of Valois",
+   "location": "Kingdom of France",
+   "date": "1572 CE",
+   "answers": [
+    "Henry IV of France",
+    "Henry of Navarre",
+    "Henry IV"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-ff0426",
+   "person": "Marie de' Medici",
+   "location": "Kingdom of France",
+   "date": "1600 CE",
+   "answers": [
+    "Henry IV of France",
+    "Henry of Navarre",
+    "Henry IV"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-c1c03b",
+   "person": "Maria Eleonora of Brandenburg",
+   "location": "Swedish Empire",
+   "date": "1620 CE",
+   "answers": [
+    "Gustavus Adolphus",
+    "Gustav II Adolf",
+    "Adolphus",
+    "Gustav Adolf"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-0e7c8a",
+   "person": "Catherine of Braganza",
+   "location": "Kingdom of England",
+   "date": "1662 CE",
+   "answers": [
+    "Charles II of England",
+    "Charles II"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-369a53",
+   "person": "Mary II of England",
+   "location": "Kingdom of England",
+   "date": "1677 CE",
+   "answers": [
+    "William III of England",
+    "William of Orange",
+    "William III"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-886e65",
+   "person": "Marie Leszczyńska",
+   "location": "Kingdom of France",
+   "date": "1725 CE",
+   "answers": [
+    "Louis XV of France",
+    "Louis XV"
+   ],
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-47520d",
+   "person": "Amestris",
+   "location": "Achaemenid Empire",
+   "date": "c. 495 BCE",
+   "answers": [
+    "Xerxes I",
+    "Xerxes"
+   ],
+   "fame": 105,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-f2f160",
+   "person": "Domitia Longina",
+   "location": "Roman Empire",
+   "date": "70 CE",
+   "answers": [
+    "Domitian"
+   ],
+   "fame": 105,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-ae0084",
+   "person": "Fulvia Plautilla",
+   "location": "Roman Empire",
+   "date": "202 CE",
+   "answers": [
+    "Caracalla"
+   ],
+   "fame": 105,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-310900",
+   "person": "Anne Neville",
+   "location": "Kingdom of England",
+   "date": "1472 CE",
+   "answers": [
+    "Richard III of England",
+    "Richard III"
+   ],
+   "fame": 105,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-0ab803",
+   "person": "Cornelia Metella",
+   "location": "Roman Republic",
+   "date": "52 BCE",
+   "answers": [
+    "Pompey",
+    "Pompey the Great"
+   ],
+   "fame": 102,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-10a3ea",
+   "person": "Julia Domna",
+   "location": "Roman Empire",
+   "date": "187 CE",
+   "answers": [
+    "Septimius Severus",
+    "Severus"
+   ],
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-4a3b44",
+   "person": "Adelaide of Aquitaine",
+   "location": "West Francia",
+   "date": "c. 970 CE",
+   "answers": [
+    "Hugh Capet",
+    "Capet"
+   ],
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-f3d194",
+   "person": "Edith of Wessex",
+   "location": "Kingdom of England",
+   "date": "1045 CE",
+   "answers": [
+    "Edward the Confessor"
+   ],
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-bfb93d",
+   "person": "Eleanor of Aquitaine",
+   "location": "Kingdom of England",
+   "date": "1152 CE",
+   "answers": [
+    "Henry II of England",
+    "Henry II"
+   ],
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-731c41",
+   "person": "Mary of Burgundy",
+   "location": "Duchy of Burgundy",
+   "date": "1477 CE",
+   "answers": [
+    "Maximilian I, Holy Roman Emperor",
+    "Maximilian I"
+   ],
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-189f23",
+   "person": "Elizabeth of York",
+   "location": "Kingdom of England",
+   "date": "1486 CE",
+   "answers": [
+    "Henry VII of England",
+    "Henry Tudor",
+    "Henry VII"
+   ],
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-26a326",
+   "person": "Mumtaz Mahal",
+   "location": "Mughal Empire",
+   "date": "1612 CE",
+   "answers": [
+    "Shah Jahan"
+   ],
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-aba28f",
+   "person": "Amytis of Media",
+   "location": "Neo-Babylonian Empire",
+   "date": "c. 605 BCE",
+   "answers": [
+    "Nebuchadnezzar II",
+    "Nebuchadnezzar"
+   ],
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-2d197f",
+   "person": "Gorgo, Queen of Sparta",
+   "location": "Sparta",
+   "date": "c. 500 BCE",
+   "answers": [
+    "Leonidas I",
+    "Leonidas"
+   ],
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-b64903",
+   "person": "Apama",
+   "location": "Seleucid Empire",
+   "date": "324 BCE",
+   "answers": [
+    "Seleucus I Nicator",
+    "Seleucus I",
+    "Seleucus Nicator",
+    "Nicator"
+   ],
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-506d4f",
+   "person": "Faustina the Elder",
+   "location": "Roman Empire",
+   "date": "c. 110 CE",
+   "answers": [
+    "Antoninus Pius",
+    "Pius"
+   ],
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-006e66",
+   "person": "Aelia Flaccilla",
+   "location": "Roman Empire",
+   "date": "c. 376 CE",
+   "answers": [
+    "Theodosius I",
+    "Theodosius the Great"
+   ],
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-f0dc61",
+   "person": "Isabella of Hainault",
+   "location": "Kingdom of France",
+   "date": "1180 CE",
+   "answers": [
+    "Philip II of France",
+    "Philip Augustus",
+    "Philip II"
+   ],
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-0a4bd1",
+   "person": "Anne of Bohemia",
+   "location": "Kingdom of England",
+   "date": "1382 CE",
+   "answers": [
+    "Richard II of England",
+    "Richard II"
+   ],
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-647778",
+   "person": "Anne of Austria",
+   "location": "Kingdom of France",
+   "date": "1615 CE",
+   "answers": [
+    "Louis XIII of France",
+    "Louis XIII"
+   ],
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-39a384",
+   "person": "Mary of Modena",
+   "location": "Kingdom of England",
+   "date": "1673 CE",
+   "answers": [
+    "James II of England",
+    "James II",
+    "James VII"
+   ],
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-ac6519",
+   "person": "Lady Sun",
+   "location": "Han dynasty",
+   "date": "209 CE",
+   "answers": [
+    "Liu Bei",
+    "Sun Shangxiang"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-1f5816",
+   "person": "Helena",
+   "location": "Roman Empire",
+   "date": "355 CE",
+   "answers": [
+    "Julian",
+    "Julian the Apostate"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-893eae",
+   "person": "Fabia Eudokia",
+   "location": "Byzantine Empire",
+   "date": "610 CE",
+   "answers": [
+    "Heraclius"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-fc629a",
+   "person": "Martina",
+   "location": "Byzantine Empire",
+   "date": "c. 613 CE",
+   "answers": [
+    "Heraclius"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-ad0e7a",
+   "person": "Bertha of Savoy",
+   "location": "Holy Roman Empire",
+   "date": "1066 CE",
+   "answers": [
+    "Henry IV, Holy Roman Emperor",
+    "Henry IV"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-3d57d2",
+   "person": "Matilda of Scotland",
+   "location": "Kingdom of England",
+   "date": "1100 CE",
+   "answers": [
+    "Henry I of England",
+    "Henry Beauclerc",
+    "Henry I"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-4800e2",
+   "person": "Joan I of Navarre",
+   "location": "Kingdom of France",
+   "date": "1284 CE",
+   "answers": [
+    "Philip IV of France",
+    "Philip the Fair",
+    "Philip IV"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-fc6ab9",
+   "person": "Elizabeth de Burgh",
+   "location": "Kingdom of Scotland",
+   "date": "1302 CE",
+   "answers": [
+    "Robert the Bruce",
+    "Robert I of Scotland",
+    "Bruce"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-4514bf",
+   "person": "Isabella of France",
+   "location": "Kingdom of England",
+   "date": "1308 CE",
+   "answers": [
+    "Edward II of England",
+    "Edward II"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-1f7a3b",
+   "person": "Jadwiga of Poland",
+   "location": "Kingdom of Poland",
+   "date": "1386 CE",
+   "answers": [
+    "Władysław II Jagiełło",
+    "Jogaila",
+    "Wladyslaw Jagiello",
+    "Jagiełło"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-38b209",
+   "person": "Margaret of Anjou",
+   "location": "Kingdom of England",
+   "date": "1445 CE",
+   "answers": [
+    "Henry VI of England",
+    "Henry VI"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-aa6487",
+   "person": "Elizabeth Woodville",
+   "location": "Kingdom of England",
+   "date": "1464 CE",
+   "answers": [
+    "Edward IV of England",
+    "Edward IV"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-5790ec",
+   "person": "Sophia Palaiologina",
+   "location": "Grand Duchy of Moscow",
+   "date": "1472 CE",
+   "answers": [
+    "Ivan III of Russia",
+    "Ivan the Great",
+    "Ivan III"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-1c7993",
+   "person": "Catherine de' Medici",
+   "location": "Kingdom of France",
+   "date": "1533 CE",
+   "answers": [
+    "Henry II of France",
+    "Henry II"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-444ab5",
+   "person": "Sophia Dorothea of Celle",
+   "location": "Electorate of Hanover",
+   "date": "1682 CE",
+   "answers": [
+    "George I of Great Britain",
+    "George I"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-975adb",
+   "person": "Elisabeth Farnese",
+   "location": "Spanish Empire",
+   "date": "1714 CE",
+   "answers": [
+    "Philip V of Spain",
+    "Philip V"
+   ],
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-ed88c9",
+   "person": "Wei Zifu",
+   "location": "Han dynasty",
+   "date": "c. 139 BCE",
+   "answers": [
+    "Emperor Wu of Han",
+    "Han Wudi",
+    "Wudi"
+   ],
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-7bdefb",
+   "person": "Flavia Maximiana Theodora",
+   "location": "Roman Empire",
+   "date": "c. 289 CE",
+   "answers": [
+    "Constantius Chlorus",
+    "Constantius I",
+    "Chlorus"
+   ],
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-3ab358",
+   "person": "Maysun bint Bahdal",
+   "location": "Umayyad Caliphate",
+   "date": "c. 650 CE",
+   "answers": [
+    "Muawiyah I",
+    "Muawiya"
+   ],
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-fd5871",
+   "person": "Judith of Bavaria",
+   "location": "Carolingian Empire",
+   "date": "819 CE",
+   "answers": [
+    "Louis the Pious",
+    "Louis I"
+   ],
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-647019",
+   "person": "Irene Doukaina",
+   "location": "Byzantine Empire",
+   "date": "1078 CE",
+   "answers": [
+    "Alexios I Komnenos",
+    "Alexius I Comnenus",
+    "Alexios Komnenos",
+    "Komnenos",
+    "Alexius Comnenus"
+   ],
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-8284ff",
+   "person": "Eleanor of Provence",
+   "location": "Kingdom of England",
+   "date": "1236 CE",
+   "answers": [
+    "Henry III of England",
+    "Henry III"
+   ],
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-5bab50",
+   "person": "Mary de Bohun",
+   "location": "Kingdom of England",
+   "date": "1380 CE",
+   "answers": [
+    "Henry IV of England",
+    "Henry Bolingbroke",
+    "Henry IV"
+   ],
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-da73d0",
+   "person": "Joan of Navarre",
+   "location": "Kingdom of England",
+   "date": "1403 CE",
+   "answers": [
+    "Henry IV of England",
+    "Henry Bolingbroke",
+    "Henry IV"
+   ],
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-45d1d2",
+   "person": "Charlotte of Savoy",
+   "location": "Kingdom of France",
+   "date": "1451 CE",
+   "answers": [
+    "Louis XI of France",
+    "Louis XI"
+   ],
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-44688e",
+   "person": "Beatrice of Naples",
+   "location": "Kingdom of Hungary",
+   "date": "1476 CE",
+   "answers": [
+    "Matthias Corvinus",
+    "Corvinus"
+   ],
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-ad8475",
+   "person": "Nur Jahan",
+   "location": "Mughal Empire",
+   "date": "1611 CE",
+   "answers": [
+    "Jahangir"
+   ],
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-9f6437",
+   "person": "Mariana of Austria",
+   "location": "Spanish Empire",
+   "date": "1649 CE",
+   "answers": [
+    "Philip IV of Spain",
+    "Philip IV"
+   ],
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-8e8a37",
+   "person": "Prince George of Denmark",
+   "location": "Kingdom of England",
+   "date": "1683 CE",
+   "answers": [
+    "Anne, Queen of Great Britain",
+    "Queen Anne"
+   ],
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-3eabf5",
+   "person": "Caroline of Ansbach",
+   "location": "Electorate of Hanover",
+   "date": "1705 CE",
+   "answers": [
+    "George II of Great Britain",
+    "George II"
+   ],
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-6b218c",
+   "person": "Empress Zhangsun",
+   "location": "Tang dynasty",
+   "date": "613 CE",
+   "answers": [
+    "Emperor Taizong of Tang",
+    "Tang Taizong",
+    "Li Shimin",
+    "Emperor Taizong"
+   ],
+   "fame": 80,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-546e26",
+   "person": "Bertrada of Laon",
+   "location": "Frankish Kingdom",
+   "date": "c. 744 CE",
+   "answers": [
+    "Pepin the Short",
+    "Pippin the Short",
+    "Pepin"
+   ],
+   "fame": 80,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-e99976",
+   "person": "Ingegerd Olofsdotter",
+   "location": "Kievan Rus'",
+   "date": "1019 CE",
+   "answers": [
+    "Yaroslav the Wise",
+    "Yaroslav I",
+    "Yaroslav"
+   ],
+   "fame": 80,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-1d7f1d",
+   "person": "Marie of Anjou",
+   "location": "Kingdom of France",
+   "date": "1422 CE",
+   "answers": [
+    "Charles VII of France",
+    "Charles VII"
+   ],
+   "fame": 80,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-864606",
+   "person": "Eleonora Gonzaga",
+   "location": "Holy Roman Empire",
+   "date": "1622 CE",
+   "answers": [
+    "Ferdinand II, Holy Roman Emperor",
+    "Ferdinand II"
+   ],
+   "fame": 80,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-7d2994",
+   "person": "Louise of Lorraine",
+   "location": "Kingdom of France",
+   "date": "1575 CE",
+   "answers": [
+    "Henry III of France",
+    "Henry III"
+   ],
+   "fame": 77,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-e37708",
+   "person": "Matilda of Boulogne",
+   "location": "Kingdom of England",
+   "date": "1125 CE",
+   "answers": [
+    "Stephen of England",
+    "King Stephen"
+   ],
+   "fame": 75,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-299c44",
+   "person": "Mara Branković",
+   "location": "Ottoman Empire",
+   "date": "1435 CE",
+   "answers": [
+    "Murad II"
+   ],
+   "fame": 75,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-0cb33b",
+   "person": "Margaret of York",
+   "location": "Duchy of Burgundy",
+   "date": "1468 CE",
+   "answers": [
+    "Charles the Bold"
+   ],
+   "fame": 75,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-1fe156",
+   "person": "Arsinoe II",
+   "location": "Ptolemaic Kingdom",
+   "date": "c. 273 BCE",
+   "answers": [
+    "Ptolemy II Philadelphus",
+    "Ptolemy II",
+    "Ptolemy Philadelphus",
+    "Philadelphus"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-33faff",
+   "person": "Aelia Eudocia",
+   "location": "Eastern Roman Empire",
+   "date": "421 CE",
+   "answers": [
+    "Theodosius II"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-8390a9",
+   "person": "Ermentrude of Orléans",
+   "location": "West Francia",
+   "date": "842 CE",
+   "answers": [
+    "Charles the Bald"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-db0751",
+   "person": "Matilda of Ringelheim",
+   "location": "East Francia",
+   "date": "909 CE",
+   "answers": [
+    "Henry the Fowler",
+    "Henry I of Germany"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-cf9fde",
+   "person": "Theophanu",
+   "location": "Holy Roman Empire",
+   "date": "972 CE",
+   "answers": [
+    "Otto II",
+    "Otto II, Holy Roman Emperor"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-fb0c22",
+   "person": "Agnes of Poitou",
+   "location": "Holy Roman Empire",
+   "date": "1043 CE",
+   "answers": [
+    "Henry III, Holy Roman Emperor",
+    "Henry III"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-5b5c9b",
+   "person": "Adela of Champagne",
+   "location": "Kingdom of France",
+   "date": "1160 CE",
+   "answers": [
+    "Louis VII of France",
+    "Louis VII"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-aeeceb",
+   "person": "Beatrice of Provence",
+   "location": "Kingdom of Sicily",
+   "date": "1246 CE",
+   "answers": [
+    "Charles of Anjou",
+    "Charles I of Anjou"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-166c31",
+   "person": "Joanna of Bourbon",
+   "location": "Kingdom of France",
+   "date": "1350 CE",
+   "answers": [
+    "Charles V of France",
+    "Charles the Wise",
+    "Charles V"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-f7f242",
+   "person": "Isabeau of Bavaria",
+   "location": "Kingdom of France",
+   "date": "1385 CE",
+   "answers": [
+    "Charles VI of France",
+    "Charles the Mad",
+    "Charles VI"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-c30882",
+   "person": "Joan of France",
+   "location": "Kingdom of France",
+   "date": "1476 CE",
+   "answers": [
+    "Louis XII of France",
+    "Louis XII"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-e6884e",
+   "person": "Anne of Brittany",
+   "location": "Kingdom of France",
+   "date": "1491 CE",
+   "answers": [
+    "Charles VIII of France",
+    "Charles VIII"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-2cf9f5",
+   "person": "Mary, Queen of Scots",
+   "location": "Kingdom of France",
+   "date": "1558 CE",
+   "answers": [
+    "Francis II of France",
+    "Francis II"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-c7ed6e",
+   "person": "Elisabeth of Austria",
+   "location": "Kingdom of France",
+   "date": "1570 CE",
+   "answers": [
+    "Charles IX of France",
+    "Charles IX"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-8e834c",
+   "person": "Kösem Sultan",
+   "location": "Ottoman Empire",
+   "date": "c. 1605 CE",
+   "answers": [
+    "Ahmed I"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-d3f111",
+   "person": "Maria Feodorovna",
+   "location": "Russian Empire",
+   "date": "1776 CE",
+   "answers": [
+    "Paul I of Russia",
+    "Paul I"
+   ],
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-850ddd",
+   "person": "Joan the Lame",
+   "location": "Kingdom of France",
+   "date": "1313 CE",
+   "answers": [
+    "Philip VI of France",
+    "Philip VI"
+   ],
+   "fame": 65,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-388910",
+   "person": "Sophonisba",
+   "location": "Numidia",
+   "date": "203 BCE",
+   "answers": [
+    "Masinissa"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-b20ae8",
+   "person": "Lucilla",
+   "location": "Roman Empire",
+   "date": "164 CE",
+   "answers": [
+    "Lucius Verus",
+    "Verus"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-1f6300",
+   "person": "Constantia",
+   "location": "Roman Empire",
+   "date": "313 CE",
+   "answers": [
+    "Licinius"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-b5b958",
+   "person": "Eusebia",
+   "location": "Roman Empire",
+   "date": "353 CE",
+   "answers": [
+    "Constantius II"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-0e362c",
+   "person": "Justina",
+   "location": "Roman Empire",
+   "date": "c. 370 CE",
+   "answers": [
+    "Valentinian I"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-9f635a",
+   "person": "Aelia Eudoxia",
+   "location": "Eastern Roman Empire",
+   "date": "395 CE",
+   "answers": [
+    "Arcadius"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-264d17",
+   "person": "Licinia Eudoxia",
+   "location": "Western Roman Empire",
+   "date": "437 CE",
+   "answers": [
+    "Valentinian III"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-ea06da",
+   "person": "Constantina",
+   "location": "Byzantine Empire",
+   "date": "582 CE",
+   "answers": [
+    "Maurice"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-1e24d4",
+   "person": "Yang Guifei",
+   "location": "Tang dynasty",
+   "date": "745 CE",
+   "answers": [
+    "Emperor Xuanzong of Tang",
+    "Tang Xuanzong",
+    "Li Longji",
+    "Emperor Xuanzong"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-d95c5a",
+   "person": "Eudokia Ingerina",
+   "location": "Byzantine Empire",
+   "date": "c. 865 CE",
+   "answers": [
+    "Basil I",
+    "Basil the Macedonian"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-970e1e",
+   "person": "Olga of Kiev",
+   "location": "Kievan Rus'",
+   "date": "903 CE",
+   "answers": [
+    "Igor of Kiev",
+    "Igor"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-909149",
+   "person": "Anne of Kiev",
+   "location": "Kingdom of France",
+   "date": "1051 CE",
+   "answers": [
+    "Henry I of France",
+    "Henry I"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-6eb393",
+   "person": "Saint Margaret of Scotland",
+   "location": "Kingdom of Scotland",
+   "date": "c. 1070 CE",
+   "answers": [
+    "Malcolm III",
+    "Malcolm Canmore"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-ac9c83",
+   "person": "Empress Matilda",
+   "location": "Holy Roman Empire",
+   "date": "1114 CE",
+   "answers": [
+    "Henry V, Holy Roman Emperor",
+    "Henry V"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-763559",
+   "person": "Constance, Queen of Sicily",
+   "location": "Holy Roman Empire",
+   "date": "1186 CE",
+   "answers": [
+    "Henry VI, Holy Roman Emperor",
+    "Henry VI"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-0f47de",
+   "person": "Blanche of Castile",
+   "location": "Kingdom of France",
+   "date": "1200 CE",
+   "answers": [
+    "Louis VIII of France",
+    "Louis the Lion",
+    "Louis VIII"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-c8705b",
+   "person": "Theodora Doukaina Vatatzina",
+   "location": "Empire of Nicaea",
+   "date": "1253 CE",
+   "answers": [
+    "Michael VIII Palaiologos",
+    "Michael VIII",
+    "Michael Palaiologos",
+    "Palaiologos"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-47563b",
+   "person": "Bonne of Luxembourg",
+   "location": "Kingdom of France",
+   "date": "1332 CE",
+   "answers": [
+    "John II of France",
+    "John the Good",
+    "John II"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-2f6862",
+   "person": "Elizabeth Stuart",
+   "location": "Electoral Palatinate",
+   "date": "1613 CE",
+   "answers": [
+    "Frederick V of the Palatinate",
+    "Frederick V",
+    "Winter King"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-3815a3",
+   "person": "Natalya Naryshkina",
+   "location": "Tsardom of Russia",
+   "date": "1671 CE",
+   "answers": [
+    "Alexis of Russia",
+    "Alexei Mikhailovich",
+    "Alexis"
+   ],
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-1a84d7",
+   "person": "Gruoch",
+   "location": "Kingdom of Scotland",
+   "date": "c. 1032 CE",
+   "answers": [
+    "Macbeth",
+    "Macbeth of Scotland"
+   ],
+   "fame": 56,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-2dffe9",
+   "person": "Pulcheria",
+   "location": "Eastern Roman Empire",
+   "date": "450 CE",
+   "answers": [
+    "Marcian"
+   ],
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-43d567",
+   "person": "Ariadne",
+   "location": "Eastern Roman Empire",
+   "date": "c. 466 CE",
+   "answers": [
+    "Zeno"
+   ],
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-909871",
+   "person": "Princess Wencheng",
+   "location": "Tibetan Empire",
+   "date": "641 CE",
+   "answers": [
+    "Songtsen Gampo",
+    "Gampo"
+   ],
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-c7fca8",
+   "person": "Ermengarde of Tours",
+   "location": "Carolingian Empire",
+   "date": "821 CE",
+   "answers": [
+    "Lothair I",
+    "Lothar I"
+   ],
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-f55e40",
+   "person": "Theophano Martinakia",
+   "location": "Byzantine Empire",
+   "date": "882 CE",
+   "answers": [
+    "Leo VI the Wise",
+    "Leo VI"
+   ],
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-fddb2c",
+   "person": "Zoe Karbonopsina",
+   "location": "Byzantine Empire",
+   "date": "c. 905 CE",
+   "answers": [
+    "Leo VI the Wise",
+    "Leo VI"
+   ],
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-509fb7",
+   "person": "Theophano",
+   "location": "Byzantine Empire",
+   "date": "963 CE",
+   "answers": [
+    "Nikephoros II Phokas",
+    "Nikephoros II",
+    "Nikephoros Phokas",
+    "Phokas"
+   ],
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-0bdaae",
+   "person": "Bertha of Holland",
+   "location": "Kingdom of France",
+   "date": "1072 CE",
+   "answers": [
+    "Philip I of France",
+    "Philip I"
+   ],
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-1638b0",
+   "person": "Isabella of Aragon",
+   "location": "Kingdom of France",
+   "date": "1262 CE",
+   "answers": [
+    "Philip III of France",
+    "Philip the Bold",
+    "Philip III"
+   ],
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-21cea6",
+   "person": "Berenice II",
+   "location": "Ptolemaic Kingdom",
+   "date": "246 BCE",
+   "answers": [
+    "Ptolemy III Euergetes",
+    "Ptolemy III",
+    "Ptolemy Euergetes",
+    "Euergetes"
+   ],
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-58c2aa",
+   "person": "Lady Zhen",
+   "location": "Han dynasty",
+   "date": "c. 204 CE",
+   "answers": [
+    "Cao Pi"
+   ],
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-08723b",
+   "person": "Sophia",
+   "location": "Byzantine Empire",
+   "date": "c. 545 CE",
+   "answers": [
+    "Justin II"
+   ],
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-ae4479",
+   "person": "Bertha of Kent",
+   "location": "Kingdom of Kent",
+   "date": "c. 580 CE",
+   "answers": [
+    "Æthelberht of Kent",
+    "Ethelbert of Kent",
+    "Æthelberht"
+   ],
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-68623a",
+   "person": "Wu Zetian",
+   "location": "Tang dynasty",
+   "date": "655 CE",
+   "answers": [
+    "Emperor Gaozong of Tang",
+    "Tang Gaozong",
+    "Li Zhi",
+    "Emperor Gaozong"
+   ],
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-ff5d68",
+   "person": "Tzitzak",
+   "location": "Byzantine Empire",
+   "date": "732 CE",
+   "answers": [
+    "Constantine V"
+   ],
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-2ef454",
+   "person": "Al-Khayzuran",
+   "location": "Abbasid Caliphate",
+   "date": "c. 775 CE",
+   "answers": [
+    "Al-Mahdi"
+   ],
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-22dff9",
+   "person": "Theodora the Armenian",
+   "location": "Byzantine Empire",
+   "date": "830 CE",
+   "answers": [
+    "Theophilos"
+   ],
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-54ca0d",
+   "person": "Ælfthryth",
+   "location": "Kingdom of England",
+   "date": "964 CE",
+   "answers": [
+    "Edgar the Peaceful",
+    "Edgar of England",
+    "Edgar"
+   ],
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-708265",
+   "person": "Sibylla, Queen of Jerusalem",
+   "location": "Kingdom of Jerusalem",
+   "date": "1180 CE",
+   "answers": [
+    "Guy of Lusignan",
+    "Guy"
+   ],
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-c64be1",
+   "person": "Isabella I of Jerusalem",
+   "location": "Kingdom of Jerusalem",
+   "date": "1190 CE",
+   "answers": [
+    "Conrad of Montferrat"
+   ],
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-dfe1a1",
+   "person": "Jeanne d'Évreux",
+   "location": "Kingdom of France",
+   "date": "1325 CE",
+   "answers": [
+    "Charles IV of France",
+    "Charles the Fair",
+    "Charles IV"
+   ],
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-74b9a7",
+   "person": "Catherine Jagiellon",
+   "location": "Kingdom of Sweden",
+   "date": "1562 CE",
+   "answers": [
+    "John III of Sweden",
+    "John III"
+   ],
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-91bf26",
+   "person": "Maria Carolina of Austria",
+   "location": "Kingdom of Naples",
+   "date": "1768 CE",
+   "answers": [
+    "Ferdinand I of the Two Sicilies",
+    "Ferdinand IV of Naples",
+    "Ferdinand I"
+   ],
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-c2d394",
+   "person": "Ladice of Cyrene",
+   "location": "Ancient Egypt",
+   "date": "c. 548 BCE",
+   "answers": [
+    "Amasis II",
+    "Ahmose II"
+   ],
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-eff766",
+   "person": "Parysatis",
+   "location": "Achaemenid Empire",
+   "date": "c. 440 BCE",
+   "answers": [
+    "Darius II"
+   ],
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-fdd917",
+   "person": "Cleopatra I Syra",
+   "location": "Ptolemaic Kingdom",
+   "date": "193 BCE",
+   "answers": [
+    "Ptolemy V Epiphanes",
+    "Ptolemy V",
+    "Ptolemy Epiphanes",
+    "Epiphanes"
+   ],
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-13e9fc",
+   "person": "Zenobia",
+   "location": "Palmyrene Empire",
+   "date": "c. 258 CE",
+   "answers": [
+    "Odaenathus"
+   ],
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-236abc",
+   "person": "Radegund",
+   "location": "Frankish Kingdom",
+   "date": "c. 540 CE",
+   "answers": [
+    "Chlothar I",
+    "Clotaire I"
+   ],
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-1582d0",
+   "person": "Fredegund",
+   "location": "Neustria",
+   "date": "c. 568 CE",
+   "answers": [
+    "Chilperic I"
+   ],
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-fea580",
+   "person": "Æthelburh of Kent",
+   "location": "Kingdom of Northumbria",
+   "date": "625 CE",
+   "answers": [
+    "Edwin of Northumbria",
+    "Edwin"
+   ],
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-a4fdd4",
+   "person": "Osburh",
+   "location": "Kingdom of Wessex",
+   "date": "c. 830 CE",
+   "answers": [
+    "Æthelwulf",
+    "Ethelwulf"
+   ],
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-119d74",
+   "person": "Judith of Flanders",
+   "location": "Kingdom of Wessex",
+   "date": "856 CE",
+   "answers": [
+    "Æthelwulf",
+    "Ethelwulf"
+   ],
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-3b2e85",
+   "person": "Elisabeth of Bavaria",
+   "location": "Holy Roman Empire",
+   "date": "1246 CE",
+   "answers": [
+    "Conrad IV of Germany",
+    "Conrad IV"
+   ],
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-a77b00",
+   "person": "Mandane of Media",
+   "location": "Persis",
+   "date": "c. 600 BCE",
+   "answers": [
+    "Cambyses I"
+   ],
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-64e030",
+   "person": "Cleopatra II",
+   "location": "Ptolemaic Kingdom",
+   "date": "c. 175 BCE",
+   "answers": [
+    "Ptolemy VI Philometor",
+    "Ptolemy VI",
+    "Ptolemy Philometor",
+    "Philometor"
+   ],
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-3fe456",
+   "person": "Galla Placidia",
+   "location": "Visigothic Kingdom",
+   "date": "414 CE",
+   "answers": [
+    "Ataulf",
+    "Athaulf"
+   ],
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-ab0727",
+   "person": "Brunhilda of Austrasia",
+   "location": "Austrasia",
+   "date": "567 CE",
+   "answers": [
+    "Sigebert I"
+   ],
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-b98d23",
+   "person": "Balthild",
+   "location": "Neustria",
+   "date": "c. 648 CE",
+   "answers": [
+    "Clovis II"
+   ],
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-e1c6c4",
+   "person": "Irene of Athens",
+   "location": "Byzantine Empire",
+   "date": "769 CE",
+   "answers": [
+    "Leo IV the Khazar",
+    "Leo IV"
+   ],
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-a848a4",
+   "person": "Gerberga of Saxony",
+   "location": "West Francia",
+   "date": "939 CE",
+   "answers": [
+    "Louis IV of France",
+    "Louis d'Outremer",
+    "Louis IV"
+   ],
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-a17370",
+   "person": "Zoë Porphyrogenita",
+   "location": "Byzantine Empire",
+   "date": "1028 CE",
+   "answers": [
+    "Romanos III Argyros",
+    "Romanos III",
+    "Romanos Argyros",
+    "Argyros"
+   ],
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-5a8c75",
+   "person": "Joan of England",
+   "location": "Kingdom of Sicily",
+   "date": "1177 CE",
+   "answers": [
+    "William II of Sicily",
+    "William the Good",
+    "William II"
+   ],
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-cac6ec",
+   "person": "Anna of Savoy",
+   "location": "Byzantine Empire",
+   "date": "1326 CE",
+   "answers": [
+    "Andronikos III Palaiologos",
+    "Andronikos III",
+    "Andronikos Palaiologos",
+    "Palaiologos"
+   ],
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-e8a0e5",
+   "person": "Margaret I of Denmark",
+   "location": "Kingdom of Norway",
+   "date": "1363 CE",
+   "answers": [
+    "Haakon VI of Norway",
+    "Haakon VI"
+   ],
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-2a7723",
+   "person": "Cleopatra Thea",
+   "location": "Seleucid Empire",
+   "date": "150 BCE",
+   "answers": [
+    "Alexander Balas",
+    "Balas"
+   ],
+   "fame": 35,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-444259",
+   "person": "Empress He",
+   "location": "Han dynasty",
+   "date": "180 CE",
+   "answers": [
+    "Emperor Ling of Han",
+    "Han Lingdi",
+    "Emperor Ling"
+   ],
+   "fame": 35,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-6dc25a",
+   "person": "Theodelinda",
+   "location": "Lombard Kingdom",
+   "date": "589 CE",
+   "answers": [
+    "Authari"
+   ],
+   "fame": 35,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-b61c68",
+   "person": "Shajar al-Durr",
+   "location": "Mamluk Sultanate",
+   "date": "1250 CE",
+   "answers": [
+    "Aybak",
+    "Izz al-Din Aybak",
+    "Izz Aybak"
+   ],
+   "fame": 35,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "m-027c1f",
+   "person": "Empress Deng Sui",
+   "location": "Han dynasty",
+   "date": "102 CE",
+   "answers": [
+    "Emperor He of Han",
+    "Han Hedi"
+   ],
+   "fame": 30,
+   "fameEstimated": true,
+   "source": "hand"
+  }
+ ]
+}

@@ -1,0 +1,572 @@
+[
+ {
+  "": "1",
+  "person": "Q33391",
+  "personLabel": "Leon Trotsky",
+  "killedBy": "Ramón Mercader | Joseph Stalin",
+  "year": "1940",
+  "fame": "281",
+  "victimFame": "187",
+  "realm": "Mexico | Soviet Union | Russian Socialist Federative Soviet Republic | Ukrainian Soviet Socialist Republic | Russian Empire"
+ },
+ {
+  "": "2",
+  "person": "Q184549",
+  "personLabel": "Licinius",
+  "killedBy": "Constantine the Great",
+  "year": "325",
+  "fame": "161",
+  "victimFame": "69",
+  "realm": "Ancient Rome"
+ },
+ {
+  "": "3",
+  "person": "Q43063",
+  "personLabel": "Archduke Franz Ferdinand of Austria",
+  "killedBy": "Gavrilo Princip",
+  "year": "1914",
+  "fame": "100",
+  "victimFame": "107",
+  "realm": "Cisleithania | Austrian Empire"
+ },
+ {
+  "": "4",
+  "person": "Q183089",
+  "personLabel": "Geta",
+  "killedBy": "Caracalla",
+  "year": "211",
+  "fame": "89",
+  "victimFame": "67",
+  "realm": "Ancient Rome"
+ },
+ {
+  "": "5",
+  "person": "Q178903",
+  "personLabel": "Alexander Hamilton",
+  "killedBy": "Aaron Burr",
+  "year": "1804",
+  "fame": "76",
+  "victimFame": "107",
+  "realm": "United States"
+ },
+ {
+  "": "6",
+  "person": "Q1048",
+  "personLabel": "Julius Caesar",
+  "killedBy": "Decimus Junius Brutus Albinus | Gaius Cassius Longinus | Publius Servilius Casca | Tillius Cimber | Marcus Junius Brutus",
+  "year": "-43",
+  "fame": "76",
+  "victimFame": "285",
+  "realm": "Ancient Rome"
+ },
+ {
+  "": "7",
+  "person": "Q9696",
+  "personLabel": "John F. Kennedy",
+  "killedBy": "Lee Harvey Oswald | James Files",
+  "year": "1963",
+  "fame": "75",
+  "victimFame": "252",
+  "realm": "United States"
+ },
+ {
+  "": "8",
+  "person": "Q185476",
+  "personLabel": "Aëtius",
+  "killedBy": "Valentinian III",
+  "year": "454",
+  "fame": "67",
+  "victimFame": "64",
+  "realm": "Ancient Rome"
+ },
+ {
+  "": "9",
+  "person": "Q91",
+  "personLabel": "Abraham Lincoln",
+  "killedBy": "John Wilkes Booth",
+  "year": "1865",
+  "fame": "63",
+  "victimFame": "297",
+  "realm": "United States"
+ },
+ {
+  "": "10",
+  "person": "Q193506",
+  "personLabel": "Cato the Younger",
+  "killedBy": "Cato the Younger",
+  "year": "-45",
+  "fame": "62",
+  "victimFame": "62",
+  "realm": "Ancient Rome"
+ },
+ {
+  "": "11",
+  "person": "Q122290",
+  "personLabel": "Jean-Paul Marat",
+  "killedBy": "Charlotte Corday",
+  "year": "1793",
+  "fame": "57",
+  "victimFame": "87",
+  "realm": "French First Republic"
+ },
+ {
+  "": "12",
+  "person": "Q25310",
+  "personLabel": "Robert F. Kennedy",
+  "killedBy": "Sirhan Sirhan",
+  "year": "1968",
+  "fame": "40",
+  "victimFame": "100",
+  "realm": "United States"
+ },
+ {
+  "": "13",
+  "person": "Q35041",
+  "personLabel": "William McKinley",
+  "killedBy": "Leon Czolgosz",
+  "year": "1901",
+  "fame": "37",
+  "victimFame": "142",
+  "realm": "Spanish Empire | United States"
+ },
+ {
+  "": "14",
+  "person": "Q34060",
+  "personLabel": "Yitzhak Rabin",
+  "killedBy": "Yigal Amir",
+  "year": "1995",
+  "fame": "35",
+  "victimFame": "116",
+  "realm": "Israel"
+ },
+ {
+  "": "15",
+  "person": "Q8467",
+  "personLabel": "Umar ibn Al-Khattāb",
+  "killedBy": "abu lulu majousi",
+  "year": "644",
+  "fame": "35",
+  "victimFame": "154",
+  "realm": "Rashidun Caliphate"
+ },
+ {
+  "": "16",
+  "person": "Q184176",
+  "personLabel": "Seleucus I Nicator",
+  "killedBy": "Ptolemy Ceraunus",
+  "year": "-280",
+  "fame": "35",
+  "victimFame": "74",
+  "realm": "Seleucid Empire"
+ },
+ {
+  "": "17",
+  "person": "Q150782",
+  "personLabel": "Empress Elisabeth of Austria",
+  "killedBy": "Luigi Lucheni",
+  "year": "1898",
+  "fame": "33",
+  "victimFame": "85",
+  "realm": "Margraviate of Austria | Kingdom of Hungary | Archduchy of Austria | Duchy of Austria | Austrian Empire | Kingdom of Bohemia | Principality of Hungary | Duchy of Bohemia"
+ },
+ {
+  "": "18",
+  "person": "Q153688",
+  "personLabel": "Umberto I of Italy",
+  "killedBy": "Gaetano Bresci",
+  "year": "1900",
+  "fame": "32",
+  "victimFame": "76",
+  "realm": "Kingdom of Italy"
+ },
+ {
+  "": "19",
+  "person": "Q60039",
+  "personLabel": "Reinhard Heydrich",
+  "killedBy": "Jozef Gabčík | Jan Kubiš",
+  "year": "1942",
+  "fame": "32",
+  "victimFame": "81",
+  "realm": "Nazi Germany"
+ },
+ {
+  "": "20",
+  "person": "Q141829",
+  "personLabel": "Lavrentiy Beria",
+  "killedBy": "Pavel Batitsky",
+  "year": "1953",
+  "fame": "31",
+  "victimFame": "81",
+  "realm": "Soviet Union | Communist Party of the Soviet Union"
+ },
+ {
+  "": "21",
+  "person": "Q936976",
+  "personLabel": "Henry IV of France",
+  "killedBy": "François Ravaillac",
+  "year": "1610",
+  "fame": "31",
+  "victimFame": "105",
+  "realm": "Kingdom of France | Andorra"
+ },
+ {
+  "": "22",
+  "person": "Q34597",
+  "personLabel": "James Abram Garfield",
+  "killedBy": "Charles J. Guiteau",
+  "year": "1881",
+  "fame": "28",
+  "victimFame": "148",
+  "realm": "United States | Ohio"
+ },
+ {
+  "": "23",
+  "person": "Q7200",
+  "personLabel": "Alexander Pushkin",
+  "killedBy": "Georges-Charles de Heeckeren d'Anthès",
+  "year": "1837",
+  "fame": "26",
+  "victimFame": "245",
+  "realm": "Russian Empire"
+ },
+ {
+  "": "24",
+  "person": "Q130650",
+  "personLabel": "Philip II of Macedon",
+  "killedBy": "Pausanias of Orestis",
+  "year": "-335",
+  "fame": "26",
+  "victimFame": "93",
+  "realm": "Macedonia"
+ },
+ {
+  "": "25",
+  "person": "Q14356",
+  "personLabel": "Park Chung-hee",
+  "killedBy": "Kim Jae-gyu",
+  "year": "1979",
+  "fame": "25",
+  "victimFame": "100",
+  "realm": "South Korea"
+ },
+ {
+  "": "26",
+  "person": "Q53448",
+  "personLabel": "Henry III of France",
+  "killedBy": "Jacques Clément",
+  "year": "1589",
+  "fame": "24",
+  "victimFame": "77",
+  "realm": "Kingdom of France | Duchy of Anjou"
+ },
+ {
+  "": "27",
+  "person": "Q78454",
+  "personLabel": "William the Silent",
+  "killedBy": "Balthasar Gérard",
+  "year": "1584",
+  "fame": "24",
+  "victimFame": "83",
+  "realm": "Dutch Republic"
+ },
+ {
+  "": "28",
+  "person": "Q39619",
+  "personLabel": "Alī ibn Abī Ṭālib",
+  "killedBy": "Abd al-Rahman ibn Muljam",
+  "year": "661",
+  "fame": "22",
+  "victimFame": "152",
+  "realm": "Rashidun Caliphate"
+ },
+ {
+  "": "29",
+  "person": "Q217167",
+  "personLabel": "King Faisal bin Abdulaziz Al Saud",
+  "killedBy": "Faisal bin Musaid",
+  "year": "1975",
+  "fame": "22",
+  "victimFame": "83",
+  "realm": "Saudi Arabia"
+ },
+ {
+  "": "30",
+  "person": "Q5809",
+  "personLabel": "Che Guevara",
+  "killedBy": "Mario Terán",
+  "year": "1967",
+  "fame": "20",
+  "victimFame": "227",
+  "realm": "Argentina | Cuba"
+ },
+ {
+  "": "31",
+  "person": "Q129165",
+  "personLabel": "Xerxes I",
+  "killedBy": "Artabanus",
+  "year": "-464",
+  "fame": "20",
+  "victimFame": "94",
+  "realm": "Sasanian Empire | Parthian Empire | Ancient Egypt | Achaemenid Empire"
+ },
+ {
+  "": "32",
+  "person": "Q212676",
+  "personLabel": "Symon Petliura",
+  "killedBy": "Sholem Schwarzbard",
+  "year": "1926",
+  "fame": "20",
+  "victimFame": "64",
+  "realm": "Ukrainian People's Republic | Ukraine"
+ },
+ {
+  "": "33",
+  "person": "Q12680",
+  "personLabel": "Paul Doumer",
+  "killedBy": "Paul Gorguloff",
+  "year": "1932",
+  "fame": "20",
+  "victimFame": "61",
+  "realm": "France | Andorra"
+ },
+ {
+  "": "34",
+  "person": "Q42013",
+  "personLabel": "Anwar Sadat",
+  "killedBy": "Khalid al-Islambuli",
+  "year": "1981",
+  "fame": "19",
+  "victimFame": "127",
+  "realm": "Egypt"
+ },
+ {
+  "": "35",
+  "person": "Q132345",
+  "personLabel": "Shinzō Abe",
+  "killedBy": "Tetsuya Yamagami",
+  "year": "2022",
+  "fame": "18",
+  "victimFame": "164",
+  "realm": "Japan"
+ },
+ {
+  "": "36",
+  "person": "Q207682",
+  "personLabel": "Sergei Kirov",
+  "killedBy": "Leonid Nikolaev",
+  "year": "1934",
+  "fame": "16",
+  "victimFame": "66",
+  "realm": "Communist Party of the Soviet Union"
+ },
+ {
+  "": "37",
+  "person": "Q30121972",
+  "personLabel": "Charlie Kirk",
+  "killedBy": "Tyler Robinson",
+  "year": "2025",
+  "fame": "16",
+  "victimFame": "86",
+  "realm": "United States"
+ },
+ {
+  "": "38",
+  "person": "Q138487",
+  "personLabel": "Pyotr Stolypin",
+  "killedBy": "Dmitry Bogrov",
+  "year": "1911",
+  "fame": "16",
+  "victimFame": "68",
+  "realm": "Russia"
+ },
+ {
+  "": "39",
+  "person": "Q1434",
+  "personLabel": "Commodus",
+  "killedBy": "Narcissus",
+  "year": "192",
+  "fame": "15",
+  "victimFame": "85",
+  "realm": "Ancient Rome"
+ },
+ {
+  "": "40",
+  "person": "Q189108",
+  "personLabel": "Gratian",
+  "killedBy": "Andragathius",
+  "year": "383",
+  "fame": "14",
+  "victimFame": "61",
+  "realm": "Ancient Rome"
+ },
+ {
+  "": "41",
+  "person": "Q112128",
+  "personLabel": "Husayn ibn Ali",
+  "killedBy": "Shimr ibn Dhi al-Jawshan",
+  "year": "680",
+  "fame": "14",
+  "victimFame": "103",
+  "realm": "Rashidun Caliphate | Umayyad Caliphate"
+ },
+ {
+  "": "42",
+  "person": "Q157131",
+  "personLabel": "Zoran Đinđić",
+  "killedBy": "Zvezdan Jovanović",
+  "year": "2003",
+  "fame": "14",
+  "victimFame": "63",
+  "realm": "Serbia"
+ },
+ {
+  "": "43",
+  "person": "Q103860",
+  "personLabel": "Julius Nepos",
+  "killedBy": "Ovida",
+  "year": "480",
+  "fame": "13",
+  "victimFame": "71",
+  "realm": "Ancient Rome"
+ },
+ {
+  "": "44",
+  "person": "Q12688",
+  "personLabel": "Jean Jaurès",
+  "killedBy": "Raoul Villain",
+  "year": "1914",
+  "fame": "13",
+  "victimFame": "80",
+  "realm": "France"
+ },
+ {
+  "": "45",
+  "person": "Q52930",
+  "personLabel": "Gustav III of Sweden",
+  "killedBy": "Jacob Johan Anckarström",
+  "year": "1792",
+  "fame": "12",
+  "victimFame": "61",
+  "realm": "Sweden"
+ },
+ {
+  "": "46",
+  "person": "Q17142",
+  "personLabel": "George I of Greece",
+  "killedBy": "Alexandros Schinas",
+  "year": "1913",
+  "fame": "10",
+  "victimFame": "66",
+  "realm": "Kingdom of Greece"
+ },
+ {
+  "": "47",
+  "person": "Q28085",
+  "personLabel": "Adolf Eichmann",
+  "killedBy": "Shalom Nagar",
+  "year": "1962",
+  "fame": "8",
+  "victimFame": "94",
+  "realm": "Weimar Republic | Austria | Nazi Germany | Germany"
+ },
+ {
+  "": "48",
+  "person": "Q212732",
+  "personLabel": "Khosrow II",
+  "killedBy": "Mihr Hormozd",
+  "year": "628",
+  "fame": "8",
+  "victimFame": "62",
+  "realm": "Sasanian Empire"
+ },
+ {
+  "": "49",
+  "person": "Q4593",
+  "personLabel": "Rajiv Gandhi",
+  "killedBy": "Thenmozhi Rajaratnam",
+  "year": "1991",
+  "fame": "8",
+  "victimFame": "109",
+  "realm": "India"
+ },
+ {
+  "": "50",
+  "person": "Q1149",
+  "personLabel": "Indira Gandhi",
+  "killedBy": "Satwant Singh | Beant Singh",
+  "year": "1984",
+  "fame": "8",
+  "victimFame": "175",
+  "realm": "India"
+ },
+ {
+  "": "51",
+  "person": "Q192778",
+  "personLabel": "Rafiq Hariri",
+  "killedBy": "Salim Ayyash",
+  "year": "2005",
+  "fame": "7",
+  "victimFame": "67",
+  "realm": "Lebanon"
+ },
+ {
+  "": "52",
+  "person": "Q310592",
+  "personLabel": "Mohammad-Ali Rajai",
+  "killedBy": "Massoud Keshmiri",
+  "year": "1981",
+  "fame": "6",
+  "victimFame": "61",
+  "realm": "Iran"
+ },
+ {
+  "": "53",
+  "person": "Q182914",
+  "personLabel": "Hasan ibn Ali",
+  "killedBy": "Ja'da bint al-Ash'ath",
+  "year": "669",
+  "fame": "4",
+  "victimFame": "80",
+  "realm": "Rashidun Caliphate | Umayyad Caliphate"
+ },
+ {
+  "": "54",
+  "person": "Q185718",
+  "personLabel": "Alexander Kolchak",
+  "killedBy": "Ivan Bursak",
+  "year": "1920",
+  "fame": "1",
+  "victimFame": "75",
+  "realm": "Russian Empire | Russian Republic | Russian State"
+ },
+ {
+  "": "55",
+  "person": "Q1414",
+  "personLabel": "Galba",
+  "killedBy": "Camurius",
+  "year": "69",
+  "fame": "1",
+  "victimFame": "92",
+  "realm": "Ancient Rome"
+ },
+ {
+  "": "56",
+  "person": "Q192780",
+  "personLabel": "Abdullah I of Jordan",
+  "killedBy": "Mustapha Shukri Usho",
+  "year": "1951",
+  "fame": "1",
+  "victimFame": "71",
+  "realm": "Jordan"
+ },
+ {
+  "": "57",
+  "person": "Q200029",
+  "personLabel": "Ahmad Shah Massoud",
+  "killedBy": null,
+  "year": "2001",
+  "fame": "0",
+  "victimFame": "79",
+  "realm": "Afghanistan"
+ }
+]

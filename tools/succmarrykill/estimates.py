@@ -1,0 +1,27 @@
+# Provisional fame (sitelink-like) estimates for hand-curated Kill answers,
+# used only until the kill-answer-fame.sparql results replace them.
+T = {
+ 180: ["Genghis Khan","Elizabeth I","Henry VIII","Vladimir Lenin","Benito Mussolini","Catherine the Great",
+       "William the Conqueror","Mark Antony","Saladin","Timur","Ivan the Terrible","Xerxes I","Oliver Cromwell",
+       "Francisco Pizarro","Hernán Cortés","Augusto Pinochet","Leonid Brezhnev","Nikita Khrushchev","Pompey",
+       "Maximilien Robespierre","Aurangzeb","Akbar","Oda Nobunaga","Tokugawa Ieyasu","Brutus","Herod the Great"],
+ 120: ["Edward I","Edward III","Edward IV","Edward II","Henry VII","Henry IV","Mary I","Charles VII","Louis XIII",
+       "Louis XVIII","Philip IV of France","Cnut the Great","Babur","Toyotomi Hideyoshi","Benito Juárez","Atahualpa",
+       "Harold Godwinson","Macbeth","Robert the Bruce","Theodosius I","Theodoric the Great","Heraclius","Shapur I",
+       "Shapur II","Liu Bang","Cao Cao","Hulagu Khan","Marcus Licinius Crassus","Gaius Marius","Albrecht von Wallenstein",
+       "Ferdinand II","Mullah Omar","Muhammad Ahmad","James II","Henry III of France","Tomyris","Ptolemy XIII",
+       "Charles of Anjou","Minamoto no Yoritomo","Minamoto no Yoshitsune","Ivar the Boneless","Mahmud II","Al-Mansur",
+       "Muhammad Zia-ul-Haq","Edvard Beneš","János Kádár","Sun Quan","Lü Bu","Necho II"],
+ 70:  ["Abd al-Karim Qasim","Akechi Mitsuhide","Al-Ma'mun","Alexios V Doukas","Anastasio Somoza García","As-Saffah",
+       "Blaise Compaoré","Duke of Alba","Duke of Guise","Dương Văn Minh","False Dmitry I","Gnassingbé Eyadéma",
+       "Hafizullah Amin","Ion Iliescu","Isaac II Angelos","John the Fearless","Kaloyan","Krum","Li Zicheng",
+       "Magnus Maximus","Malcolm III","Miloš Obrenović","Moïse Tshombe","Muhammad of Ghor","Nur Muhammad Taraki",
+       "Phocas","Qin Hui","Rashid ad-Din Sinan","Robert Napier","Simon de Montfort","Venustiano Carranza",
+       "Victoriano Huerta","Wu Sangui","Álvaro Obregón","Honorius","Baldwin I of Constantinople","Roger Mortimer",
+       "Mir Jafar","Agha Mohammad Khan","Abdul Salam Arif","René II","Ferdinand I of the Two Sicilies","Dingane",
+       "René Barrientos","Ashraf Hotak","Richard Wellesley","Abdallahi ibn Muhammad","Al-Muntasir"],
+ 35:  ["Aemilius Paullus","Benjamin Church","Cniva","Francisco de Toledo","Fritigern","Gaius Claudius Nero","Kurya",
+       "Leonidas II","Mal of the Drevlians","Oroetes","Petronius Maximus","Pharnabazus","Prince Johnson",
+       "Quintus Servilius Caepio","Suetonius Paulinus","Surena","William Berkeley"],
+}
+EST = {n: v for v, names in T.items() for n in names}

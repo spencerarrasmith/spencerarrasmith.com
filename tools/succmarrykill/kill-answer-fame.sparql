@@ -1,0 +1,321 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# Fame (sitelink count) of every accepted answer in the hand-curated Kill list.
+# Matches English labels exactly; keeps people only.
+SELECT ?name ?item ?links WHERE {
+  VALUES ?name {
+    "Abd al-Karim Qasim"@en
+    "Abdallahi ibn Muhammad"@en
+    "Abdul Salam Arif"@en
+    "Abu al-Abbas as-Saffah"@en
+    "Adolf Hitler"@en
+    "Aemilius Paullus"@en
+    "Agha Mohammad Khan"@en
+    "Agha Mohammad Khan Qajar"@en
+    "Akbar"@en
+    "Akechi Mitsuhide"@en
+    "Al-Ma'mun"@en
+    "Al-Mamun"@en
+    "Al-Mansur"@en
+    "Al-Muntasir"@en
+    "Alba"@en
+    "Albrecht von Wallenstein"@en
+    "Alexander"@en
+    "Alexander III of Macedon"@en
+    "Alexander the Great"@en
+    "Alexios V Doukas"@en
+    "Amin"@en
+    "Anastasio Somoza García"@en
+    "Antony"@en
+    "Arif"@en
+    "Arthur Wellesley"@en
+    "As-Saffah"@en
+    "Ashraf Hotak"@en
+    "Atahualpa"@en
+    "Augusto Pinochet"@en
+    "Augustus"@en
+    "Aurangzeb"@en
+    "Babur"@en
+    "Bairam Khan"@en
+    "Baldwin I"@en
+    "Baldwin I of Constantinople"@en
+    "Baldwin of Flanders"@en
+    "Barack Obama"@en
+    "Barrientos"@en
+    "Benes"@en
+    "Benito Juárez"@en
+    "Benito Mussolini"@en
+    "Benjamin Church"@en
+    "Bessus"@en
+    "Biden"@en
+    "Big Minh"@en
+    "Blaise Compaoré"@en
+    "Bloody Mary"@en
+    "Brezhnev"@en
+    "Brutus"@en
+    "Bush"@en
+    "Caepio"@en
+    "Caesar"@en
+    "Canute"@en
+    "Cao Cao"@en
+    "Caracalla"@en
+    "Carranza"@en
+    "Cassius"@en
+    "Catherine II"@en
+    "Catherine de' Medici"@en
+    "Catherine the Great"@en
+    "Charles I of Anjou"@en
+    "Charles VII"@en
+    "Charles VII of France"@en
+    "Charles of Anjou"@en
+    "Claudius Nero"@en
+    "Cleopatra"@en
+    "Cleopatra VII"@en
+    "Cniva"@en
+    "Cnut"@en
+    "Cnut the Great"@en
+    "Compaore"@en
+    "Compaoré"@en
+    "Constantine"@en
+    "Constantine I"@en
+    "Constantine the Great"@en
+    "Cortés"@en
+    "Crassus"@en
+    "Cromwell"@en
+    "Dingane"@en
+    "Dmitry"@en
+    "Donald Trump"@en
+    "Duke of Alba"@en
+    "Duke of Guise"@en
+    "Duong Van Minh"@en
+    "Dương Văn Minh"@en
+    "Edvard Beneš"@en
+    "Edward I"@en
+    "Edward II"@en
+    "Edward III"@en
+    "Edward IV"@en
+    "Edward Longshanks"@en
+    "Edward the Black Prince"@en
+    "Elizabeth"@en
+    "Elizabeth I"@en
+    "Emperor Gaozong of Song"@en
+    "Emperor Gaozu of Han"@en
+    "Eyadema"@en
+    "Eyadéma"@en
+    "False Dmitry I"@en
+    "Ferdinand I"@en
+    "Ferdinand I of the Two Sicilies"@en
+    "Ferdinand II"@en
+    "Ferdinand II, Holy Roman Emperor"@en
+    "Ferdinand IV of Naples"@en
+    "Fernando Álvarez de Toledo"@en
+    "Francisco Pizarro"@en
+    "Francisco de Toledo"@en
+    "Fritigern"@en
+    "Gaius Cassius Longinus"@en
+    "Gaius Claudius Nero"@en
+    "Gaius Marius"@en
+    "Gaius Suetonius Paulinus"@en
+    "Gaozong"@en
+    "Gaozu"@en
+    "Genghis Khan"@en
+    "George W. Bush"@en
+    "Gnaeus Pompeius Magnus"@en
+    "Gnassingbé Eyadéma"@en
+    "Hafizullah Amin"@en
+    "Harold Godwinson"@en
+    "Harold II"@en
+    "Henry Bolingbroke"@en
+    "Henry III"@en
+    "Henry III of France"@en
+    "Henry IV"@en
+    "Henry Tudor"@en
+    "Henry VII"@en
+    "Henry VIII"@en
+    "Henry, Duke of Guise"@en
+    "Heraclius"@en
+    "Hernan Cortes"@en
+    "Hernán Cortés"@en
+    "Herod"@en
+    "Herod the Great"@en
+    "Hideyoshi"@en
+    "Hitler"@en
+    "Honorius"@en
+    "Huerta"@en
+    "Hulagu"@en
+    "Hulagu Khan"@en
+    "Ieyasu"@en
+    "Iliescu"@en
+    "Ion Iliescu"@en
+    "Isaac II Angelos"@en
+    "Isabella of France"@en
+    "Ivan IV"@en
+    "Ivan the Terrible"@en
+    "Ivar"@en
+    "Ivar the Boneless"@en
+    "James II"@en
+    "Joe Biden"@en
+    "John the Fearless"@en
+    "Joseph Stalin"@en
+    "Juarez"@en
+    "Julius Caesar"@en
+    "Juárez"@en
+    "János Kádár"@en
+    "Kadar"@en
+    "Kaloyan"@en
+    "Khalifa Abdallahi"@en
+    "Khrushchev"@en
+    "Krum"@en
+    "Kurya"@en
+    "Kádár"@en
+    "Lenin"@en
+    "Leonid Brezhnev"@en
+    "Leonidas II"@en
+    "Li Zicheng"@en
+    "Liu Bang"@en
+    "Louis XIII"@en
+    "Louis XVIII"@en
+    "Lu Bu"@en
+    "Lucius Aemilius Paullus"@en
+    "Lysander"@en
+    "Lü Bu"@en
+    "Macbeth"@en
+    "Magnus Maximus"@en
+    "Mahdi"@en
+    "Mahmud II"@en
+    "Mal"@en
+    "Mal of the Drevlians"@en
+    "Malcolm Canmore"@en
+    "Malcolm III"@en
+    "Marcus Antonius"@en
+    "Marcus Junius Brutus"@en
+    "Marcus Licinius Crassus"@en
+    "Marius"@en
+    "Mark Antony"@en
+    "Mary I"@en
+    "Maximilien Robespierre"@en
+    "Mehmed II"@en
+    "Mehmed the Conqueror"@en
+    "Milos Obrenovic"@en
+    "Miloš Obrenović"@en
+    "Minamoto no Yoritomo"@en
+    "Minamoto no Yoshitsune"@en
+    "Mir Jafar"@en
+    "Miran"@en
+    "Mitsuhide"@en
+    "Mobutu"@en
+    "Mobutu Sese Seko"@en
+    "Mohammed Omar"@en
+    "Moïse Tshombe"@en
+    "Muhammad Ahmad"@en
+    "Muhammad Ghori"@en
+    "Muhammad Zia-ul-Haq"@en
+    "Muhammad of Ghor"@en
+    "Mullah Omar"@en
+    "Mussolini"@en
+    "Napoleon"@en
+    "Napoleon Bonaparte"@en
+    "Necho"@en
+    "Necho II"@en
+    "Nero"@en
+    "Nikita Khrushchev"@en
+    "Nobunaga"@en
+    "Nouri al-Maliki"@en
+    "Nur Muhammad Taraki"@en
+    "Obama"@en
+    "Obregon"@en
+    "Obregón"@en
+    "Octavian"@en
+    "Oda Nobunaga"@en
+    "Oliver Cromwell"@en
+    "Orodes II"@en
+    "Oroetes"@en
+    "Peter I"@en
+    "Peter the Great"@en
+    "Petronius Maximus"@en
+    "Pharnabazus"@en
+    "Philip II"@en
+    "Philip II of Spain"@en
+    "Philip IV"@en
+    "Philip IV of France"@en
+    "Philip the Fair"@en
+    "Phocas"@en
+    "Pinochet"@en
+    "Pizarro"@en
+    "Pompey"@en
+    "Pompey the Great"@en
+    "Prince Johnson"@en
+    "Ptolemy XIII"@en
+    "Qasim"@en
+    "Qin Hui"@en
+    "Quintus Servilius Caepio"@en
+    "Rashid ad-Din Sinan"@en
+    "René Barrientos"@en
+    "René II"@en
+    "René II of Lorraine"@en
+    "Richard Wellesley"@en
+    "Robert I"@en
+    "Robert Napier"@en
+    "Robert the Bruce"@en
+    "Robespierre"@en
+    "Roger Mortimer"@en
+    "Saladin"@en
+    "Shapur I"@en
+    "Shapur II"@en
+    "Simon de Montfort"@en
+    "Sinan"@en
+    "Somoza"@en
+    "Stalin"@en
+    "Suetonius Paulinus"@en
+    "Suleiman"@en
+    "Suleiman I"@en
+    "Suleiman the Magnificent"@en
+    "Sun Quan"@en
+    "Surena"@en
+    "Tamerlane"@en
+    "Taraki"@en
+    "Temujin"@en
+    "Temüjin"@en
+    "The Mahdi"@en
+    "Theodoric"@en
+    "Theodoric the Great"@en
+    "Theodosius"@en
+    "Theodosius I"@en
+    "Theodosius the Great"@en
+    "Thomas Howard"@en
+    "Timur"@en
+    "Tokugawa Ieyasu"@en
+    "Toledo"@en
+    "Tomyris"@en
+    "Toyotomi Hideyoshi"@en
+    "Trajan"@en
+    "Trump"@en
+    "Tshombe"@en
+    "Valentinian III"@en
+    "Venustiano Carranza"@en
+    "Victoriano Huerta"@en
+    "Vladimir Lenin"@en
+    "Wallenstein"@en
+    "Wang Yun"@en
+    "William Berkeley"@en
+    "William Henry Harrison"@en
+    "William I"@en
+    "William the Conqueror"@en
+    "Wu Sangui"@en
+    "Xerxes"@en
+    "Xerxes I"@en
+    "Yakov Yurovsky"@en
+    "Yoritomo"@en
+    "Yoshitsune"@en
+    "Zia"@en
+    "Zia-ul-Haq"@en
+    "Álvaro Obregón"@en
+  }
+  ?item rdfs:label ?name ;
+        wdt:P31 wd:Q5 ;
+        wikibase:sitelinks ?links .
+}
+ORDER BY ?name DESC(?links)

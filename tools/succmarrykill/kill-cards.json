@@ -1,0 +1,2142 @@
+{
+ "id": "kill-cards",
+ "questions": [
+  {
+   "category": "kill",
+   "person": "Leonidas I",
+   "location": "Sparta",
+   "date": "480 BC",
+   "answers": [
+    "Xerxes I",
+    "Xerxes"
+   ],
+   "how": "Killed fighting Xerxes's army at Thermopylae"
+  },
+  {
+   "category": "kill",
+   "person": "Cyrus the Great",
+   "location": "Achaemenid Empire",
+   "date": "530 BC",
+   "answers": [
+    "Tomyris"
+   ],
+   "how": "Killed in battle against the Massagetae queen (per Herodotus)"
+  },
+  {
+   "category": "kill",
+   "person": "Polycrates",
+   "location": "Samos",
+   "date": "522 BC",
+   "answers": [
+    "Oroetes"
+   ],
+   "how": "Lured and executed by the Persian satrap"
+  },
+  {
+   "category": "kill",
+   "person": "Alcibiades",
+   "location": "Athens",
+   "date": "404 BC",
+   "answers": [
+    "Pharnabazus",
+    "Lysander"
+   ],
+   "how": "Killed by the satrap's men at Lysander's request"
+  },
+  {
+   "category": "kill",
+   "person": "Darius III",
+   "location": "Achaemenid Empire",
+   "date": "330 BC",
+   "answers": [
+    "Alexander the Great",
+    "Alexander",
+    "Alexander III of Macedon",
+    "Bessus"
+   ],
+   "how": "Fleeing Alexander; stabbed by his own satrap Bessus"
+  },
+  {
+   "category": "kill",
+   "person": "Agis IV",
+   "location": "Sparta",
+   "date": "241 BC",
+   "answers": [
+    "Leonidas II"
+   ],
+   "how": "Executed by his co-king"
+  },
+  {
+   "category": "kill",
+   "person": "Hasdrubal Barca",
+   "location": "Carthage",
+   "date": "207 BC",
+   "answers": [
+    "Gaius Claudius Nero",
+    "Claudius Nero"
+   ],
+   "how": "Killed at the Metaurus"
+  },
+  {
+   "category": "kill",
+   "person": "Xiang Yu",
+   "location": "Western Chu",
+   "date": "202 BC",
+   "answers": [
+    "Liu Bang",
+    "Emperor Gaozu of Han",
+    "Gaozu"
+   ],
+   "how": "Suicide after defeat at Gaixia"
+  },
+  {
+   "category": "kill",
+   "person": "Perseus of Macedon",
+   "location": "Macedon",
+   "date": "166 BC",
+   "answers": [
+    "Aemilius Paullus",
+    "Lucius Aemilius Paullus"
+   ],
+   "how": "Died in Roman captivity after Pydna"
+  },
+  {
+   "category": "kill",
+   "person": "Viriathus",
+   "location": "Lusitania",
+   "date": "139 BC",
+   "answers": [
+    "Quintus Servilius Caepio",
+    "Caepio"
+   ],
+   "how": "Murdered by his own envoys, bribed by Caepio"
+  },
+  {
+   "category": "kill",
+   "person": "Jugurtha",
+   "location": "Numidia",
+   "date": "104 BC",
+   "answers": [
+    "Gaius Marius",
+    "Marius"
+   ],
+   "how": "Paraded in Marius's triumph, died in prison"
+  },
+  {
+   "category": "kill",
+   "person": "Spartacus",
+   "location": "Roman Republic",
+   "date": "71 BC",
+   "answers": [
+    "Marcus Licinius Crassus",
+    "Crassus"
+   ],
+   "how": "Killed in the final battle of the Third Servile War"
+  },
+  {
+   "category": "kill",
+   "person": "Mithridates VI",
+   "location": "Pontus",
+   "date": "63 BC",
+   "answers": [
+    "Pompey",
+    "Pompey the Great",
+    "Gnaeus Pompeius Magnus"
+   ],
+   "how": "Suicide after his defeat by Pompey and his son's revolt"
+  },
+  {
+   "category": "kill",
+   "person": "Dumnorix",
+   "location": "Aedui",
+   "date": "54 BC",
+   "answers": [
+    "Julius Caesar",
+    "Caesar"
+   ],
+   "how": "Killed by Caesar's cavalry while deserting"
+  },
+  {
+   "category": "kill",
+   "person": "Crassus",
+   "location": "Roman Republic",
+   "date": "53 BC",
+   "answers": [
+    "Surena",
+    "Orodes II"
+   ],
+   "how": "Killed after the defeat at Carrhae"
+  },
+  {
+   "category": "kill",
+   "person": "Pompey",
+   "location": "Roman Republic",
+   "date": "48 BC",
+   "answers": [
+    "Ptolemy XIII"
+   ],
+   "how": "Murdered on landing in Egypt on Ptolemy's orders"
+  },
+  {
+   "category": "kill",
+   "person": "Ptolemy XIII",
+   "location": "Ptolemaic Egypt",
+   "date": "47 BC",
+   "answers": [
+    "Julius Caesar",
+    "Caesar"
+   ],
+   "how": "Drowned fleeing Caesar's army at the Nile"
+  },
+  {
+   "category": "kill",
+   "person": "Vercingetorix",
+   "location": "Arverni",
+   "date": "46 BC",
+   "answers": [
+    "Julius Caesar",
+    "Caesar"
+   ],
+   "how": "Executed after Caesar's triumph"
+  },
+  {
+   "category": "kill",
+   "person": "Julius Caesar",
+   "location": "Roman Republic",
+   "date": "44 BC",
+   "answers": [
+    "Brutus",
+    "Marcus Junius Brutus",
+    "Cassius",
+    "Gaius Cassius Longinus"
+   ],
+   "how": "Stabbed in the Senate"
+  },
+  {
+   "category": "kill",
+   "person": "Cicero",
+   "location": "Roman Republic",
+   "date": "43 BC",
+   "answers": [
+    "Mark Antony",
+    "Marcus Antonius",
+    "Antony"
+   ],
+   "how": "Proscribed and killed at Antony's insistence"
+  },
+  {
+   "category": "kill",
+   "person": "Arsinoe IV",
+   "location": "Ptolemaic Egypt",
+   "date": "41 BC",
+   "answers": [
+    "Mark Antony",
+    "Antony",
+    "Cleopatra",
+    "Cleopatra VII"
+   ],
+   "how": "Executed by Antony at Cleopatra's request"
+  },
+  {
+   "category": "kill",
+   "person": "Antigonus II Mattathias",
+   "location": "Hasmonean Kingdom",
+   "date": "37 BC",
+   "answers": [
+    "Mark Antony",
+    "Antony",
+    "Herod the Great",
+    "Herod"
+   ],
+   "how": "Beheaded by Antony at Herod's request"
+  },
+  {
+   "category": "kill",
+   "person": "Mark Antony",
+   "location": "Roman Republic",
+   "date": "30 BC",
+   "answers": [
+    "Octavian",
+    "Augustus"
+   ],
+   "how": "Suicide as Octavian took Alexandria"
+  },
+  {
+   "category": "kill",
+   "person": "Cleopatra VII",
+   "location": "Ptolemaic Egypt",
+   "date": "30 BC",
+   "answers": [
+    "Octavian",
+    "Augustus"
+   ],
+   "how": "Suicide rather than be paraded by Octavian"
+  },
+  {
+   "category": "kill",
+   "person": "Caesarion",
+   "location": "Ptolemaic Egypt",
+   "date": "30 BC",
+   "answers": [
+    "Octavian",
+    "Augustus"
+   ],
+   "how": "Executed on Octavian's orders"
+  },
+  {
+   "category": "kill",
+   "person": "Mariamne I",
+   "location": "Judea",
+   "date": "29 BC",
+   "answers": [
+    "Herod the Great",
+    "Herod"
+   ],
+   "how": "Executed by her husband"
+  },
+  {
+   "category": "kill",
+   "person": "Britannicus",
+   "location": "Roman Empire",
+   "date": "55",
+   "answers": [
+    "Nero"
+   ],
+   "how": "Poisoned at Nero's order"
+  },
+  {
+   "category": "kill",
+   "person": "Agrippina the Younger",
+   "location": "Roman Empire",
+   "date": "59",
+   "answers": [
+    "Nero"
+   ],
+   "how": "Murdered on her son's order"
+  },
+  {
+   "category": "kill",
+   "person": "Boudica",
+   "location": "Iceni",
+   "date": "c. 61",
+   "answers": [
+    "Suetonius Paulinus",
+    "Gaius Suetonius Paulinus"
+   ],
+   "how": "Died after her defeat at Watling Street"
+  },
+  {
+   "category": "kill",
+   "person": "Decebalus",
+   "location": "Dacia",
+   "date": "106",
+   "answers": [
+    "Trajan"
+   ],
+   "how": "Suicide to avoid capture by Trajan's cavalry"
+  },
+  {
+   "category": "kill",
+   "person": "Geta",
+   "location": "Roman Empire",
+   "date": "211",
+   "answers": [
+    "Caracalla"
+   ],
+   "how": "Murdered by his co-emperor brother"
+  },
+  {
+   "category": "kill",
+   "person": "Decius",
+   "location": "Roman Empire",
+   "date": "251",
+   "answers": [
+    "Cniva"
+   ],
+   "how": "Killed by the Goths at Abritus"
+  },
+  {
+   "category": "kill",
+   "person": "Valerian",
+   "location": "Roman Empire",
+   "date": "c. 260",
+   "answers": [
+    "Shapur I"
+   ],
+   "how": "Captured at Edessa, died in Persian captivity"
+  },
+  {
+   "category": "kill",
+   "person": "Maximian",
+   "location": "Roman Empire",
+   "date": "310",
+   "answers": [
+    "Constantine the Great",
+    "Constantine",
+    "Constantine I"
+   ],
+   "how": "Forced to kill himself after a failed revolt"
+  },
+  {
+   "category": "kill",
+   "person": "Maxentius",
+   "location": "Roman Empire",
+   "date": "312",
+   "answers": [
+    "Constantine the Great",
+    "Constantine",
+    "Constantine I"
+   ],
+   "how": "Drowned at the Milvian Bridge"
+  },
+  {
+   "category": "kill",
+   "person": "Licinius",
+   "location": "Roman Empire",
+   "date": "325",
+   "answers": [
+    "Constantine the Great",
+    "Constantine",
+    "Constantine I"
+   ],
+   "how": "Executed after his surrender"
+  },
+  {
+   "category": "kill",
+   "person": "Crispus",
+   "location": "Roman Empire",
+   "date": "326",
+   "answers": [
+    "Constantine the Great",
+    "Constantine",
+    "Constantine I"
+   ],
+   "how": "Executed by his father"
+  },
+  {
+   "category": "kill",
+   "person": "Julian",
+   "location": "Roman Empire",
+   "date": "363",
+   "answers": [
+    "Shapur II"
+   ],
+   "how": "Mortally wounded fighting Shapur's army"
+  },
+  {
+   "category": "kill",
+   "person": "Valens",
+   "location": "Roman Empire",
+   "date": "378",
+   "answers": [
+    "Fritigern"
+   ],
+   "how": "Killed at Adrianople"
+  },
+  {
+   "category": "kill",
+   "person": "Gratian",
+   "location": "Western Roman Empire",
+   "date": "383",
+   "answers": [
+    "Magnus Maximus"
+   ],
+   "how": "Killed by Maximus's general Andragathius"
+  },
+  {
+   "category": "kill",
+   "person": "Magnus Maximus",
+   "location": "Western Roman Empire",
+   "date": "388",
+   "answers": [
+    "Theodosius I",
+    "Theodosius the Great",
+    "Theodosius"
+   ],
+   "how": "Executed after defeat by Theodosius"
+  },
+  {
+   "category": "kill",
+   "person": "Eugenius",
+   "location": "Western Roman Empire",
+   "date": "394",
+   "answers": [
+    "Theodosius I",
+    "Theodosius the Great",
+    "Theodosius"
+   ],
+   "how": "Executed after the Frigidus"
+  },
+  {
+   "category": "kill",
+   "person": "Stilicho",
+   "location": "Western Roman Empire",
+   "date": "408",
+   "answers": [
+    "Honorius"
+   ],
+   "how": "Executed on the emperor's order"
+  },
+  {
+   "category": "kill",
+   "person": "Aetius",
+   "location": "Western Roman Empire",
+   "date": "454",
+   "answers": [
+    "Valentinian III"
+   ],
+   "how": "Stabbed by the emperor himself"
+  },
+  {
+   "category": "kill",
+   "person": "Valentinian III",
+   "location": "Western Roman Empire",
+   "date": "455",
+   "answers": [
+    "Petronius Maximus"
+   ],
+   "how": "Assassinated at Maximus's instigation"
+  },
+  {
+   "category": "kill",
+   "person": "Odoacer",
+   "location": "Kingdom of Italy",
+   "date": "493",
+   "answers": [
+    "Theodoric the Great",
+    "Theodoric"
+   ],
+   "how": "Killed by Theodoric at a banquet"
+  },
+  {
+   "category": "kill",
+   "person": "Maurice",
+   "location": "Byzantine Empire",
+   "date": "602",
+   "answers": [
+    "Phocas"
+   ],
+   "how": "Executed by the usurper"
+  },
+  {
+   "category": "kill",
+   "person": "Phocas",
+   "location": "Byzantine Empire",
+   "date": "610",
+   "answers": [
+    "Heraclius"
+   ],
+   "how": "Executed by his successor"
+  },
+  {
+   "category": "kill",
+   "person": "Marwan II",
+   "location": "Umayyad Caliphate",
+   "date": "750",
+   "answers": [
+    "As-Saffah",
+    "Abu al-Abbas as-Saffah"
+   ],
+   "how": "Hunted down and killed in Egypt by the Abbasids"
+  },
+  {
+   "category": "kill",
+   "person": "Abu Muslim",
+   "location": "Abbasid Caliphate",
+   "date": "755",
+   "answers": [
+    "Al-Mansur"
+   ],
+   "how": "Executed by the caliph"
+  },
+  {
+   "category": "kill",
+   "person": "Nikephoros I",
+   "location": "Byzantine Empire",
+   "date": "811",
+   "answers": [
+    "Krum"
+   ],
+   "how": "Killed at Pliska; his skull made into a cup"
+  },
+  {
+   "category": "kill",
+   "person": "Al-Amin",
+   "location": "Abbasid Caliphate",
+   "date": "813",
+   "answers": [
+    "Al-Ma'mun",
+    "Al-Mamun"
+   ],
+   "how": "Killed after his brother's siege of Baghdad"
+  },
+  {
+   "category": "kill",
+   "person": "Al-Mutawakkil",
+   "location": "Abbasid Caliphate",
+   "date": "861",
+   "answers": [
+    "Al-Muntasir"
+   ],
+   "how": "Assassinated in a plot backed by his son"
+  },
+  {
+   "category": "kill",
+   "person": "Ælla of Northumbria",
+   "location": "Northumbria",
+   "date": "867",
+   "answers": [
+    "Ivar the Boneless",
+    "Ivar"
+   ],
+   "how": "Killed by the Great Heathen Army at York"
+  },
+  {
+   "category": "kill",
+   "person": "Edmund the Martyr",
+   "location": "East Anglia",
+   "date": "869",
+   "answers": [
+    "Ivar the Boneless",
+    "Ivar"
+   ],
+   "how": "Killed by the Great Heathen Army"
+  },
+  {
+   "category": "kill",
+   "person": "Igor of Kiev",
+   "location": "Kievan Rus'",
+   "date": "945",
+   "answers": [
+    "Mal of the Drevlians",
+    "Mal"
+   ],
+   "how": "Killed by the Drevlians while collecting tribute"
+  },
+  {
+   "category": "kill",
+   "person": "Sviatoslav I",
+   "location": "Kievan Rus'",
+   "date": "972",
+   "answers": [
+    "Kurya"
+   ],
+   "how": "Ambushed by the Pechenegs; his skull made into a cup"
+  },
+  {
+   "category": "kill",
+   "person": "Olaf II of Norway",
+   "location": "Norway",
+   "date": "1030",
+   "answers": [
+    "Cnut the Great",
+    "Cnut",
+    "Canute"
+   ],
+   "how": "Killed at Stiklestad by forces loyal to Cnut"
+  },
+  {
+   "category": "kill",
+   "person": "Duncan I",
+   "location": "Scotland",
+   "date": "1040",
+   "answers": [
+    "Macbeth"
+   ],
+   "how": "Killed in battle against Macbeth"
+  },
+  {
+   "category": "kill",
+   "person": "Macbeth",
+   "location": "Scotland",
+   "date": "1057",
+   "answers": [
+    "Malcolm III",
+    "Malcolm Canmore"
+   ],
+   "how": "Killed at Lumphanan"
+  },
+  {
+   "category": "kill",
+   "person": "Harald Hardrada",
+   "location": "Norway",
+   "date": "1066",
+   "answers": [
+    "Harold Godwinson",
+    "Harold II"
+   ],
+   "how": "Killed at Stamford Bridge"
+  },
+  {
+   "category": "kill",
+   "person": "Harold Godwinson",
+   "location": "England",
+   "date": "1066",
+   "answers": [
+    "William the Conqueror",
+    "William I"
+   ],
+   "how": "Killed at Hastings"
+  },
+  {
+   "category": "kill",
+   "person": "Andronikos I Komnenos",
+   "location": "Byzantine Empire",
+   "date": "1185",
+   "answers": [
+    "Isaac II Angelos"
+   ],
+   "how": "Handed to the mob by his successor"
+  },
+  {
+   "category": "kill",
+   "person": "Antoku",
+   "location": "Japan",
+   "date": "1185",
+   "answers": [
+    "Minamoto no Yoshitsune",
+    "Yoshitsune"
+   ],
+   "how": "Drowned at Dan-no-ura"
+  },
+  {
+   "category": "kill",
+   "person": "Raynald of Châtillon",
+   "location": "Oultrejordain",
+   "date": "1187",
+   "answers": [
+    "Saladin"
+   ],
+   "how": "Executed by Saladin after Hattin"
+  },
+  {
+   "category": "kill",
+   "person": "Minamoto no Yoshitsune",
+   "location": "Japan",
+   "date": "1189",
+   "answers": [
+    "Minamoto no Yoritomo",
+    "Yoritomo"
+   ],
+   "how": "Forced into suicide by his brother's pressure"
+  },
+  {
+   "category": "kill",
+   "person": "Prithviraj Chauhan",
+   "location": "Chahamana Kingdom",
+   "date": "1192",
+   "answers": [
+    "Muhammad of Ghor",
+    "Muhammad Ghori"
+   ],
+   "how": "Executed after the Second Battle of Tarain"
+  },
+  {
+   "category": "kill",
+   "person": "Conrad of Montferrat",
+   "location": "Kingdom of Jerusalem",
+   "date": "1192",
+   "answers": [
+    "Rashid ad-Din Sinan",
+    "Sinan"
+   ],
+   "how": "Killed by Assassins sent by the Old Man of the Mountain"
+  },
+  {
+   "category": "kill",
+   "person": "Toghrul",
+   "location": "Keraite Khanate",
+   "date": "1203",
+   "answers": [
+    "Genghis Khan",
+    "Temüjin",
+    "Temujin"
+   ],
+   "how": "Killed fleeing after his defeat by Genghis Khan"
+  },
+  {
+   "category": "kill",
+   "person": "Alexios IV Angelos",
+   "location": "Byzantine Empire",
+   "date": "1204",
+   "answers": [
+    "Alexios V Doukas"
+   ],
+   "how": "Strangled by his successor"
+  },
+  {
+   "category": "kill",
+   "person": "Alexios V Doukas",
+   "location": "Byzantine Empire",
+   "date": "1204",
+   "answers": [
+    "Baldwin I of Constantinople",
+    "Baldwin I",
+    "Baldwin of Flanders"
+   ],
+   "how": "Thrown from a column by the crusaders"
+  },
+  {
+   "category": "kill",
+   "person": "Baldwin I of Constantinople",
+   "location": "Latin Empire",
+   "date": "1205",
+   "answers": [
+    "Kaloyan"
+   ],
+   "how": "Died in Bulgarian captivity"
+  },
+  {
+   "category": "kill",
+   "person": "Jamukha",
+   "location": "Jadaran",
+   "date": "1206",
+   "answers": [
+    "Genghis Khan",
+    "Temüjin",
+    "Temujin"
+   ],
+   "how": "Executed by his former blood brother"
+  },
+  {
+   "category": "kill",
+   "person": "Peter II of Aragon",
+   "location": "Crown of Aragon",
+   "date": "1213",
+   "answers": [
+    "Simon de Montfort"
+   ],
+   "how": "Killed at Muret"
+  },
+  {
+   "category": "kill",
+   "person": "Muhammad II of Khwarazm",
+   "location": "Khwarazmian Empire",
+   "date": "1220",
+   "answers": [
+    "Genghis Khan",
+    "Temüjin",
+    "Temujin"
+   ],
+   "how": "Died fleeing the Mongol conquest"
+  },
+  {
+   "category": "kill",
+   "person": "Al-Musta'sim",
+   "location": "Abbasid Caliphate",
+   "date": "1258",
+   "answers": [
+    "Hulagu Khan",
+    "Hulagu"
+   ],
+   "how": "Executed after the sack of Baghdad"
+  },
+  {
+   "category": "kill",
+   "person": "Simon de Montfort",
+   "location": "England",
+   "date": "1265",
+   "answers": [
+    "Edward I",
+    "Edward Longshanks"
+   ],
+   "how": "Killed at Evesham"
+  },
+  {
+   "category": "kill",
+   "person": "Manfred of Sicily",
+   "location": "Kingdom of Sicily",
+   "date": "1266",
+   "answers": [
+    "Charles of Anjou",
+    "Charles I of Anjou"
+   ],
+   "how": "Killed at Benevento"
+  },
+  {
+   "category": "kill",
+   "person": "Conradin",
+   "location": "Duchy of Swabia",
+   "date": "1268",
+   "answers": [
+    "Charles of Anjou",
+    "Charles I of Anjou"
+   ],
+   "how": "Beheaded in Naples"
+  },
+  {
+   "category": "kill",
+   "person": "Llywelyn ap Gruffudd",
+   "location": "Wales",
+   "date": "1282",
+   "answers": [
+    "Edward I",
+    "Edward Longshanks"
+   ],
+   "how": "Killed by Edward's forces at Orewin Bridge"
+  },
+  {
+   "category": "kill",
+   "person": "Dafydd ap Gruffydd",
+   "location": "Wales",
+   "date": "1283",
+   "answers": [
+    "Edward I",
+    "Edward Longshanks"
+   ],
+   "how": "Hanged, drawn and quartered"
+  },
+  {
+   "category": "kill",
+   "person": "William Wallace",
+   "location": "Scotland",
+   "date": "1305",
+   "answers": [
+    "Edward I",
+    "Edward Longshanks"
+   ],
+   "how": "Executed in London"
+  },
+  {
+   "category": "kill",
+   "person": "John Comyn",
+   "location": "Scotland",
+   "date": "1306",
+   "answers": [
+    "Robert the Bruce",
+    "Robert I"
+   ],
+   "how": "Stabbed in Greyfriars Kirk, Dumfries"
+  },
+  {
+   "category": "kill",
+   "person": "Jacques de Molay",
+   "location": "Knights Templar",
+   "date": "1314",
+   "answers": [
+    "Philip IV of France",
+    "Philip the Fair",
+    "Philip IV"
+   ],
+   "how": "Burned at the stake"
+  },
+  {
+   "category": "kill",
+   "person": "Thomas of Lancaster",
+   "location": "England",
+   "date": "1322",
+   "answers": [
+    "Edward II"
+   ],
+   "how": "Executed after Boroughbridge"
+  },
+  {
+   "category": "kill",
+   "person": "Edward II",
+   "location": "England",
+   "date": "1327",
+   "answers": [
+    "Roger Mortimer",
+    "Isabella of France"
+   ],
+   "how": "Died in captivity after his deposition"
+  },
+  {
+   "category": "kill",
+   "person": "John of Bohemia",
+   "location": "Kingdom of Bohemia",
+   "date": "1346",
+   "answers": [
+    "Edward III",
+    "Edward the Black Prince"
+   ],
+   "how": "Killed at Crécy"
+  },
+  {
+   "category": "kill",
+   "person": "Richard II",
+   "location": "England",
+   "date": "1400",
+   "answers": [
+    "Henry IV",
+    "Henry Bolingbroke"
+   ],
+   "how": "Died in captivity at Pontefract"
+  },
+  {
+   "category": "kill",
+   "person": "Bayezid I",
+   "location": "Ottoman Empire",
+   "date": "1403",
+   "answers": [
+    "Timur",
+    "Tamerlane"
+   ],
+   "how": "Died in captivity after Ankara"
+  },
+  {
+   "category": "kill",
+   "person": "Louis of Orléans",
+   "location": "France",
+   "date": "1407",
+   "answers": [
+    "John the Fearless"
+   ],
+   "how": "Assassinated in Paris"
+  },
+  {
+   "category": "kill",
+   "person": "John the Fearless",
+   "location": "Burgundy",
+   "date": "1419",
+   "answers": [
+    "Charles VII",
+    "Charles VII of France"
+   ],
+   "how": "Killed at Montereau by the Dauphin's men"
+  },
+  {
+   "category": "kill",
+   "person": "Constantine XI Palaiologos",
+   "location": "Byzantine Empire",
+   "date": "1453",
+   "answers": [
+    "Mehmed II",
+    "Mehmed the Conqueror"
+   ],
+   "how": "Died in the Fall of Constantinople"
+  },
+  {
+   "category": "kill",
+   "person": "Henry VI",
+   "location": "England",
+   "date": "1471",
+   "answers": [
+    "Edward IV"
+   ],
+   "how": "Killed in the Tower of London"
+  },
+  {
+   "category": "kill",
+   "person": "Charles the Bold",
+   "location": "Burgundy",
+   "date": "1477",
+   "answers": [
+    "René II",
+    "René II of Lorraine"
+   ],
+   "how": "Killed at Nancy"
+  },
+  {
+   "category": "kill",
+   "person": "Richard III",
+   "location": "England",
+   "date": "1485",
+   "answers": [
+    "Henry VII",
+    "Henry Tudor"
+   ],
+   "how": "Killed at Bosworth"
+  },
+  {
+   "category": "kill",
+   "person": "James IV",
+   "location": "Scotland",
+   "date": "1513",
+   "answers": [
+    "Henry VIII",
+    "Thomas Howard"
+   ],
+   "how": "Killed at Flodden"
+  },
+  {
+   "category": "kill",
+   "person": "Montezuma II",
+   "location": "Aztec Empire",
+   "date": "1520",
+   "answers": [
+    "Hernán Cortés",
+    "Cortés",
+    "Hernan Cortes"
+   ],
+   "how": "Died in Spanish captivity"
+  },
+  {
+   "category": "kill",
+   "person": "Cuauhtémoc",
+   "location": "Aztec Empire",
+   "date": "1525",
+   "answers": [
+    "Hernán Cortés",
+    "Cortés",
+    "Hernan Cortes"
+   ],
+   "how": "Executed on an expedition to Honduras"
+  },
+  {
+   "category": "kill",
+   "person": "Ibrahim Lodi",
+   "location": "Delhi Sultanate",
+   "date": "1526",
+   "answers": [
+    "Babur"
+   ],
+   "how": "Killed at the First Battle of Panipat"
+  },
+  {
+   "category": "kill",
+   "person": "Louis II of Hungary",
+   "location": "Hungary",
+   "date": "1526",
+   "answers": [
+    "Suleiman the Magnificent",
+    "Suleiman I",
+    "Suleiman"
+   ],
+   "how": "Died fleeing the defeat at Mohács"
+  },
+  {
+   "category": "kill",
+   "person": "Huáscar",
+   "location": "Inca Empire",
+   "date": "1532",
+   "answers": [
+    "Atahualpa"
+   ],
+   "how": "Killed on his brother's orders"
+  },
+  {
+   "category": "kill",
+   "person": "Atahualpa",
+   "location": "Inca Empire",
+   "date": "1533",
+   "answers": [
+    "Francisco Pizarro",
+    "Pizarro"
+   ],
+   "how": "Executed by the conquistadors"
+  },
+  {
+   "category": "kill",
+   "person": "Thomas More",
+   "location": "England",
+   "date": "1535",
+   "answers": [
+    "Henry VIII"
+   ],
+   "how": "Beheaded"
+  },
+  {
+   "category": "kill",
+   "person": "Anne Boleyn",
+   "location": "England",
+   "date": "1536",
+   "answers": [
+    "Henry VIII"
+   ],
+   "how": "Beheaded"
+  },
+  {
+   "category": "kill",
+   "person": "Thomas Cromwell",
+   "location": "England",
+   "date": "1540",
+   "answers": [
+    "Henry VIII"
+   ],
+   "how": "Beheaded"
+  },
+  {
+   "category": "kill",
+   "person": "Catherine Howard",
+   "location": "England",
+   "date": "1542",
+   "answers": [
+    "Henry VIII"
+   ],
+   "how": "Beheaded"
+  },
+  {
+   "category": "kill",
+   "person": "Şehzade Mustafa",
+   "location": "Ottoman Empire",
+   "date": "1553",
+   "answers": [
+    "Suleiman the Magnificent",
+    "Suleiman I",
+    "Suleiman"
+   ],
+   "how": "Strangled on his father's order"
+  },
+  {
+   "category": "kill",
+   "person": "Lady Jane Grey",
+   "location": "England",
+   "date": "1554",
+   "answers": [
+    "Mary I",
+    "Bloody Mary"
+   ],
+   "how": "Beheaded"
+  },
+  {
+   "category": "kill",
+   "person": "Hemu",
+   "location": "Sur Empire",
+   "date": "1556",
+   "answers": [
+    "Akbar",
+    "Bairam Khan"
+   ],
+   "how": "Beheaded after the Second Battle of Panipat"
+  },
+  {
+   "category": "kill",
+   "person": "Imagawa Yoshimoto",
+   "location": "Japan",
+   "date": "1560",
+   "answers": [
+    "Oda Nobunaga",
+    "Nobunaga"
+   ],
+   "how": "Killed at Okehazama"
+  },
+  {
+   "category": "kill",
+   "person": "Lamoral, Count of Egmont",
+   "location": "Habsburg Netherlands",
+   "date": "1568",
+   "answers": [
+    "Duke of Alba",
+    "Fernando Álvarez de Toledo",
+    "Alba"
+   ],
+   "how": "Beheaded in Brussels"
+  },
+  {
+   "category": "kill",
+   "person": "Gaspard de Coligny",
+   "location": "France",
+   "date": "1572",
+   "answers": [
+    "Duke of Guise",
+    "Henry, Duke of Guise",
+    "Catherine de' Medici"
+   ],
+   "how": "Killed in the St. Bartholomew's Day massacre"
+  },
+  {
+   "category": "kill",
+   "person": "Túpac Amaru",
+   "location": "Neo-Inca State",
+   "date": "1572",
+   "answers": [
+    "Francisco de Toledo",
+    "Toledo"
+   ],
+   "how": "Executed in Cusco"
+  },
+  {
+   "category": "kill",
+   "person": "Ivan Ivanovich",
+   "location": "Tsardom of Russia",
+   "date": "1581",
+   "answers": [
+    "Ivan the Terrible",
+    "Ivan IV"
+   ],
+   "how": "Struck down by his father"
+  },
+  {
+   "category": "kill",
+   "person": "Oda Nobunaga",
+   "location": "Japan",
+   "date": "1582",
+   "answers": [
+    "Akechi Mitsuhide",
+    "Mitsuhide"
+   ],
+   "how": "Forced into suicide at Honnō-ji"
+  },
+  {
+   "category": "kill",
+   "person": "Takeda Katsuyori",
+   "location": "Japan",
+   "date": "1582",
+   "answers": [
+    "Oda Nobunaga",
+    "Nobunaga",
+    "Tokugawa Ieyasu"
+   ],
+   "how": "Suicide after the invasion of Kai"
+  },
+  {
+   "category": "kill",
+   "person": "Akechi Mitsuhide",
+   "location": "Japan",
+   "date": "1582",
+   "answers": [
+    "Toyotomi Hideyoshi",
+    "Hideyoshi"
+   ],
+   "how": "Killed fleeing after Yamazaki"
+  },
+  {
+   "category": "kill",
+   "person": "William the Silent",
+   "location": "Dutch Republic",
+   "date": "1584",
+   "answers": [
+    "Philip II of Spain",
+    "Philip II"
+   ],
+   "how": "Shot by an assassin answering Philip's bounty"
+  },
+  {
+   "category": "kill",
+   "person": "Mary, Queen of Scots",
+   "location": "Scotland",
+   "date": "1587",
+   "answers": [
+    "Elizabeth I",
+    "Elizabeth"
+   ],
+   "how": "Beheaded at Fotheringhay"
+  },
+  {
+   "category": "kill",
+   "person": "Henry, Duke of Guise",
+   "location": "France",
+   "date": "1588",
+   "answers": [
+    "Henry III of France",
+    "Henry III"
+   ],
+   "how": "Killed by the king's guards at Blois"
+  },
+  {
+   "category": "kill",
+   "person": "Ishida Mitsunari",
+   "location": "Japan",
+   "date": "1600",
+   "answers": [
+    "Tokugawa Ieyasu",
+    "Ieyasu"
+   ],
+   "how": "Executed after Sekigahara"
+  },
+  {
+   "category": "kill",
+   "person": "Feodor II",
+   "location": "Tsardom of Russia",
+   "date": "1605",
+   "answers": [
+    "False Dmitry I",
+    "Dmitry"
+   ],
+   "how": "Murdered by the pretender's supporters"
+  },
+  {
+   "category": "kill",
+   "person": "Toyotomi Hideyori",
+   "location": "Japan",
+   "date": "1615",
+   "answers": [
+    "Tokugawa Ieyasu",
+    "Ieyasu"
+   ],
+   "how": "Suicide at the fall of Osaka Castle"
+  },
+  {
+   "category": "kill",
+   "person": "Concino Concini",
+   "location": "France",
+   "date": "1617",
+   "answers": [
+    "Louis XIII"
+   ],
+   "how": "Shot on the young king's order"
+  },
+  {
+   "category": "kill",
+   "person": "Gustavus Adolphus",
+   "location": "Sweden",
+   "date": "1632",
+   "answers": [
+    "Albrecht von Wallenstein",
+    "Wallenstein"
+   ],
+   "how": "Killed at Lützen"
+  },
+  {
+   "category": "kill",
+   "person": "Albrecht von Wallenstein",
+   "location": "Holy Roman Empire",
+   "date": "1634",
+   "answers": [
+    "Ferdinand II",
+    "Ferdinand II, Holy Roman Emperor"
+   ],
+   "how": "Assassinated with the emperor's approval"
+  },
+  {
+   "category": "kill",
+   "person": "Chongzhen Emperor",
+   "location": "Ming dynasty",
+   "date": "1644",
+   "answers": [
+    "Li Zicheng"
+   ],
+   "how": "Suicide as Li Zicheng's rebels took Beijing"
+  },
+  {
+   "category": "kill",
+   "person": "Opechancanough",
+   "location": "Powhatan Confederacy",
+   "date": "1646",
+   "answers": [
+    "William Berkeley"
+   ],
+   "how": "Shot while a prisoner of the Virginia governor"
+  },
+  {
+   "category": "kill",
+   "person": "Charles I",
+   "location": "England",
+   "date": "1649",
+   "answers": [
+    "Oliver Cromwell",
+    "Cromwell"
+   ],
+   "how": "Beheaded"
+  },
+  {
+   "category": "kill",
+   "person": "Dara Shikoh",
+   "location": "Mughal Empire",
+   "date": "1659",
+   "answers": [
+    "Aurangzeb"
+   ],
+   "how": "Executed by his brother"
+  },
+  {
+   "category": "kill",
+   "person": "Yongli Emperor",
+   "location": "Southern Ming",
+   "date": "1662",
+   "answers": [
+    "Wu Sangui"
+   ],
+   "how": "Strangled in Kunming"
+  },
+  {
+   "category": "kill",
+   "person": "Metacom",
+   "location": "Wampanoag",
+   "date": "1676",
+   "answers": [
+    "Benjamin Church"
+   ],
+   "how": "Shot by a soldier in Church's company"
+  },
+  {
+   "category": "kill",
+   "person": "Duke of Monmouth",
+   "location": "England",
+   "date": "1685",
+   "answers": [
+    "James II"
+   ],
+   "how": "Beheaded after Sedgemoor"
+  },
+  {
+   "category": "kill",
+   "person": "Sambhaji",
+   "location": "Maratha Empire",
+   "date": "1689",
+   "answers": [
+    "Aurangzeb"
+   ],
+   "how": "Tortured and executed"
+  },
+  {
+   "category": "kill",
+   "person": "Alexei Petrovich",
+   "location": "Tsardom of Russia",
+   "date": "1718",
+   "answers": [
+    "Peter the Great",
+    "Peter I"
+   ],
+   "how": "Died after interrogation under torture"
+  },
+  {
+   "category": "kill",
+   "person": "Sultan Husayn",
+   "location": "Safavid Iran",
+   "date": "1726",
+   "answers": [
+    "Ashraf Hotak"
+   ],
+   "how": "Beheaded by the Afghan ruler"
+  },
+  {
+   "category": "kill",
+   "person": "Siraj ud-Daulah",
+   "location": "Bengal",
+   "date": "1757",
+   "answers": [
+    "Mir Jafar",
+    "Miran"
+   ],
+   "how": "Killed after Plassey by Mir Jafar's son"
+  },
+  {
+   "category": "kill",
+   "person": "Peter III",
+   "location": "Russian Empire",
+   "date": "1762",
+   "answers": [
+    "Catherine the Great",
+    "Catherine II"
+   ],
+   "how": "Killed in captivity after his wife's coup"
+  },
+  {
+   "category": "kill",
+   "person": "Ivan VI",
+   "location": "Russian Empire",
+   "date": "1764",
+   "answers": [
+    "Catherine the Great",
+    "Catherine II"
+   ],
+   "how": "Killed by guards under standing orders"
+  },
+  {
+   "category": "kill",
+   "person": "Georges Danton",
+   "location": "France",
+   "date": "1794",
+   "answers": [
+    "Maximilien Robespierre",
+    "Robespierre"
+   ],
+   "how": "Guillotined"
+  },
+  {
+   "category": "kill",
+   "person": "Lotf Ali Khan",
+   "location": "Zand dynasty",
+   "date": "1794",
+   "answers": [
+    "Agha Mohammad Khan",
+    "Agha Mohammad Khan Qajar"
+   ],
+   "how": "Blinded and killed after capture"
+  },
+  {
+   "category": "kill",
+   "person": "Tipu Sultan",
+   "location": "Kingdom of Mysore",
+   "date": "1799",
+   "answers": [
+    "Richard Wellesley",
+    "Arthur Wellesley"
+   ],
+   "how": "Killed defending Seringapatam"
+  },
+  {
+   "category": "kill",
+   "person": "Duke of Enghien",
+   "location": "France",
+   "date": "1804",
+   "answers": [
+    "Napoleon",
+    "Napoleon Bonaparte"
+   ],
+   "how": "Seized abroad and shot"
+  },
+  {
+   "category": "kill",
+   "person": "Andreas Hofer",
+   "location": "Tyrol",
+   "date": "1810",
+   "answers": [
+    "Napoleon",
+    "Napoleon Bonaparte"
+   ],
+   "how": "Shot at Mantua on Napoleon's order"
+  },
+  {
+   "category": "kill",
+   "person": "Tecumseh",
+   "location": "Tecumseh's Confederacy",
+   "date": "1813",
+   "answers": [
+    "William Henry Harrison"
+   ],
+   "how": "Killed at the Thames"
+  },
+  {
+   "category": "kill",
+   "person": "Joachim Murat",
+   "location": "Kingdom of Naples",
+   "date": "1815",
+   "answers": [
+    "Ferdinand I of the Two Sicilies",
+    "Ferdinand IV of Naples",
+    "Ferdinand I"
+   ],
+   "how": "Shot after a failed landing in Calabria"
+  },
+  {
+   "category": "kill",
+   "person": "Michel Ney",
+   "location": "France",
+   "date": "1815",
+   "answers": [
+    "Louis XVIII"
+   ],
+   "how": "Shot for treason"
+  },
+  {
+   "category": "kill",
+   "person": "Karađorđe",
+   "location": "Serbia",
+   "date": "1817",
+   "answers": [
+    "Miloš Obrenović",
+    "Milos Obrenovic"
+   ],
+   "how": "Murdered on his rival's order"
+  },
+  {
+   "category": "kill",
+   "person": "Ali Pasha of Yanina",
+   "location": "Pashalik of Yanina",
+   "date": "1822",
+   "answers": [
+    "Mahmud II"
+   ],
+   "how": "Killed by the sultan's forces"
+  },
+  {
+   "category": "kill",
+   "person": "Shaka",
+   "location": "Zulu Kingdom",
+   "date": "1828",
+   "answers": [
+    "Dingane"
+   ],
+   "how": "Stabbed by his half-brothers"
+  },
+  {
+   "category": "kill",
+   "person": "Maximilian I of Mexico",
+   "location": "Mexico",
+   "date": "1867",
+   "answers": [
+    "Benito Juárez",
+    "Juárez",
+    "Juarez"
+   ],
+   "how": "Shot at Querétaro"
+  },
+  {
+   "category": "kill",
+   "person": "Tewodros II",
+   "location": "Ethiopia",
+   "date": "1868",
+   "answers": [
+    "Robert Napier"
+   ],
+   "how": "Suicide as Napier's army stormed Magdala"
+  },
+  {
+   "category": "kill",
+   "person": "Charles George Gordon",
+   "location": "Sudan",
+   "date": "1885",
+   "answers": [
+    "Muhammad Ahmad",
+    "The Mahdi",
+    "Mahdi"
+   ],
+   "how": "Killed at the fall of Khartoum"
+  },
+  {
+   "category": "kill",
+   "person": "Yohannes IV",
+   "location": "Ethiopia",
+   "date": "1889",
+   "answers": [
+    "Abdallahi ibn Muhammad",
+    "Khalifa Abdallahi"
+   ],
+   "how": "Killed at Gallabat"
+  },
+  {
+   "category": "kill",
+   "person": "Francisco Madero",
+   "location": "Mexico",
+   "date": "1913",
+   "answers": [
+    "Victoriano Huerta",
+    "Huerta"
+   ],
+   "how": "Shot after Huerta's coup"
+  },
+  {
+   "category": "kill",
+   "person": "Nicholas II",
+   "location": "Russian Empire",
+   "date": "1918",
+   "answers": [
+    "Vladimir Lenin",
+    "Lenin",
+    "Yakov Yurovsky"
+   ],
+   "how": "Shot by the Bolsheviks at Yekaterinburg"
+  },
+  {
+   "category": "kill",
+   "person": "Emiliano Zapata",
+   "location": "Mexico",
+   "date": "1919",
+   "answers": [
+    "Venustiano Carranza",
+    "Carranza"
+   ],
+   "how": "Ambushed by Carranza's troops"
+  },
+  {
+   "category": "kill",
+   "person": "Venustiano Carranza",
+   "location": "Mexico",
+   "date": "1920",
+   "answers": [
+    "Álvaro Obregón",
+    "Obregón",
+    "Obregon"
+   ],
+   "how": "Killed fleeing Obregón's revolt"
+  },
+  {
+   "category": "kill",
+   "person": "Augusto César Sandino",
+   "location": "Nicaragua",
+   "date": "1934",
+   "answers": [
+    "Anastasio Somoza García",
+    "Somoza"
+   ],
+   "how": "Shot by the National Guard"
+  },
+  {
+   "category": "kill",
+   "person": "Ernst Röhm",
+   "location": "Germany",
+   "date": "1934",
+   "answers": [
+    "Adolf Hitler",
+    "Hitler"
+   ],
+   "how": "Shot in the Night of the Long Knives"
+  },
+  {
+   "category": "kill",
+   "person": "Gregor Strasser",
+   "location": "Germany",
+   "date": "1934",
+   "answers": [
+    "Adolf Hitler",
+    "Hitler"
+   ],
+   "how": "Shot in the Night of the Long Knives"
+  },
+  {
+   "category": "kill",
+   "person": "Grigory Zinoviev",
+   "location": "Soviet Union",
+   "date": "1936",
+   "answers": [
+    "Joseph Stalin",
+    "Stalin"
+   ],
+   "how": "Shot after the first Moscow show trial"
+  },
+  {
+   "category": "kill",
+   "person": "Mikhail Tukhachevsky",
+   "location": "Soviet Union",
+   "date": "1937",
+   "answers": [
+    "Joseph Stalin",
+    "Stalin"
+   ],
+   "how": "Shot in the Great Purge"
+  },
+  {
+   "category": "kill",
+   "person": "Nikolai Bukharin",
+   "location": "Soviet Union",
+   "date": "1938",
+   "answers": [
+    "Joseph Stalin",
+    "Stalin"
+   ],
+   "how": "Shot after a show trial"
+  },
+  {
+   "category": "kill",
+   "person": "Leon Trotsky",
+   "location": "Soviet Union",
+   "date": "1940",
+   "answers": [
+    "Joseph Stalin",
+    "Stalin"
+   ],
+   "how": "Killed with an ice axe in Mexico"
+  },
+  {
+   "category": "kill",
+   "person": "Reinhard Heydrich",
+   "location": "Nazi Germany",
+   "date": "1942",
+   "answers": [
+    "Edvard Beneš",
+    "Benes"
+   ],
+   "how": "Killed in an attack ordered by the Czechoslovak government-in-exile"
+  },
+  {
+   "category": "kill",
+   "person": "Galeazzo Ciano",
+   "location": "Italy",
+   "date": "1944",
+   "answers": [
+    "Benito Mussolini",
+    "Mussolini"
+   ],
+   "how": "Shot for treason"
+  },
+  {
+   "category": "kill",
+   "person": "Erwin Rommel",
+   "location": "Nazi Germany",
+   "date": "1944",
+   "answers": [
+    "Adolf Hitler",
+    "Hitler"
+   ],
+   "how": "Forced to take poison"
+  },
+  {
+   "category": "kill",
+   "person": "Lavrentiy Beria",
+   "location": "Soviet Union",
+   "date": "1953",
+   "answers": [
+    "Nikita Khrushchev",
+    "Khrushchev"
+   ],
+   "how": "Shot after Khrushchev's move against him"
+  },
+  {
+   "category": "kill",
+   "person": "Faisal II",
+   "location": "Iraq",
+   "date": "1958",
+   "answers": [
+    "Abd al-Karim Qasim",
+    "Qasim"
+   ],
+   "how": "Killed in the 14 July Revolution"
+  },
+  {
+   "category": "kill",
+   "person": "Imre Nagy",
+   "location": "Hungary",
+   "date": "1958",
+   "answers": [
+    "János Kádár",
+    "Kádár",
+    "Kadar",
+    "Nikita Khrushchev"
+   ],
+   "how": "Hanged after the 1956 uprising"
+  },
+  {
+   "category": "kill",
+   "person": "Patrice Lumumba",
+   "location": "Congo",
+   "date": "1961",
+   "answers": [
+    "Moïse Tshombe",
+    "Tshombe",
+    "Mobutu Sese Seko",
+    "Mobutu"
+   ],
+   "how": "Shot in Katanga"
+  },
+  {
+   "category": "kill",
+   "person": "Sylvanus Olympio",
+   "location": "Togo",
+   "date": "1963",
+   "answers": [
+    "Gnassingbé Eyadéma",
+    "Eyadéma",
+    "Eyadema"
+   ],
+   "how": "Shot in a coup"
+  },
+  {
+   "category": "kill",
+   "person": "Abd al-Karim Qasim",
+   "location": "Iraq",
+   "date": "1963",
+   "answers": [
+    "Abdul Salam Arif",
+    "Arif"
+   ],
+   "how": "Shot after the Ramadan Revolution"
+  },
+  {
+   "category": "kill",
+   "person": "Ngô Đình Diệm",
+   "location": "South Vietnam",
+   "date": "1963",
+   "answers": [
+    "Dương Văn Minh",
+    "Duong Van Minh",
+    "Big Minh"
+   ],
+   "how": "Killed in a coup"
+  },
+  {
+   "category": "kill",
+   "person": "Che Guevara",
+   "location": "Cuba",
+   "date": "1967",
+   "answers": [
+    "René Barrientos",
+    "Barrientos"
+   ],
+   "how": "Executed in Bolivia"
+  },
+  {
+   "category": "kill",
+   "person": "Salvador Allende",
+   "location": "Chile",
+   "date": "1973",
+   "answers": [
+    "Augusto Pinochet",
+    "Pinochet"
+   ],
+   "how": "Died during Pinochet's coup"
+  },
+  {
+   "category": "kill",
+   "person": "Mohammad Daoud Khan",
+   "location": "Afghanistan",
+   "date": "1978",
+   "answers": [
+    "Nur Muhammad Taraki",
+    "Taraki"
+   ],
+   "how": "Killed in the Saur Revolution"
+  },
+  {
+   "category": "kill",
+   "person": "Zulfikar Ali Bhutto",
+   "location": "Pakistan",
+   "date": "1979",
+   "answers": [
+    "Muhammad Zia-ul-Haq",
+    "Zia-ul-Haq",
+    "Zia"
+   ],
+   "how": "Hanged after Zia's coup"
+  },
+  {
+   "category": "kill",
+   "person": "Nur Muhammad Taraki",
+   "location": "Afghanistan",
+   "date": "1979",
+   "answers": [
+    "Hafizullah Amin",
+    "Amin"
+   ],
+   "how": "Smothered on his deputy's order"
+  },
+  {
+   "category": "kill",
+   "person": "Hafizullah Amin",
+   "location": "Afghanistan",
+   "date": "1979",
+   "answers": [
+    "Leonid Brezhnev",
+    "Brezhnev"
+   ],
+   "how": "Killed in the Soviet assault on his palace"
+  },
+  {
+   "category": "kill",
+   "person": "Thomas Sankara",
+   "location": "Burkina Faso",
+   "date": "1987",
+   "answers": [
+    "Blaise Compaoré",
+    "Compaoré",
+    "Compaore"
+   ],
+   "how": "Killed in a coup"
+  },
+  {
+   "category": "kill",
+   "person": "Nicolae Ceaușescu",
+   "location": "Romania",
+   "date": "1989",
+   "answers": [
+    "Ion Iliescu",
+    "Iliescu"
+   ],
+   "how": "Shot after a summary trial"
+  },
+  {
+   "category": "kill",
+   "person": "Samuel Doe",
+   "location": "Liberia",
+   "date": "1990",
+   "answers": [
+    "Prince Johnson"
+   ],
+   "how": "Captured and killed by Johnson's rebels"
+  },
+  {
+   "category": "kill",
+   "person": "Mohammad Najibullah",
+   "location": "Afghanistan",
+   "date": "1996",
+   "answers": [
+    "Mullah Omar",
+    "Mohammed Omar"
+   ],
+   "how": "Killed when the Taliban took Kabul"
+  },
+  {
+   "category": "kill",
+   "person": "Saddam Hussein",
+   "location": "Iraq",
+   "date": "2006",
+   "answers": [
+    "George W. Bush",
+    "Bush",
+    "Nouri al-Maliki"
+   ],
+   "how": "Hanged after the US-led invasion"
+  },
+  {
+   "category": "kill",
+   "person": "Osama bin Laden",
+   "location": "al-Qaeda",
+   "date": "2011",
+   "answers": [
+    "Barack Obama",
+    "Obama"
+   ],
+   "how": "Killed in a US raid in Abbottabad"
+  },
+  {
+   "category": "kill",
+   "person": "Abu Bakr al-Baghdadi",
+   "location": "Islamic State",
+   "date": "2019",
+   "answers": [
+    "Donald Trump",
+    "Trump"
+   ],
+   "how": "Died in a US raid"
+  },
+  {
+   "category": "kill",
+   "person": "Qasem Soleimani",
+   "location": "Iran",
+   "date": "2020",
+   "answers": [
+    "Donald Trump",
+    "Trump"
+   ],
+   "how": "Killed in a US drone strike"
+  },
+  {
+   "category": "kill",
+   "person": "Ayman al-Zawahiri",
+   "location": "al-Qaeda",
+   "date": "2022",
+   "answers": [
+    "Joe Biden",
+    "Biden"
+   ],
+   "how": "Killed in a US drone strike"
+  },
+  {
+   "category": "kill",
+   "person": "Josiah",
+   "location": "Kingdom of Judah",
+   "date": "609 BC",
+   "answers": [
+    "Necho II",
+    "Necho"
+   ],
+   "how": "Killed at Megiddo"
+  },
+  {
+   "category": "kill",
+   "person": "Dong Zhuo",
+   "location": "Han dynasty",
+   "date": "192",
+   "answers": [
+    "Lü Bu",
+    "Lu Bu",
+    "Wang Yun"
+   ],
+   "how": "Killed by his adopted son"
+  },
+  {
+   "category": "kill",
+   "person": "Lü Bu",
+   "location": "Han dynasty",
+   "date": "199",
+   "answers": [
+    "Cao Cao"
+   ],
+   "how": "Executed after Xiapi"
+  },
+  {
+   "category": "kill",
+   "person": "Guan Yu",
+   "location": "Han dynasty",
+   "date": "220",
+   "answers": [
+    "Sun Quan"
+   ],
+   "how": "Captured and executed"
+  },
+  {
+   "category": "kill",
+   "person": "Yue Fei",
+   "location": "Song dynasty",
+   "date": "1142",
+   "answers": [
+    "Qin Hui",
+    "Emperor Gaozong of Song",
+    "Gaozong"
+   ],
+   "how": "Executed on false charges"
+  }
+ ]
+}

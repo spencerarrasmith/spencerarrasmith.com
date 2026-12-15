@@ -1,0 +1,4912 @@
+{
+ "version": 2,
+ "category": "kill",
+ "cards": [
+  {
+   "id": "k-843768",
+   "person": "Osama bin Laden",
+   "location": "al-Qaeda",
+   "event": "Abbottabad raid",
+   "date": "2011 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Barack Obama",
+    "Obama"
+   ],
+   "how": "Killed in a US raid in Abbottabad",
+   "fame": 343,
+   "source": "hand"
+  },
+  {
+   "id": "k-ca7df7",
+   "person": "Abu Bakr al-Baghdadi",
+   "location": "Islamic State",
+   "event": "Barisha raid",
+   "date": "2019 CE",
+   "emoji": "💣",
+   "answers": [
+    "Donald Trump",
+    "Trump"
+   ],
+   "how": "Died in a US raid",
+   "fame": 340,
+   "source": "hand"
+  },
+  {
+   "id": "k-cb0ece",
+   "person": "Qasem Soleimani",
+   "location": "Iran",
+   "event": "Baghdad Airport strike",
+   "date": "2020 CE",
+   "emoji": "🚀",
+   "answers": [
+    "Donald Trump",
+    "Trump"
+   ],
+   "how": "Killed in a US drone strike",
+   "fame": 340,
+   "source": "hand"
+  },
+  {
+   "id": "k-b41057",
+   "person": "Ernst Röhm",
+   "location": "Germany",
+   "event": "Night of the Long Knives",
+   "date": "1934 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Adolf Hitler",
+    "Hitler"
+   ],
+   "how": "Shot in the Night of the Long Knives",
+   "fame": 329,
+   "source": "hand"
+  },
+  {
+   "id": "k-4fdebd",
+   "person": "Gregor Strasser",
+   "location": "Germany",
+   "event": "Night of the Long Knives",
+   "date": "1934 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Adolf Hitler",
+    "Hitler"
+   ],
+   "how": "Shot in the Night of the Long Knives",
+   "fame": 329,
+   "source": "hand"
+  },
+  {
+   "id": "k-fea61a",
+   "person": "Erwin Rommel",
+   "location": "Nazi Germany",
+   "event": "Herrlingen",
+   "date": "1944 CE",
+   "emoji": "☠️",
+   "answers": [
+    "Adolf Hitler",
+    "Hitler"
+   ],
+   "how": "Forced to take poison",
+   "fame": 329,
+   "source": "hand"
+  },
+  {
+   "id": "k-50a2af",
+   "person": "Nicholas II",
+   "location": "Russian Empire",
+   "event": "Ipatiev House, Yekaterinburg",
+   "date": "1918 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Vladimir Lenin",
+    "Lenin",
+    "Yakov Yurovsky",
+    "Vladimir Ilyich Lenin",
+    "Yurovsky"
+   ],
+   "how": "Shot by the Bolsheviks at Yekaterinburg",
+   "fame": 297,
+   "source": "hand"
+  },
+  {
+   "id": "k-a4717b",
+   "person": "Duke of Enghien",
+   "location": "France",
+   "event": "Château de Vincennes",
+   "date": "1804 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Napoleon",
+    "Napoleon Bonaparte",
+    "Bonaparte",
+    "Napoleon I"
+   ],
+   "how": "Seized abroad and shot",
+   "fame": 289,
+   "source": "hand"
+  },
+  {
+   "id": "k-c437c8",
+   "person": "Andreas Hofer",
+   "location": "Tyrol",
+   "event": "Mantua",
+   "date": "1810 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Napoleon",
+    "Napoleon Bonaparte",
+    "Bonaparte",
+    "Napoleon I"
+   ],
+   "how": "Shot at Mantua on Napoleon's order",
+   "fame": 289,
+   "source": "hand"
+  },
+  {
+   "id": "k-4c0c58",
+   "person": "Dumnorix",
+   "location": "Aedui",
+   "event": "Gallic Wars",
+   "date": "54 BCE",
+   "emoji": "⚔️",
+   "answers": [
+    "Julius Caesar",
+    "Caesar"
+   ],
+   "how": "Killed by Caesar's cavalry while deserting",
+   "fame": 285,
+   "source": "hand"
+  },
+  {
+   "id": "k-051983",
+   "person": "Ptolemy XIII",
+   "location": "Ptolemaic Egypt",
+   "event": "Battle of the Nile",
+   "date": "47 BCE",
+   "emoji": "🌊",
+   "answers": [
+    "Julius Caesar",
+    "Caesar"
+   ],
+   "how": "Drowned fleeing Caesar's army at the Nile",
+   "fame": 285,
+   "source": "hand"
+  },
+  {
+   "id": "k-5bd6be",
+   "person": "Vercingetorix",
+   "location": "Arverni",
+   "event": "Tullianum, Rome",
+   "date": "46 BCE",
+   "emoji": "🪢",
+   "answers": [
+    "Julius Caesar",
+    "Caesar"
+   ],
+   "how": "Executed after Caesar's triumph",
+   "fame": 285,
+   "source": "hand"
+  },
+  {
+   "id": "k-4dd4ce",
+   "person": "Saddam Hussein",
+   "location": "Iraq",
+   "event": "Iraq War",
+   "date": "2006 CE",
+   "emoji": "🪢",
+   "answers": [
+    "George W. Bush",
+    "Bush",
+    "Nouri al-Maliki",
+    "Dubya",
+    "George Bush",
+    "Maliki"
+   ],
+   "how": "Hanged after the US-led invasion",
+   "fame": 282,
+   "source": "hand"
+  },
+  {
+   "id": "k-ce65ea",
+   "person": "Grigory Zinoviev",
+   "location": "Soviet Union",
+   "event": "Moscow Trials",
+   "date": "1936 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Joseph Stalin",
+    "Stalin",
+    "Josef Stalin",
+    "Iosif Stalin"
+   ],
+   "how": "Shot after the first Moscow show trial",
+   "fame": 281,
+   "source": "hand"
+  },
+  {
+   "id": "k-4ecf2f",
+   "person": "Mikhail Tukhachevsky",
+   "location": "Soviet Union",
+   "event": "Great Purge",
+   "date": "1937 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Joseph Stalin",
+    "Stalin",
+    "Josef Stalin",
+    "Iosif Stalin"
+   ],
+   "how": "Shot in the Great Purge",
+   "fame": 281,
+   "source": "hand"
+  },
+  {
+   "id": "k-23b5fe",
+   "person": "Nikolai Bukharin",
+   "location": "Soviet Union",
+   "event": "Moscow Trials",
+   "date": "1938 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Joseph Stalin",
+    "Stalin",
+    "Josef Stalin",
+    "Iosif Stalin"
+   ],
+   "how": "Shot after a show trial",
+   "fame": 281,
+   "source": "hand"
+  },
+  {
+   "id": "k-ecfe39",
+   "person": "Leon Trotsky",
+   "location": "Soviet Union",
+   "event": "Coyoacán, Mexico City",
+   "date": "1940 CE",
+   "emoji": "⛏️",
+   "answers": [
+    "Joseph Stalin",
+    "Stalin",
+    "Ramón Mercader",
+    "Josef Stalin",
+    "Iosif Stalin",
+    "Mercader"
+   ],
+   "how": "Killed with an ice axe in Mexico",
+   "fame": 281,
+   "source": "hand+wikidata"
+  },
+  {
+   "id": "k-e7b660",
+   "person": "Ayman al-Zawahiri",
+   "location": "al-Qaeda",
+   "event": "Kabul drone strike",
+   "date": "2022 CE",
+   "emoji": "🚀",
+   "answers": [
+    "Joe Biden",
+    "Biden",
+    "Joseph Biden"
+   ],
+   "how": "Killed in a US drone strike",
+   "fame": 279,
+   "source": "hand"
+  },
+  {
+   "id": "k-904549",
+   "person": "Darius III",
+   "location": "Achaemenid Empire",
+   "event": "Flight from Gaugamela",
+   "date": "330 BCE",
+   "emoji": "🗡️",
+   "answers": [
+    "Alexander the Great",
+    "Alexander",
+    "Alexander III of Macedon",
+    "Bessus",
+    "Alexander III"
+   ],
+   "how": "Fleeing Alexander; stabbed by his own satrap Bessus",
+   "fame": 267,
+   "source": "hand"
+  },
+  {
+   "id": "k-562437",
+   "person": "Cleitus the Black",
+   "location": "Macedon",
+   "event": "Feast at Maracanda",
+   "date": "328 BCE",
+   "emoji": "🗡️",
+   "answers": [
+    "Alexander the Great",
+    "Alexander"
+   ],
+   "how": "Speared by Alexander in a drunken quarrel",
+   "fame": 267,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-d497fb",
+   "person": "Mark Antony",
+   "location": "Roman Republic",
+   "event": "Fall of Alexandria",
+   "date": "30 BCE",
+   "emoji": "🗡️",
+   "answers": [
+    "Octavian",
+    "Augustus",
+    "Caesar Augustus",
+    "Octavius"
+   ],
+   "how": "Suicide as Octavian took Alexandria",
+   "fame": 248,
+   "source": "hand"
+  },
+  {
+   "id": "k-ad5500",
+   "person": "Cleopatra VII",
+   "location": "Ptolemaic Egypt",
+   "event": "Fall of Alexandria",
+   "date": "30 BCE",
+   "emoji": "🐍",
+   "answers": [
+    "Octavian",
+    "Augustus",
+    "Caesar Augustus",
+    "Octavius"
+   ],
+   "how": "Suicide rather than be paraded by Octavian",
+   "fame": 248,
+   "source": "hand"
+  },
+  {
+   "id": "k-af50e5",
+   "person": "Caesarion",
+   "location": "Ptolemaic Egypt",
+   "date": "30 BCE",
+   "emoji": "⚖️",
+   "answers": [
+    "Octavian",
+    "Augustus",
+    "Caesar Augustus",
+    "Octavius"
+   ],
+   "how": "Executed on Octavian's orders",
+   "fame": 248,
+   "source": "hand"
+  },
+  {
+   "id": "k-834a10",
+   "person": "Toghrul",
+   "location": "Keraite Khanate",
+   "event": "Flight from the Mongols",
+   "date": "1203 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Genghis Khan",
+    "Temüjin",
+    "Chinggis Khan",
+    "Jenghis Khan"
+   ],
+   "how": "Killed fleeing after his defeat by Genghis Khan",
+   "fame": 212,
+   "source": "hand"
+  },
+  {
+   "id": "k-eddbd1",
+   "person": "Jamukha",
+   "location": "Jadaran",
+   "date": "1206 CE",
+   "emoji": "🦴",
+   "answers": [
+    "Genghis Khan",
+    "Temüjin",
+    "Chinggis Khan",
+    "Jenghis Khan"
+   ],
+   "how": "Executed by his former blood brother",
+   "fame": 212,
+   "source": "hand"
+  },
+  {
+   "id": "k-8ccf7d",
+   "person": "Muhammad II of Khwarazm",
+   "location": "Khwarazmian Empire",
+   "event": "Island in the Caspian Sea",
+   "date": "1220 CE",
+   "emoji": "🏝️",
+   "answers": [
+    "Genghis Khan",
+    "Temüjin",
+    "Chinggis Khan",
+    "Jenghis Khan"
+   ],
+   "how": "Died fleeing the Mongol conquest",
+   "fame": 212,
+   "source": "hand"
+  },
+  {
+   "id": "k-13beda",
+   "person": "Mary, Queen of Scots",
+   "location": "Scotland",
+   "event": "Fotheringhay Castle",
+   "date": "1587 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Elizabeth I",
+    "Elizabeth"
+   ],
+   "how": "Beheaded at Fotheringhay",
+   "fame": 194,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-382c96",
+   "person": "James IV",
+   "location": "Scotland",
+   "event": "Battle of Flodden",
+   "date": "1513 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Henry VIII",
+    "Thomas Howard",
+    "Howard"
+   ],
+   "how": "Killed at Flodden",
+   "fame": 190,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-b1b71d",
+   "person": "Thomas More",
+   "location": "England",
+   "event": "Tower Hill",
+   "date": "1535 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Henry VIII"
+   ],
+   "how": "Beheaded",
+   "fame": 190,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-590f6c",
+   "person": "Anne Boleyn",
+   "location": "England",
+   "event": "Tower of London",
+   "date": "1536 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Henry VIII"
+   ],
+   "how": "Beheaded",
+   "fame": 190,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-abf21b",
+   "person": "Thomas Cromwell",
+   "location": "England",
+   "event": "Tower Hill",
+   "date": "1540 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Henry VIII"
+   ],
+   "how": "Beheaded",
+   "fame": 190,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-bc3656",
+   "person": "Catherine Howard",
+   "location": "England",
+   "event": "Tower of London",
+   "date": "1542 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Henry VIII"
+   ],
+   "how": "Beheaded",
+   "fame": 190,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-82a3b2",
+   "person": "Alexei Petrovich",
+   "location": "Tsardom of Russia",
+   "event": "Peter and Paul Fortress",
+   "date": "1718 CE",
+   "emoji": "⛓️",
+   "answers": [
+    "Peter the Great",
+    "Peter I",
+    "Peter"
+   ],
+   "how": "Died after interrogation under torture",
+   "fame": 183,
+   "source": "hand"
+  },
+  {
+   "id": "k-67be9a",
+   "person": "Peter III",
+   "location": "Russian Empire",
+   "event": "Ropsha",
+   "date": "1762 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Catherine the Great",
+    "Catherine II",
+    "Catherine"
+   ],
+   "how": "Killed in captivity after his wife's coup",
+   "fame": 180,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-53ee81",
+   "person": "Ivan VI",
+   "location": "Russian Empire",
+   "event": "Shlisselburg Fortress",
+   "date": "1764 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Catherine the Great",
+    "Catherine II",
+    "Catherine"
+   ],
+   "how": "Killed by guards under standing orders",
+   "fame": 180,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-1db3ab",
+   "person": "Galeazzo Ciano",
+   "location": "Italy",
+   "event": "Verona trial",
+   "date": "1944 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Benito Mussolini",
+    "Mussolini"
+   ],
+   "how": "Shot for treason",
+   "fame": 180,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-615868",
+   "person": "Arsinoe IV",
+   "location": "Ptolemaic Egypt",
+   "event": "Temple of Artemis, Ephesus",
+   "date": "41 BCE",
+   "emoji": "🗡️",
+   "answers": [
+    "Mark Antony",
+    "Antony",
+    "Cleopatra",
+    "Cleopatra VII"
+   ],
+   "how": "Executed by Antony at Cleopatra's request",
+   "fame": 175,
+   "source": "hand"
+  },
+  {
+   "id": "k-4a79f3",
+   "person": "Montezuma II",
+   "location": "Aztec Empire",
+   "event": "Siege of Tenochtitlan",
+   "date": "1520 CE",
+   "emoji": "⛓️",
+   "answers": [
+    "Hernán Cortés",
+    "Cortés",
+    "Cortez",
+    "Hernando Cortez"
+   ],
+   "how": "Died in Spanish captivity",
+   "fame": 173,
+   "source": "hand"
+  },
+  {
+   "id": "k-88f8a9",
+   "person": "Cuauhtémoc",
+   "location": "Aztec Empire",
+   "event": "Expedition to Honduras",
+   "date": "1525 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Hernán Cortés",
+    "Cortés",
+    "Cortez",
+    "Hernando Cortez"
+   ],
+   "how": "Executed on an expedition to Honduras",
+   "fame": 173,
+   "source": "hand"
+  },
+  {
+   "id": "k-cd84e4",
+   "person": "Lavrentiy Beria",
+   "location": "Soviet Union",
+   "event": "Moscow",
+   "date": "1953 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Nikita Khrushchev",
+    "Khrushchev",
+    "Pavel Batitsky",
+    "Khruschev",
+    "Krushchev",
+    "Kruschev",
+    "Batitsky"
+   ],
+   "how": "Shot after Khrushchev's move against him",
+   "fame": 171,
+   "source": "hand+wikidata"
+  },
+  {
+   "id": "k-714ab5",
+   "person": "Imre Nagy",
+   "location": "Hungary",
+   "event": "Budapest",
+   "date": "1958 CE",
+   "emoji": "🪢",
+   "answers": [
+    "János Kádár",
+    "Kádár",
+    "Nikita Khrushchev",
+    "Khruschev",
+    "Krushchev",
+    "Kruschev",
+    "Khrushchev"
+   ],
+   "how": "Hanged after the 1956 uprising",
+   "fame": 171,
+   "source": "hand"
+  },
+  {
+   "id": "k-6d9596",
+   "person": "Hemu",
+   "location": "Sur Empire",
+   "event": "Second Battle of Panipat",
+   "date": "1556 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Akbar",
+    "Bairam Khan",
+    "Akbar the Great"
+   ],
+   "how": "Beheaded after the Second Battle of Panipat",
+   "fame": 169,
+   "source": "hand"
+  },
+  {
+   "id": "k-0e4c5e",
+   "person": "Bayezid I",
+   "location": "Ottoman Empire",
+   "event": "Battle of Ankara",
+   "date": "1403 CE",
+   "emoji": "⛓️",
+   "answers": [
+    "Timur",
+    "Tamerlane",
+    "Timur Lenk"
+   ],
+   "how": "Died in captivity after Ankara",
+   "fame": 163,
+   "source": "hand"
+  },
+  {
+   "id": "k-cb13a1",
+   "person": "Maximian",
+   "location": "Roman Empire",
+   "event": "Massilia",
+   "date": "310 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Constantine the Great",
+    "Constantine",
+    "Constantine I"
+   ],
+   "how": "Forced to kill himself after a failed revolt",
+   "fame": 161,
+   "source": "hand"
+  },
+  {
+   "id": "k-5a6e60",
+   "person": "Maxentius",
+   "location": "Roman Empire",
+   "event": "Battle of the Milvian Bridge",
+   "date": "312 CE",
+   "emoji": "🌊",
+   "answers": [
+    "Constantine the Great",
+    "Constantine",
+    "Constantine I"
+   ],
+   "how": "Drowned at the Milvian Bridge",
+   "fame": 161,
+   "source": "hand"
+  },
+  {
+   "id": "k-7798d6",
+   "person": "Licinius",
+   "location": "Roman Empire",
+   "event": "Thessalonica",
+   "date": "325 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Constantine the Great",
+    "Constantine",
+    "Constantine I"
+   ],
+   "how": "Executed after his surrender",
+   "fame": 161,
+   "source": "hand+wikidata"
+  },
+  {
+   "id": "k-178cfd",
+   "person": "Crispus",
+   "location": "Roman Empire",
+   "event": "Pola",
+   "date": "326 CE",
+   "emoji": "⚖️",
+   "answers": [
+    "Constantine the Great",
+    "Constantine",
+    "Constantine I"
+   ],
+   "how": "Executed by his father",
+   "fame": 161,
+   "source": "hand"
+  },
+  {
+   "id": "k-9bc39c",
+   "person": "Raynald of Châtillon",
+   "location": "Oultrejordain",
+   "event": "Battle of Hattin",
+   "date": "1187 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Saladin",
+    "Salah ad-Din",
+    "Salahuddin",
+    "Salah al-Din"
+   ],
+   "how": "Executed by Saladin after Hattin",
+   "fame": 159,
+   "source": "hand"
+  },
+  {
+   "id": "k-e86689",
+   "person": "Louis II of Hungary",
+   "location": "Hungary",
+   "event": "Battle of Mohács",
+   "date": "1526 CE",
+   "emoji": "🌊",
+   "answers": [
+    "Suleiman the Magnificent",
+    "Suleiman I",
+    "Suleiman",
+    "Suleyman",
+    "Suleyman the Magnificent"
+   ],
+   "how": "Died fleeing the defeat at Mohács",
+   "fame": 154,
+   "source": "hand"
+  },
+  {
+   "id": "k-5e163c",
+   "person": "Şehzade Mustafa",
+   "location": "Ottoman Empire",
+   "event": "Ereğli camp",
+   "date": "1553 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Suleiman the Magnificent",
+    "Suleiman I",
+    "Suleiman",
+    "Suleyman",
+    "Suleyman the Magnificent"
+   ],
+   "how": "Strangled on his father's order",
+   "fame": 154,
+   "source": "hand"
+  },
+  {
+   "id": "k-b6c9ac",
+   "person": "Tecumseh",
+   "location": "Tecumseh's Confederacy",
+   "event": "Battle of the Thames",
+   "date": "1813 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "William Henry Harrison",
+    "William Harrison",
+    "Harrison"
+   ],
+   "how": "Killed at the Thames",
+   "fame": 141,
+   "source": "hand"
+  },
+  {
+   "id": "k-21bf39",
+   "person": "Hafizullah Amin",
+   "location": "Afghanistan",
+   "event": "Operation Storm-333",
+   "date": "1979 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Leonid Brezhnev",
+    "Brezhnev"
+   ],
+   "how": "Killed in the Soviet assault on his palace",
+   "fame": 140,
+   "source": "hand"
+  },
+  {
+   "id": "k-ef7c29",
+   "person": "Britannicus",
+   "location": "Roman Empire",
+   "event": "Imperial banquet",
+   "date": "55 CE",
+   "emoji": "☠️",
+   "answers": [
+    "Nero"
+   ],
+   "how": "Poisoned at Nero's order",
+   "fame": 138,
+   "source": "hand"
+  },
+  {
+   "id": "k-acff50",
+   "person": "Agrippina the Younger",
+   "location": "Roman Empire",
+   "event": "Baiae",
+   "date": "59 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Nero"
+   ],
+   "how": "Murdered on her son's order",
+   "fame": 138,
+   "source": "hand"
+  },
+  {
+   "id": "k-e1cec2",
+   "person": "Georges Danton",
+   "location": "France",
+   "event": "Reign of Terror",
+   "date": "1794 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Maximilien Robespierre",
+    "Robespierre"
+   ],
+   "how": "Guillotined",
+   "fame": 133,
+   "source": "hand"
+  },
+  {
+   "id": "k-d31d2d",
+   "person": "Messalina",
+   "location": "Roman Empire",
+   "event": "Gardens of Lucullus",
+   "date": "48 CE",
+   "emoji": "⚖️",
+   "answers": [
+    "Claudius",
+    "Narcissus"
+   ],
+   "how": "Executed on Claudius's orders after her bigamous marriage",
+   "fame": 130,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-59f257",
+   "person": "Charles I",
+   "location": "England",
+   "event": "Banqueting House, Whitehall",
+   "date": "1649 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Oliver Cromwell",
+    "Cromwell"
+   ],
+   "how": "Beheaded",
+   "fame": 125,
+   "source": "hand"
+  },
+  {
+   "id": "k-54f802",
+   "person": "Constantine XI Palaiologos",
+   "location": "Byzantine Empire",
+   "event": "Fall of Constantinople",
+   "date": "1453 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Mehmed II",
+    "Mehmed the Conqueror",
+    "Mehmet II",
+    "Mehmet the Conqueror",
+    "Mehmed"
+   ],
+   "how": "Died in the Fall of Constantinople",
+   "fame": 123,
+   "source": "hand"
+  },
+  {
+   "id": "k-96da75",
+   "person": "Pompey",
+   "location": "Roman Republic",
+   "event": "Pelusium",
+   "date": "48 BCE",
+   "emoji": "🗡️",
+   "answers": [
+    "Ptolemy XIII"
+   ],
+   "how": "Murdered on landing in Egypt on Ptolemy's orders",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-e2510f",
+   "person": "Al-Musta'sim",
+   "location": "Abbasid Caliphate",
+   "event": "Siege of Baghdad",
+   "date": "1258 CE",
+   "emoji": "🐎",
+   "answers": [
+    "Hulagu Khan",
+    "Hulagu"
+   ],
+   "how": "Executed after the sack of Baghdad",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-95c761",
+   "person": "Simon de Montfort",
+   "location": "England",
+   "event": "Battle of Evesham",
+   "date": "1265 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Edward I",
+    "Edward Longshanks",
+    "Longshanks"
+   ],
+   "how": "Killed at Evesham",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-454af4",
+   "person": "Llywelyn ap Gruffudd",
+   "location": "Wales",
+   "event": "Battle of Orewin Bridge",
+   "date": "1282 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Edward I",
+    "Edward Longshanks",
+    "Longshanks"
+   ],
+   "how": "Killed by Edward's forces at Orewin Bridge",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-2594c3",
+   "person": "Dafydd ap Gruffydd",
+   "location": "Wales",
+   "event": "Shrewsbury",
+   "date": "1283 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Edward I",
+    "Edward Longshanks",
+    "Longshanks"
+   ],
+   "how": "Hanged, drawn and quartered",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-47a37d",
+   "person": "William Wallace",
+   "location": "Scotland",
+   "event": "Smithfield, London",
+   "date": "1305 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Edward I",
+    "Edward Longshanks",
+    "Longshanks"
+   ],
+   "how": "Executed in London",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-57df44",
+   "person": "John of Bohemia",
+   "location": "Kingdom of Bohemia",
+   "event": "Battle of Crécy",
+   "date": "1346 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Edward III",
+    "Edward the Black Prince"
+   ],
+   "how": "Killed at Crécy",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-a0eff8",
+   "person": "Henry VI",
+   "location": "England",
+   "event": "Tower of London",
+   "date": "1471 CE",
+   "emoji": "⛓️",
+   "answers": [
+    "Edward IV"
+   ],
+   "how": "Killed in the Tower of London",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-527a39",
+   "person": "Concino Concini",
+   "location": "France",
+   "event": "Louvre",
+   "date": "1617 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Louis XIII"
+   ],
+   "how": "Shot on the young king's order",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-a1772a",
+   "person": "Michel Ney",
+   "location": "France",
+   "event": "Luxembourg Gardens, Paris",
+   "date": "1815 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Louis XVIII"
+   ],
+   "how": "Shot for treason",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-2148a0",
+   "person": "Maximilian I of Mexico",
+   "location": "Mexico",
+   "event": "Siege of Querétaro",
+   "date": "1867 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Benito Juárez",
+    "Juárez"
+   ],
+   "how": "Shot at Querétaro",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-979f19",
+   "person": "Salvador Allende",
+   "location": "Chile",
+   "event": "Chilean coup",
+   "date": "1973 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Augusto Pinochet",
+    "Pinochet"
+   ],
+   "how": "Died during Pinochet's coup",
+   "fame": 120,
+   "source": "hand"
+  },
+  {
+   "id": "k-057f00",
+   "person": "Sejanus",
+   "location": "Roman Empire",
+   "event": "Tullianum, Rome",
+   "date": "31 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Tiberius"
+   ],
+   "how": "Denounced by Tiberius and strangled",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-ffcb71",
+   "person": "Simon bar Kokhba",
+   "location": "Roman Empire",
+   "event": "Siege of Betar",
+   "date": "135 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Hadrian"
+   ],
+   "how": "Killed as Hadrian's legions took his last fortress",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-c332fb",
+   "person": "Lucilla",
+   "location": "Roman Empire",
+   "event": "Capri",
+   "date": "182 CE",
+   "emoji": "⚖️",
+   "answers": [
+    "Commodus"
+   ],
+   "how": "Exiled and executed for plotting against her brother",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-637cef",
+   "person": "Abd al-Rahman al-Ghafiqi",
+   "location": "Umayyad Caliphate",
+   "event": "Battle of Tours",
+   "date": "732 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Charles Martel",
+    "Martel"
+   ],
+   "how": "Killed when Charles Martel's Franks stopped his army",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-743a94",
+   "person": "Ja'far ibn Yahya",
+   "location": "Abbasid Caliphate",
+   "event": "Fall of the Barmakids",
+   "date": "803 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Harun al-Rashid",
+    "Rashid"
+   ],
+   "how": "Beheaded on the caliph's sudden order",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-6e47b2",
+   "person": "Thomas Wentworth, 1st Earl of Strafford",
+   "location": "Kingdom of England",
+   "event": "Tower Hill",
+   "date": "1641 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Charles I of England",
+    "Charles I"
+   ],
+   "how": "Beheaded after the king signed his death warrant",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-176971",
+   "person": "Ivan Ivanovich",
+   "location": "Tsardom of Russia",
+   "event": "Alexandrova Sloboda",
+   "date": "1581 CE",
+   "emoji": "💥",
+   "answers": [
+    "Ivan the Terrible",
+    "Ivan IV",
+    "Ivan Grozny",
+    "Ivan"
+   ],
+   "how": "Struck down by his father",
+   "fame": 117,
+   "source": "hand"
+  },
+  {
+   "id": "k-3aadf0",
+   "person": "Decebalus",
+   "location": "Dacia",
+   "event": "Conquest of Dacia",
+   "date": "106 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Trajan"
+   ],
+   "how": "Suicide to avoid capture by Trajan's cavalry",
+   "fame": 116,
+   "source": "hand"
+  },
+  {
+   "id": "k-5460eb",
+   "person": "Harold Godwinson",
+   "location": "England",
+   "event": "Battle of Hastings",
+   "date": "1066 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "William the Conqueror",
+    "William I",
+    "William"
+   ],
+   "how": "Killed at Hastings",
+   "fame": 113,
+   "source": "hand"
+  },
+  {
+   "id": "k-5d6801",
+   "person": "William the Silent",
+   "location": "Dutch Republic",
+   "event": "Prinsenhof, Delft",
+   "date": "1584 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Philip II of Spain",
+    "Philip II",
+    "Balthasar Gérard",
+    "Gérard"
+   ],
+   "how": "Shot by an assassin answering Philip's bounty",
+   "fame": 111,
+   "source": "hand+wikidata"
+  },
+  {
+   "id": "k-677b13",
+   "person": "Vitellius",
+   "location": "Roman Empire",
+   "event": "Gemonian Stairs",
+   "date": "69 CE",
+   "emoji": "👥",
+   "answers": [
+    "Vespasian"
+   ],
+   "how": "Dragged through Rome and killed by Flavian troops",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-04bac8",
+   "person": "Yaropolk I",
+   "location": "Kievan Rus'",
+   "event": "Rodnya",
+   "date": "980 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Vladimir the Great",
+    "Vladimir"
+   ],
+   "how": "Killed by Vladimir's men at a parley",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-765f55",
+   "person": "Roger Mortimer",
+   "location": "Kingdom of England",
+   "event": "Tyburn",
+   "date": "1330 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Edward III of England",
+    "Edward III"
+   ],
+   "how": "Hanged after the young king's coup at Nottingham",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-43d9e7",
+   "person": "Ibrahim Lodi",
+   "location": "Delhi Sultanate",
+   "event": "First Battle of Panipat",
+   "date": "1526 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Babur",
+    "Babar"
+   ],
+   "how": "Killed at the First Battle of Panipat",
+   "fame": 108,
+   "source": "hand"
+  },
+  {
+   "id": "k-207651",
+   "person": "Lady Jane Grey",
+   "location": "England",
+   "event": "Tower of London",
+   "date": "1554 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Mary I",
+    "Bloody Mary",
+    "Mary"
+   ],
+   "how": "Beheaded",
+   "fame": 103,
+   "source": "hand"
+  },
+  {
+   "id": "k-6eff47",
+   "person": "Mithridates VI",
+   "location": "Pontus",
+   "event": "Panticapaeum",
+   "date": "63 BCE",
+   "emoji": "🗡️",
+   "answers": [
+    "Pompey",
+    "Pompey the Great",
+    "Gnaeus Pompeius Magnus",
+    "Gnaeus Magnus",
+    "Magnus"
+   ],
+   "how": "Suicide after his defeat by Pompey and his son's revolt",
+   "fame": 102,
+   "source": "hand"
+  },
+  {
+   "id": "k-ec3b2f",
+   "person": "Richard III",
+   "location": "England",
+   "event": "Battle of Bosworth Field",
+   "date": "1485 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Henry VII",
+    "Henry Tudor",
+    "Tudor"
+   ],
+   "how": "Killed at Bosworth",
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-75417a",
+   "person": "Archduke Franz Ferdinand of Austria",
+   "location": "Austria-Hungary",
+   "event": "Sarajevo",
+   "date": "1914 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Gavrilo Princip",
+    "Princip"
+   ],
+   "fame": 100,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-b8fc06",
+   "person": "Cicero",
+   "location": "Roman Republic",
+   "event": "Formia",
+   "date": "43 BCE",
+   "emoji": "🪓",
+   "answers": [
+    "Mark Antony",
+    "Marcus Antonius",
+    "Antony",
+    "Antonius"
+   ],
+   "how": "Proscribed and killed at Antony's insistence",
+   "fame": 99,
+   "source": "hand"
+  },
+  {
+   "id": "k-c9a48c",
+   "person": "Antigonus II Mattathias",
+   "location": "Hasmonean Kingdom",
+   "event": "Antioch",
+   "date": "37 BCE",
+   "emoji": "🪓",
+   "answers": [
+    "Mark Antony",
+    "Antony",
+    "Herod the Great",
+    "Herod"
+   ],
+   "how": "Beheaded by Antony at Herod's request",
+   "fame": 99,
+   "source": "hand"
+  },
+  {
+   "id": "k-18d5d0",
+   "person": "Dara Shikoh",
+   "location": "Mughal Empire",
+   "event": "Delhi",
+   "date": "1659 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Aurangzeb",
+    "Alamgir"
+   ],
+   "how": "Executed by his brother",
+   "fame": 96,
+   "source": "hand"
+  },
+  {
+   "id": "k-1d5d8f",
+   "person": "Sambhaji",
+   "location": "Maratha Empire",
+   "event": "Tulapur",
+   "date": "1689 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Aurangzeb",
+    "Alamgir"
+   ],
+   "how": "Tortured and executed",
+   "fame": 96,
+   "source": "hand"
+  },
+  {
+   "id": "k-4d3293",
+   "person": "Magnus Maximus",
+   "location": "Western Roman Empire",
+   "event": "Aquileia",
+   "date": "388 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Theodosius I",
+    "Theodosius the Great",
+    "Theodosius"
+   ],
+   "how": "Executed after defeat by Theodosius",
+   "fame": 95,
+   "source": "hand"
+  },
+  {
+   "id": "k-b925eb",
+   "person": "Eugenius",
+   "location": "Western Roman Empire",
+   "event": "Battle of the Frigidus",
+   "date": "394 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Theodosius I",
+    "Theodosius the Great",
+    "Theodosius"
+   ],
+   "how": "Executed after the Frigidus",
+   "fame": 95,
+   "source": "hand"
+  },
+  {
+   "id": "k-0a2197",
+   "person": "Duke of Monmouth",
+   "location": "England",
+   "event": "Battle of Sedgemoor",
+   "date": "1685 CE",
+   "emoji": "🪓",
+   "answers": [
+    "James II"
+   ],
+   "how": "Beheaded after Sedgemoor",
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-27c6cb",
+   "person": "Thomas of Woodstock",
+   "location": "Kingdom of England",
+   "event": "Calais",
+   "date": "1397 CE",
+   "emoji": "🛏️",
+   "answers": [
+    "Richard II of England",
+    "Thomas Mowbray",
+    "Richard II",
+    "Mowbray"
+   ],
+   "how": "Smothered in prison on his nephew's orders",
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-a0cf03",
+   "person": "Leonidas I",
+   "location": "Sparta",
+   "event": "Battle of Thermopylae",
+   "date": "480 BCE",
+   "emoji": "⚔️",
+   "answers": [
+    "Xerxes I",
+    "Xerxes"
+   ],
+   "how": "Killed fighting Xerxes's army at Thermopylae",
+   "fame": 94,
+   "source": "hand"
+  },
+  {
+   "id": "k-2b0df9",
+   "person": "Gaspard de Coligny",
+   "location": "France",
+   "event": "St. Bartholomew's Day Massacre",
+   "date": "1572 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Duke of Guise",
+    "Henry, Duke of Guise",
+    "Catherine de' Medici",
+    "Henry of Guise",
+    "Guise",
+    "Medici"
+   ],
+   "how": "Killed in the St. Bartholomew's Day massacre",
+   "fame": 91,
+   "source": "hand"
+  },
+  {
+   "id": "k-0a41d3",
+   "person": "Patrice Lumumba",
+   "location": "Congo",
+   "event": "Katanga",
+   "date": "1961 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Moïse Tshombe",
+    "Tshombe",
+    "Mobutu Sese Seko",
+    "Mobutu",
+    "Mobutu Seko",
+    "Seko"
+   ],
+   "how": "Shot in Katanga",
+   "fame": 91,
+   "source": "hand"
+  },
+  {
+   "id": "k-02204d",
+   "person": "Phocas",
+   "location": "Byzantine Empire",
+   "event": "Revolt of Heraclius",
+   "date": "610 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Heraclius"
+   ],
+   "how": "Executed by his successor",
+   "fame": 90,
+   "source": "hand"
+  },
+  {
+   "id": "k-2aa7e7",
+   "person": "John Comyn",
+   "location": "Scotland",
+   "event": "Greyfriars Kirk, Dumfries",
+   "date": "1306 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Robert the Bruce",
+    "Robert I",
+    "Bruce"
+   ],
+   "how": "Stabbed in Greyfriars Kirk, Dumfries",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-3bb9e1",
+   "person": "Thomas of Lancaster",
+   "location": "England",
+   "event": "Battle of Boroughbridge",
+   "date": "1322 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Edward II"
+   ],
+   "how": "Executed after Boroughbridge",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-99fa52",
+   "person": "Atahualpa",
+   "location": "Inca Empire",
+   "event": "Cajamarca",
+   "date": "1533 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Francisco Pizarro",
+    "Pizarro"
+   ],
+   "how": "Executed by the conquistadors",
+   "fame": 90,
+   "source": "hand"
+  },
+  {
+   "id": "k-547354",
+   "person": "Claudius",
+   "location": "Roman Empire",
+   "event": "Imperial palace, Rome",
+   "date": "54 CE",
+   "emoji": "☠️",
+   "answers": [
+    "Agrippina the Younger",
+    "Agrippina"
+   ],
+   "how": "Said to have been poisoned with mushrooms",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-dedf17",
+   "person": "Richard Neville, 16th Earl of Warwick",
+   "location": "Kingdom of England",
+   "event": "Battle of Barnet",
+   "date": "1471 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Edward IV of England",
+    "Edward IV"
+   ],
+   "how": "Killed fleeing Edward IV's victory",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-9a8158",
+   "person": "George, Duke of Clarence",
+   "location": "Kingdom of England",
+   "event": "Tower of London",
+   "date": "1478 CE",
+   "emoji": "🍷",
+   "answers": [
+    "Edward IV of England",
+    "Edward IV"
+   ],
+   "how": "Drowned in a butt of malmsey wine, as tradition has it",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-cbe092",
+   "person": "Geta",
+   "location": "Roman Empire",
+   "event": "Imperial palace",
+   "date": "211 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Caracalla"
+   ],
+   "how": "Murdered by his co-emperor brother",
+   "fame": 89,
+   "source": "hand+wikidata"
+  },
+  {
+   "id": "k-409c69",
+   "person": "Odoacer",
+   "location": "Kingdom of Italy",
+   "event": "Banquet at Ravenna",
+   "date": "493 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Theodoric the Great",
+    "Theodoric"
+   ],
+   "how": "Killed by Theodoric at a banquet",
+   "fame": 86,
+   "source": "hand"
+  },
+  {
+   "id": "k-174911",
+   "person": "Jacques de Molay",
+   "location": "Knights Templar",
+   "event": "Île de la Cité, Paris",
+   "date": "1314 CE",
+   "emoji": "🔥",
+   "answers": [
+    "Philip IV of France",
+    "Philip the Fair",
+    "Philip IV"
+   ],
+   "how": "Burned at the stake",
+   "fame": 85,
+   "source": "hand"
+  },
+  {
+   "id": "k-f30b68",
+   "person": "Takeda Katsuyori",
+   "location": "Japan",
+   "event": "Battle of Tenmokuzan",
+   "date": "1582 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Oda Nobunaga",
+    "Nobunaga",
+    "Tokugawa Ieyasu",
+    "Oda",
+    "Tokugawa",
+    "Ieyasu"
+   ],
+   "how": "Suicide after the invasion of Kai",
+   "fame": 85,
+   "source": "hand"
+  },
+  {
+   "id": "k-f9335c",
+   "person": "Ishida Mitsunari",
+   "location": "Japan",
+   "event": "Battle of Sekigahara",
+   "date": "1600 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Tokugawa Ieyasu",
+    "Ieyasu",
+    "Tokugawa"
+   ],
+   "how": "Executed after Sekigahara",
+   "fame": 85,
+   "source": "hand"
+  },
+  {
+   "id": "k-64aa93",
+   "person": "Toyotomi Hideyori",
+   "location": "Japan",
+   "event": "Siege of Osaka",
+   "date": "1615 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Tokugawa Ieyasu",
+    "Ieyasu",
+    "Tokugawa"
+   ],
+   "how": "Suicide at the fall of Osaka Castle",
+   "fame": 85,
+   "source": "hand"
+  },
+  {
+   "id": "k-d023aa",
+   "person": "Imagawa Yoshimoto",
+   "location": "Japan",
+   "event": "Battle of Okehazama",
+   "date": "1560 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Oda Nobunaga",
+    "Nobunaga",
+    "Oda"
+   ],
+   "how": "Killed at Okehazama",
+   "fame": 81,
+   "source": "hand"
+  },
+  {
+   "id": "k-2be63c",
+   "person": "Mariamne I",
+   "location": "Judea",
+   "date": "29 BCE",
+   "emoji": "⚖️",
+   "answers": [
+    "Herod the Great",
+    "Herod"
+   ],
+   "how": "Executed by her husband",
+   "fame": 80,
+   "source": "hand"
+  },
+  {
+   "id": "k-6f2d46",
+   "person": "Roderic",
+   "location": "Visigothic Kingdom",
+   "event": "Battle of Guadalete",
+   "date": "711 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Tariq ibn Ziyad"
+   ],
+   "how": "Killed as Tariq's army conquered Iberia",
+   "fame": 80,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-0bde14",
+   "person": "Ali Pasha of Yanina",
+   "location": "Pashalik of Yanina",
+   "event": "Ioannina",
+   "date": "1822 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Mahmud II"
+   ],
+   "how": "Killed by the sultan's forces",
+   "fame": 79,
+   "source": "hand"
+  },
+  {
+   "id": "k-a60f27",
+   "person": "Olaf II of Norway",
+   "location": "Norway",
+   "event": "Battle of Stiklestad",
+   "date": "1030 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Cnut the Great",
+    "Cnut",
+    "Canute",
+    "Knut",
+    "Canute the Great"
+   ],
+   "how": "Killed at Stiklestad by forces loyal to Cnut",
+   "fame": 78,
+   "source": "hand"
+  },
+  {
+   "id": "k-9bb258",
+   "person": "John the Fearless",
+   "location": "Burgundy",
+   "event": "Bridge at Montereau",
+   "date": "1419 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Charles VII",
+    "Charles VII of France"
+   ],
+   "how": "Killed at Montereau by the Dauphin's men",
+   "fame": 78,
+   "source": "hand"
+  },
+  {
+   "id": "k-dfe6b1",
+   "person": "Akechi Mitsuhide",
+   "location": "Japan",
+   "event": "Battle of Yamazaki",
+   "date": "1582 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Toyotomi Hideyoshi",
+    "Hideyoshi",
+    "Toyotomi"
+   ],
+   "how": "Killed fleeing after Yamazaki",
+   "fame": 78,
+   "source": "hand"
+  },
+  {
+   "id": "k-0b5b92",
+   "person": "Henry, Duke of Guise",
+   "location": "France",
+   "event": "Château de Blois",
+   "date": "1588 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Henry III of France",
+    "Henry III"
+   ],
+   "how": "Killed by the king's guards at Blois",
+   "fame": 77,
+   "source": "hand"
+  },
+  {
+   "id": "k-ed4522",
+   "person": "Julius Caesar",
+   "location": "Roman Republic",
+   "event": "Theatre of Pompey",
+   "date": "44 BCE",
+   "emoji": "🗡️",
+   "answers": [
+    "Brutus",
+    "Marcus Junius Brutus",
+    "Cassius",
+    "Gaius Cassius Longinus",
+    "Decimus Junius Brutus Albinus",
+    "Publius Servilius Casca",
+    "Tillius Cimber",
+    "Marcus Brutus",
+    "Gaius Longinus",
+    "Longinus",
+    "Decimus Albinus",
+    "Albinus",
+    "Publius Casca",
+    "Casca",
+    "Cimber"
+   ],
+   "how": "Stabbed in the Senate",
+   "fame": 76,
+   "source": "hand+wikidata"
+  },
+  {
+   "id": "k-101856",
+   "person": "Stilicho",
+   "location": "Western Roman Empire",
+   "event": "Ravenna",
+   "date": "408 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Honorius"
+   ],
+   "how": "Executed on the emperor's order",
+   "fame": 76,
+   "source": "hand"
+  },
+  {
+   "id": "k-fdcb48",
+   "person": "Harald Hardrada",
+   "location": "Norway",
+   "event": "Battle of Stamford Bridge",
+   "date": "1066 CE",
+   "emoji": "🏹",
+   "answers": [
+    "Harold Godwinson",
+    "Harold II",
+    "Godwinson"
+   ],
+   "how": "Killed at Stamford Bridge",
+   "fame": 76,
+   "source": "hand"
+  },
+  {
+   "id": "k-0fc867",
+   "person": "Alexander Hamilton",
+   "location": "United States",
+   "event": "Burr–Hamilton duel",
+   "date": "1804 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Aaron Burr",
+    "Burr"
+   ],
+   "fame": 76,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-60e000",
+   "person": "John F. Kennedy",
+   "location": "United States",
+   "event": "Dealey Plaza",
+   "date": "1963 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Lee Harvey Oswald",
+    "James Files",
+    "Lee Oswald",
+    "Oswald",
+    "Files"
+   ],
+   "fame": 75,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-d0533a",
+   "person": "Spartacus",
+   "location": "Roman Republic",
+   "event": "Third Servile War",
+   "date": "71 BCE",
+   "emoji": "⚔️",
+   "answers": [
+    "Marcus Licinius Crassus",
+    "Crassus",
+    "Marcus Crassus"
+   ],
+   "how": "Killed in the final battle of the Third Servile War",
+   "fame": 74,
+   "source": "hand"
+  },
+  {
+   "id": "k-7bc8d2",
+   "person": "Zulfikar Ali Bhutto",
+   "location": "Pakistan",
+   "event": "Rawalpindi",
+   "date": "1979 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Muhammad Zia-ul-Haq",
+    "Zia-ul-Haq",
+    "Zia"
+   ],
+   "how": "Hanged after Zia's coup",
+   "fame": 73,
+   "source": "hand"
+  },
+  {
+   "id": "k-92d455",
+   "person": "Xiang Yu",
+   "location": "Western Chu",
+   "event": "Battle of Gaixia",
+   "date": "202 BCE",
+   "emoji": "🗡️",
+   "answers": [
+    "Liu Bang",
+    "Emperor Gaozu of Han",
+    "Gaozu",
+    "Liu"
+   ],
+   "how": "Suicide after defeat at Gaixia",
+   "fame": 72,
+   "source": "hand"
+  },
+  {
+   "id": "k-c436db",
+   "person": "Jugurtha",
+   "location": "Numidia",
+   "event": "Tullianum, Rome",
+   "date": "104 BCE",
+   "emoji": "⛓️",
+   "answers": [
+    "Gaius Marius",
+    "Marius"
+   ],
+   "how": "Paraded in Marius's triumph, died in prison",
+   "fame": 72,
+   "source": "hand"
+  },
+  {
+   "id": "k-5c55b3",
+   "person": "Richard II",
+   "location": "England",
+   "event": "Pontefract Castle",
+   "date": "1400 CE",
+   "emoji": "⛓️",
+   "answers": [
+    "Henry IV",
+    "Henry Bolingbroke",
+    "Bolingbroke"
+   ],
+   "how": "Died in captivity at Pontefract",
+   "fame": 72,
+   "source": "hand"
+  },
+  {
+   "id": "k-f819f3",
+   "person": "Huáscar",
+   "location": "Inca Empire",
+   "event": "Inca Civil War",
+   "date": "1532 CE",
+   "emoji": "⚖️",
+   "answers": [
+    "Atahualpa",
+    "Atahuallpa"
+   ],
+   "how": "Killed on his brother's orders",
+   "fame": 71,
+   "source": "hand"
+  },
+  {
+   "id": "k-696ec2",
+   "person": "Albrecht von Wallenstein",
+   "location": "Holy Roman Empire",
+   "event": "Eger (Cheb)",
+   "date": "1634 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Ferdinand II",
+    "Ferdinand II, Holy Roman Emperor"
+   ],
+   "how": "Assassinated with the emperor's approval",
+   "fame": 71,
+   "source": "hand"
+  },
+  {
+   "id": "k-ad6f79",
+   "person": "Reinhard Heydrich",
+   "location": "Nazi Germany",
+   "event": "Operation Anthropoid",
+   "date": "1942 CE",
+   "emoji": "💣",
+   "answers": [
+    "Edvard Beneš",
+    "Benes",
+    "Jozef Gabčík",
+    "Jan Kubiš",
+    "Gabčík",
+    "Kubiš"
+   ],
+   "how": "Killed in an attack ordered by the Czechoslovak government-in-exile",
+   "fame": 71,
+   "source": "hand+wikidata"
+  },
+  {
+   "id": "k-4dc40a",
+   "person": "Nicolae Ceaușescu",
+   "location": "Romania",
+   "event": "Romanian Revolution",
+   "date": "1989 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Ion Iliescu",
+    "Iliescu"
+   ],
+   "how": "Shot after a summary trial",
+   "fame": 71,
+   "source": "hand"
+  },
+  {
+   "id": "k-54a4a5",
+   "person": "Al-Amin",
+   "location": "Abbasid Caliphate",
+   "event": "Siege of Baghdad",
+   "date": "813 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Al-Ma'mun",
+    "Al-Mamun"
+   ],
+   "how": "Killed after his brother's siege of Baghdad",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-5f25f9",
+   "person": "Macbeth",
+   "location": "Scotland",
+   "event": "Battle of Lumphanan",
+   "date": "1057 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Malcolm III",
+    "Malcolm Canmore",
+    "Canmore"
+   ],
+   "how": "Killed at Lumphanan",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-3ab59d",
+   "person": "Manfred of Sicily",
+   "location": "Kingdom of Sicily",
+   "event": "Battle of Benevento",
+   "date": "1266 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Charles of Anjou",
+    "Charles I of Anjou",
+    "Charles I"
+   ],
+   "how": "Killed at Benevento",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-fb9b09",
+   "person": "Conradin",
+   "location": "Duchy of Swabia",
+   "event": "Piazza del Mercato, Naples",
+   "date": "1268 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Charles of Anjou",
+    "Charles I of Anjou",
+    "Charles I"
+   ],
+   "how": "Beheaded in Naples",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-1683c7",
+   "person": "Feodor II",
+   "location": "Tsardom of Russia",
+   "event": "Moscow Kremlin",
+   "date": "1605 CE",
+   "emoji": "🪢",
+   "answers": [
+    "False Dmitry I",
+    "Dmitry"
+   ],
+   "how": "Murdered by the pretender's supporters",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-a8047e",
+   "person": "Sultan Husayn",
+   "location": "Safavid Iran",
+   "event": "Isfahan",
+   "date": "1726 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Ashraf Hotak",
+    "Hotak"
+   ],
+   "how": "Beheaded by the Afghan ruler",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-bbf53b",
+   "person": "Shaka",
+   "location": "Zulu Kingdom",
+   "event": "KwaDukuza",
+   "date": "1828 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Dingane"
+   ],
+   "how": "Stabbed by his half-brothers",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-35f0d1",
+   "person": "Emiliano Zapata",
+   "location": "Mexico",
+   "event": "Chinameca ambush",
+   "date": "1919 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Venustiano Carranza",
+    "Carranza"
+   ],
+   "how": "Ambushed by Carranza's troops",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-1b06ce",
+   "person": "Sylvanus Olympio",
+   "location": "Togo",
+   "event": "Togolese coup",
+   "date": "1963 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Gnassingbé Eyadéma",
+    "Eyadéma"
+   ],
+   "how": "Shot in a coup",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-c69248",
+   "person": "Lü Bu",
+   "location": "Han dynasty",
+   "event": "Battle of Xiapi",
+   "date": "199 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Cao Cao"
+   ],
+   "how": "Executed after Xiapi",
+   "fame": 70,
+   "source": "hand"
+  },
+  {
+   "id": "k-e0d757",
+   "person": "Emperor Shao of Han",
+   "location": "Han dynasty",
+   "event": "Luoyang",
+   "date": "190 CE",
+   "emoji": "☠️",
+   "answers": [
+    "Dong Zhuo"
+   ],
+   "how": "Deposed and forced to drink poison",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-3e5fc0",
+   "person": "Severus Alexander",
+   "location": "Roman Empire",
+   "event": "Mogontiacum",
+   "date": "235 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Maximinus Thrax",
+    "Thrax"
+   ],
+   "how": "Killed by mutinous troops who proclaimed Maximinus",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-7f05e5",
+   "person": "Nizam al-Mulk",
+   "location": "Seljuk Empire",
+   "event": "Near Nahavand",
+   "date": "1092 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Hassan-i Sabbah",
+    "Sabbah"
+   ],
+   "how": "Stabbed by an Assassin disguised as a Sufi",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-a18e1d",
+   "person": "Mohammad Najibullah",
+   "location": "Afghanistan",
+   "event": "Fall of Kabul",
+   "date": "1996 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Mullah Omar",
+    "Mohammed Omar"
+   ],
+   "how": "Killed when the Taliban took Kabul",
+   "fame": 69,
+   "source": "hand"
+  },
+  {
+   "id": "k-7037cd",
+   "person": "Aetius",
+   "location": "Western Roman Empire",
+   "event": "Imperial palace, Rome",
+   "date": "454 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Valentinian III"
+   ],
+   "how": "Stabbed by the emperor himself",
+   "fame": 67,
+   "source": "hand+wikidata"
+  },
+  {
+   "id": "k-a2a137",
+   "person": "Thomas Sankara",
+   "location": "Burkina Faso",
+   "event": "Burkinabé coup",
+   "date": "1987 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Blaise Compaoré",
+    "Compaoré"
+   ],
+   "how": "Killed in a coup",
+   "fame": 66,
+   "source": "hand"
+  },
+  {
+   "id": "k-285b94",
+   "person": "Cyrus the Great",
+   "location": "Achaemenid Empire",
+   "event": "War with the Massagetae",
+   "date": "530 BCE",
+   "emoji": "⚔️",
+   "answers": [
+    "Tomyris"
+   ],
+   "how": "Killed in battle against the Massagetae queen (per Herodotus)",
+   "fame": 64,
+   "source": "hand"
+  },
+  {
+   "id": "k-012c2b",
+   "person": "Valerian",
+   "location": "Roman Empire",
+   "event": "Battle of Edessa",
+   "date": "c. 260 CE",
+   "emoji": "⛓️",
+   "answers": [
+    "Shapur I"
+   ],
+   "how": "Captured at Edessa, died in Persian captivity",
+   "fame": 64,
+   "source": "hand"
+  },
+  {
+   "id": "k-e6cb5a",
+   "person": "Abraham Lincoln",
+   "location": "United States",
+   "event": "Ford's Theatre",
+   "date": "1865 CE",
+   "emoji": "🔫",
+   "answers": [
+    "John Wilkes Booth",
+    "John Booth",
+    "Booth"
+   ],
+   "fame": 63,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-63b69f",
+   "person": "Julian",
+   "location": "Roman Empire",
+   "event": "Battle of Samarra",
+   "date": "363 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Shapur II"
+   ],
+   "how": "Mortally wounded fighting Shapur's army",
+   "fame": 62,
+   "source": "hand"
+  },
+  {
+   "id": "k-484d66",
+   "person": "Ælla of Northumbria",
+   "location": "Northumbria",
+   "event": "Fall of York",
+   "date": "867 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Ivar the Boneless",
+    "Ivar"
+   ],
+   "how": "Killed by the Great Heathen Army at York",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-2ec94d",
+   "person": "Edmund the Martyr",
+   "location": "East Anglia",
+   "event": "Great Heathen Army",
+   "date": "869 CE",
+   "emoji": "🏹",
+   "answers": [
+    "Ivar the Boneless",
+    "Ivar"
+   ],
+   "how": "Killed by the Great Heathen Army",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-1dc95c",
+   "person": "Lamoral, Count of Egmont",
+   "location": "Habsburg Netherlands",
+   "event": "Grand-Place, Brussels",
+   "date": "1568 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Duke of Alba",
+    "Fernando Álvarez de Toledo",
+    "Alba",
+    "Toledo",
+    "de Toledo"
+   ],
+   "how": "Beheaded in Brussels",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-5d13a5",
+   "person": "Totila",
+   "location": "Ostrogothic Kingdom",
+   "event": "Battle of Taginae",
+   "date": "552 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Narses"
+   ],
+   "how": "Mortally wounded fleeing Narses's army",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-01cfa0",
+   "person": "Teia",
+   "location": "Ostrogothic Kingdom",
+   "event": "Battle of Mons Lactarius",
+   "date": "553 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Narses",
+    "Teias"
+   ],
+   "how": "Killed fighting Narses's army",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-ca545c",
+   "person": "Yang Guifei",
+   "location": "Tang dynasty",
+   "event": "Mawei Station",
+   "date": "756 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Emperor Xuanzong of Tang",
+    "Gao Lishi",
+    "Tang Xuanzong",
+    "Emperor Xuanzong"
+   ],
+   "how": "Strangled on the emperor's order to appease his mutinous guards",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-fe26f5",
+   "person": "Bardas",
+   "location": "Byzantine Empire",
+   "event": "Kepoi",
+   "date": "866 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Basil I"
+   ],
+   "how": "Hacked to death by Basil in front of the emperor",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-a347d4",
+   "person": "Michael III",
+   "location": "Byzantine Empire",
+   "event": "St. Mamas Palace",
+   "date": "867 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Basil I"
+   ],
+   "how": "Murdered in his bedchamber by Basil's men",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-9f970a",
+   "person": "Peter of Castile",
+   "location": "Crown of Castile",
+   "event": "Montiel",
+   "date": "1369 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Henry II of Castile",
+    "Henry of Trastámara",
+    "Henry II"
+   ],
+   "how": "Stabbed by his half-brother in a tent",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-d8cb95",
+   "person": "Stenka Razin",
+   "location": "Tsardom of Russia",
+   "event": "Red Square",
+   "date": "1671 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Alexis of Russia",
+    "Alexis"
+   ],
+   "how": "Quartered in Moscow after his revolt failed",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-387d9d",
+   "person": "Taksin",
+   "location": "Thonburi Kingdom",
+   "event": "Thonburi",
+   "date": "1782 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Rama I",
+    "Phutthayotfa Chulalok",
+    "Chulalok"
+   ],
+   "how": "Deposed and executed by his former general",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-ea2aa6",
+   "person": "Maurice",
+   "location": "Byzantine Empire",
+   "event": "Chalcedon",
+   "date": "602 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Phocas"
+   ],
+   "how": "Executed by the usurper",
+   "fame": 59,
+   "source": "hand"
+  },
+  {
+   "id": "k-f64879",
+   "person": "Valentinian III",
+   "location": "Western Roman Empire",
+   "event": "Campus Martius",
+   "date": "455 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Petronius Maximus",
+    "Maximus"
+   ],
+   "how": "Assassinated at Maximus's instigation",
+   "fame": 57,
+   "source": "hand"
+  },
+  {
+   "id": "k-8d7b18",
+   "person": "Jean-Paul Marat",
+   "location": "French First Republic",
+   "event": "His bathtub, Paris",
+   "date": "1793 CE",
+   "emoji": "🛁",
+   "answers": [
+    "Charlotte Corday",
+    "Corday"
+   ],
+   "fame": 57,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-d3d77d",
+   "person": "Duncan I",
+   "location": "Scotland",
+   "event": "Battle of Bothnagowan",
+   "date": "1040 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Macbeth"
+   ],
+   "how": "Killed in battle against Macbeth",
+   "fame": 56,
+   "source": "hand"
+  },
+  {
+   "id": "k-e215d4",
+   "person": "Mohammad Daoud Khan",
+   "location": "Afghanistan",
+   "event": "Saur Revolution",
+   "date": "1978 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Nur Muhammad Taraki",
+    "Taraki",
+    "Nur Taraki"
+   ],
+   "how": "Killed in the Saur Revolution",
+   "fame": 56,
+   "source": "hand"
+  },
+  {
+   "id": "k-8d67c9",
+   "person": "Lotf Ali Khan",
+   "location": "Zand dynasty",
+   "event": "Tehran",
+   "date": "1794 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Agha Mohammad Khan",
+    "Agha Mohammad Khan Qajar",
+    "Agha Mohammad",
+    "Agha Qajar",
+    "Qajar"
+   ],
+   "how": "Blinded and killed after capture",
+   "fame": 55,
+   "source": "hand"
+  },
+  {
+   "id": "k-daa9d1",
+   "person": "Nikephoros II Phokas",
+   "location": "Byzantine Empire",
+   "event": "Boukoleon Palace",
+   "date": "969 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "John I Tzimiskes",
+    "John Tzimiskes",
+    "Tzimiskes"
+   ],
+   "how": "Murdered in his bedchamber by his nephew",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-ea2087",
+   "person": "Alexios II Komnenos",
+   "location": "Byzantine Empire",
+   "event": "Constantinople",
+   "date": "1183 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Andronikos I Komnenos",
+    "Andronikos Komnenos",
+    "Komnenos"
+   ],
+   "how": "Strangled on the orders of his regent",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-b66c75",
+   "person": "Abu Muslim",
+   "location": "Abbasid Caliphate",
+   "event": "Al-Mansur's court",
+   "date": "755 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Al-Mansur"
+   ],
+   "how": "Executed by the caliph",
+   "fame": 54,
+   "source": "hand"
+  },
+  {
+   "id": "k-251762",
+   "person": "Venustiano Carranza",
+   "location": "Mexico",
+   "event": "Tlaxcalantongo",
+   "date": "1920 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Álvaro Obregón",
+    "Obregón"
+   ],
+   "how": "Killed fleeing Obregón's revolt",
+   "fame": 54,
+   "source": "hand"
+  },
+  {
+   "id": "k-199573",
+   "person": "Gustavus Adolphus",
+   "location": "Sweden",
+   "event": "Battle of Lützen",
+   "date": "1632 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Albrecht von Wallenstein",
+    "Wallenstein",
+    "von Wallenstein"
+   ],
+   "how": "Killed at Lützen",
+   "fame": 53,
+   "source": "hand"
+  },
+  {
+   "id": "k-25d4d4",
+   "person": "Nur Muhammad Taraki",
+   "location": "Afghanistan",
+   "event": "Kabul",
+   "date": "1979 CE",
+   "emoji": "🛏️",
+   "answers": [
+    "Hafizullah Amin",
+    "Amin"
+   ],
+   "how": "Smothered on his deputy's order",
+   "fame": 53,
+   "source": "hand"
+  },
+  {
+   "id": "k-17b455",
+   "person": "Marwan II",
+   "location": "Umayyad Caliphate",
+   "event": "Busir, Egypt",
+   "date": "750 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "As-Saffah",
+    "Abu al-Abbas as-Saffah",
+    "Saffah"
+   ],
+   "how": "Hunted down and killed in Egypt by the Abbasids",
+   "fame": 52,
+   "source": "hand"
+  },
+  {
+   "id": "k-989abe",
+   "person": "Edward II",
+   "location": "England",
+   "event": "Berkeley Castle",
+   "date": "1327 CE",
+   "emoji": "⛓️",
+   "answers": [
+    "Roger Mortimer",
+    "Isabella of France",
+    "Mortimer",
+    "Isabella"
+   ],
+   "how": "Died in captivity after his deposition",
+   "fame": 52,
+   "source": "hand"
+  },
+  {
+   "id": "k-3105b8",
+   "person": "Joachim Murat",
+   "location": "Kingdom of Naples",
+   "event": "Pizzo, Calabria",
+   "date": "1815 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Ferdinand I of the Two Sicilies",
+    "Ferdinand IV of Naples",
+    "Ferdinand I",
+    "Ferdinand IV"
+   ],
+   "how": "Shot after a failed landing in Calabria",
+   "fame": 52,
+   "source": "hand"
+  },
+  {
+   "id": "k-746ffa",
+   "person": "Alcibiades",
+   "location": "Athens",
+   "event": "Phrygia",
+   "date": "404 BCE",
+   "emoji": "🏹",
+   "answers": [
+    "Pharnabazus",
+    "Lysander"
+   ],
+   "how": "Killed by the satrap's men at Lysander's request",
+   "fame": 50,
+   "source": "hand"
+  },
+  {
+   "id": "k-e4e25a",
+   "person": "Gratian",
+   "location": "Western Roman Empire",
+   "event": "Lugdunum",
+   "date": "383 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Magnus Maximus",
+    "Andragathius",
+    "Maximus"
+   ],
+   "how": "Killed by Maximus's general Andragathius",
+   "fame": 50,
+   "source": "hand+wikidata"
+  },
+  {
+   "id": "k-8f132b",
+   "person": "Minamoto no Yoshitsune",
+   "location": "Japan",
+   "event": "Battle of Koromogawa",
+   "date": "1189 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Minamoto no Yoritomo",
+    "Yoritomo"
+   ],
+   "how": "Forced into suicide by his brother's pressure",
+   "fame": 50,
+   "source": "hand"
+  },
+  {
+   "id": "k-25f252",
+   "person": "Alexios IV Angelos",
+   "location": "Byzantine Empire",
+   "event": "Blachernae Palace",
+   "date": "1204 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Alexios V Doukas",
+    "Alexios Doukas",
+    "Doukas"
+   ],
+   "how": "Strangled by his successor",
+   "fame": 50,
+   "source": "hand"
+  },
+  {
+   "id": "k-617d1c",
+   "person": "Louis of Orléans",
+   "location": "France",
+   "event": "Rue Vieille-du-Temple, Paris",
+   "date": "1407 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "John the Fearless"
+   ],
+   "how": "Assassinated in Paris",
+   "fame": 50,
+   "source": "hand"
+  },
+  {
+   "id": "k-3edfa2",
+   "person": "Charles George Gordon",
+   "location": "Sudan",
+   "event": "Siege of Khartoum",
+   "date": "1885 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Muhammad Ahmad",
+    "The Mahdi"
+   ],
+   "how": "Killed at the fall of Khartoum",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-f95488",
+   "person": "Edward the Martyr",
+   "location": "Kingdom of England",
+   "event": "Corfe Castle",
+   "date": "978 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Ælfthryth",
+    "Elfrida"
+   ],
+   "how": "Stabbed by his stepmother's retainers",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-88558e",
+   "person": "Hugh Despenser the Younger",
+   "location": "Kingdom of England",
+   "event": "Hereford",
+   "date": "1326 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Roger Mortimer",
+    "Isabella of France",
+    "Mortimer",
+    "Isabella"
+   ],
+   "how": "Hanged, drawn and quartered by Isabella and Mortimer",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-4d4eaf",
+   "person": "Louis-Joseph de Montcalm",
+   "location": "New France",
+   "event": "Battle of the Plains of Abraham",
+   "date": "1759 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "James Wolfe",
+    "Wolfe"
+   ],
+   "how": "Mortally wounded as Wolfe's army took Quebec",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-388d81",
+   "person": "Joseph Warren",
+   "location": "Thirteen Colonies",
+   "event": "Battle of Bunker Hill",
+   "date": "1775 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "William Howe",
+    "Howe"
+   ],
+   "how": "Shot as Howe's troops stormed the redoubt",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-97beed",
+   "person": "Nikephoros I",
+   "location": "Byzantine Empire",
+   "event": "Battle of Pliska",
+   "date": "811 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Krum"
+   ],
+   "how": "Killed at Pliska; his skull made into a cup",
+   "fame": 49,
+   "source": "hand"
+  },
+  {
+   "id": "k-972723",
+   "person": "Andronikos I Komnenos",
+   "location": "Byzantine Empire",
+   "event": "Hippodrome of Constantinople",
+   "date": "1185 CE",
+   "emoji": "👥",
+   "answers": [
+    "Isaac II Angelos",
+    "Isaac Angelos",
+    "Angelos"
+   ],
+   "how": "Handed to the mob by his successor",
+   "fame": 49,
+   "source": "hand"
+  },
+  {
+   "id": "k-9ba622",
+   "person": "Prithviraj Chauhan",
+   "location": "Chahamana Kingdom",
+   "event": "Second Battle of Tarain",
+   "date": "1192 CE",
+   "emoji": "⚖️",
+   "answers": [
+    "Muhammad of Ghor",
+    "Muhammad Ghori",
+    "Ghori"
+   ],
+   "how": "Executed after the Second Battle of Tarain",
+   "fame": 49,
+   "source": "hand"
+  },
+  {
+   "id": "k-12cd76",
+   "person": "Faisal II",
+   "location": "Iraq",
+   "event": "Iraqi Revolution",
+   "date": "1958 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Abd al-Karim Qasim",
+    "Qasim",
+    "Kassem"
+   ],
+   "how": "Killed in the 14 July Revolution",
+   "fame": 48,
+   "source": "hand"
+  },
+  {
+   "id": "k-0934e1",
+   "person": "Abd al-Karim Qasim",
+   "location": "Iraq",
+   "event": "Ramadan Revolution",
+   "date": "1963 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Abdul Salam Arif",
+    "Arif"
+   ],
+   "how": "Shot after the Ramadan Revolution",
+   "fame": 48,
+   "source": "hand"
+  },
+  {
+   "id": "k-625100",
+   "person": "Guan Yu",
+   "location": "Han dynasty",
+   "event": "Battle of Fancheng",
+   "date": "220 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Sun Quan"
+   ],
+   "how": "Captured and executed",
+   "fame": 47,
+   "source": "hand"
+  },
+  {
+   "id": "k-a6c57b",
+   "person": "Josiah",
+   "location": "Kingdom of Judah",
+   "event": "Battle of Megiddo",
+   "date": "609 BCE",
+   "emoji": "🏹",
+   "answers": [
+    "Necho II",
+    "Necho"
+   ],
+   "how": "Killed at Megiddo",
+   "fame": 46,
+   "source": "hand"
+  },
+  {
+   "id": "k-0986d6",
+   "person": "Baldwin I of Constantinople",
+   "location": "Latin Empire",
+   "event": "Battle of Adrianople",
+   "date": "1205 CE",
+   "emoji": "⛓️",
+   "answers": [
+    "Kaloyan"
+   ],
+   "how": "Died in Bulgarian captivity",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-484682",
+   "person": "Tipu Sultan",
+   "location": "Kingdom of Mysore",
+   "event": "Siege of Seringapatam",
+   "date": "1799 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Richard Wellesley",
+    "Arthur Wellesley",
+    "Wellesley"
+   ],
+   "how": "Killed defending Seringapatam",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-c398c0",
+   "person": "Karađorđe",
+   "location": "Serbia",
+   "event": "Radovanje",
+   "date": "1817 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Miloš Obrenović",
+    "Obrenović"
+   ],
+   "how": "Murdered on his rival's order",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-577480",
+   "person": "Francisco Madero",
+   "location": "Mexico",
+   "event": "Ten Tragic Days",
+   "date": "1913 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Victoriano Huerta",
+    "Huerta"
+   ],
+   "how": "Shot after Huerta's coup",
+   "fame": 45,
+   "source": "hand"
+  },
+  {
+   "id": "k-9f554e",
+   "person": "Majorian",
+   "location": "Western Roman Empire",
+   "event": "Dertona",
+   "date": "461 CE",
+   "emoji": "⚖️",
+   "answers": [
+    "Ricimer"
+   ],
+   "how": "Arrested and executed by his own general",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-e33eda",
+   "person": "Galswintha",
+   "location": "Neustria",
+   "event": "Rouen",
+   "date": "568 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Chilperic I",
+    "Fredegund"
+   ],
+   "how": "Strangled in her bed, reportedly at Fredegund's urging",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-1af79e",
+   "person": "Sigebert I",
+   "location": "Austrasia",
+   "event": "Vitry-en-Artois",
+   "date": "575 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Fredegund"
+   ],
+   "how": "Stabbed by assassins sent by Fredegund",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-cbe2d0",
+   "person": "Penda of Mercia",
+   "location": "Kingdom of Mercia",
+   "event": "Battle of the Winwaed",
+   "date": "655 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Oswiu of Northumbria",
+    "Oswiu"
+   ],
+   "how": "Killed when Oswiu routed the Mercians",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-a41cd0",
+   "person": "Leo V the Armenian",
+   "location": "Byzantine Empire",
+   "event": "Palace chapel, Constantinople",
+   "date": "820 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Michael II"
+   ],
+   "how": "Cut down at Christmas mass by Michael's supporters",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-6f76ea",
+   "person": "Wenceslaus I, Duke of Bohemia",
+   "location": "Duchy of Bohemia",
+   "event": "Stará Boleslav",
+   "date": "935 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Boleslaus I, Duke of Bohemia",
+    "Boleslaus the Cruel",
+    "Boleslaus"
+   ],
+   "how": "Killed by his brother on the way to church",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-3ae43c",
+   "person": "Li Yu",
+   "location": "Southern Tang",
+   "event": "Kaifeng",
+   "date": "978 CE",
+   "emoji": "☠️",
+   "answers": [
+    "Emperor Taizong of Song",
+    "Song Taizong",
+    "Emperor Taizong"
+   ],
+   "how": "Poisoned after writing nostalgic poems in captivity",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-920030",
+   "person": "Joan of Arc",
+   "location": "Kingdom of France",
+   "event": "Rouen marketplace",
+   "date": "1431 CE",
+   "emoji": "🔥",
+   "answers": [
+    "Pierre Cauchon",
+    "Cauchon"
+   ],
+   "how": "Burned at the stake after Cauchon's heresy trial",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-a7cf30",
+   "person": "James Wolfe",
+   "location": "Kingdom of Great Britain",
+   "event": "Battle of the Plains of Abraham",
+   "date": "1759 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Louis-Joseph de Montcalm",
+    "Montcalm",
+    "de Montcalm"
+   ],
+   "how": "Shot leading the British attack on Quebec",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-8dc9bf",
+   "person": "Alexios V Doukas",
+   "location": "Byzantine Empire",
+   "event": "Column of Theodosius",
+   "date": "1204 CE",
+   "emoji": "🏛️",
+   "answers": [
+    "Baldwin I of Constantinople",
+    "Baldwin I",
+    "Baldwin of Flanders",
+    "Baldwin"
+   ],
+   "how": "Thrown from a column by the crusaders",
+   "fame": 44,
+   "source": "hand"
+  },
+  {
+   "id": "k-98e04b",
+   "person": "Valens",
+   "location": "Roman Empire",
+   "event": "Battle of Adrianople",
+   "date": "378 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Fritigern"
+   ],
+   "how": "Killed at Adrianople",
+   "fame": 41,
+   "source": "hand"
+  },
+  {
+   "id": "k-f2013f",
+   "person": "Augusto César Sandino",
+   "location": "Nicaragua",
+   "event": "Managua",
+   "date": "1934 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Anastasio Somoza García",
+    "Somoza"
+   ],
+   "how": "Shot by the National Guard",
+   "fame": 41,
+   "source": "hand"
+  },
+  {
+   "id": "k-2ba3ec",
+   "person": "Peter II of Aragon",
+   "location": "Crown of Aragon",
+   "event": "Battle of Muret",
+   "date": "1213 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Simon de Montfort",
+    "Montfort",
+    "de Montfort"
+   ],
+   "how": "Killed at Muret",
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-41e2c4",
+   "person": "Robert F. Kennedy",
+   "location": "United States",
+   "event": "Ambassador Hotel",
+   "date": "1968 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Sirhan Sirhan",
+    "Sirhan"
+   ],
+   "fame": 40,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-92f0e0",
+   "person": "Edwin of Northumbria",
+   "location": "Kingdom of Northumbria",
+   "event": "Battle of Hatfield Chase",
+   "date": "633 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Cadwallon ap Cadfan",
+    "Penda of Mercia",
+    "Cadwallon",
+    "Cadwallon Cadfan",
+    "Cadfan",
+    "Penda"
+   ],
+   "how": "Killed by the armies of Cadwallon and Penda",
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-10e39b",
+   "person": "Justinian II",
+   "location": "Byzantine Empire",
+   "event": "Damatrys",
+   "date": "711 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Philippikos Bardanes",
+    "Philippikos",
+    "Bardanes"
+   ],
+   "how": "Beheaded by the rebels who made Philippikos emperor",
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-be2b5c",
+   "person": "Boris of Rostov",
+   "location": "Kievan Rus'",
+   "event": "Alta River",
+   "date": "1015 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Sviatopolk I",
+    "Sviatopolk the Accursed",
+    "Sviatopolk"
+   ],
+   "how": "Murdered by his brother's men",
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-0224c4",
+   "person": "Romanos III Argyros",
+   "location": "Byzantine Empire",
+   "event": "Palace bath, Constantinople",
+   "date": "1034 CE",
+   "emoji": "🛁",
+   "answers": [
+    "Michael IV the Paphlagonian",
+    "Zoë Porphyrogenita",
+    "Michael IV",
+    "Porphyrogenita"
+   ],
+   "how": "Drowned in his bath, reportedly by his wife's lover",
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-340247",
+   "person": "Piers Gaveston",
+   "location": "Kingdom of England",
+   "event": "Blacklow Hill",
+   "date": "1312 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Thomas, 2nd Earl of Lancaster",
+    "Thomas of Lancaster",
+    "Earl of Warwick"
+   ],
+   "how": "Seized by rebel barons and beheaded",
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-12b8b7",
+   "person": "Al-Mutawakkil",
+   "location": "Abbasid Caliphate",
+   "event": "Samarra palace",
+   "date": "861 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Al-Muntasir"
+   ],
+   "how": "Assassinated in a plot backed by his son",
+   "fame": 38,
+   "source": "hand"
+  },
+  {
+   "id": "k-4e08f4",
+   "person": "Antoku",
+   "location": "Japan",
+   "event": "Battle of Dan-no-ura",
+   "date": "1185 CE",
+   "emoji": "🌊",
+   "answers": [
+    "Minamoto no Yoshitsune",
+    "Yoshitsune"
+   ],
+   "how": "Drowned at Dan-no-ura",
+   "fame": 37,
+   "source": "hand"
+  },
+  {
+   "id": "k-24b1be",
+   "person": "William McKinley",
+   "location": "United States",
+   "event": "Pan-American Exposition",
+   "date": "1901 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Leon Czolgosz",
+    "Czolgosz"
+   ],
+   "fame": 37,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-83baf4",
+   "person": "Oda Nobunaga",
+   "location": "Japan",
+   "event": "Honnō-ji Incident",
+   "date": "1582 CE",
+   "emoji": "🔥",
+   "answers": [
+    "Akechi Mitsuhide",
+    "Mitsuhide",
+    "Akechi"
+   ],
+   "how": "Forced into suicide at Honnō-ji",
+   "fame": 36,
+   "source": "hand"
+  },
+  {
+   "id": "k-bd9cc1",
+   "person": "Ngô Đình Diệm",
+   "location": "South Vietnam",
+   "event": "South Vietnamese coup",
+   "date": "1963 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Dương Văn Minh",
+    "Big Minh",
+    "Dương Minh",
+    "Minh",
+    "Van Minh"
+   ],
+   "how": "Killed in a coup",
+   "fame": 36,
+   "source": "hand"
+  },
+  {
+   "id": "k-3a9ba3",
+   "person": "Dong Zhuo",
+   "location": "Han dynasty",
+   "event": "Chang'an",
+   "date": "192 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Lü Bu",
+    "Wang Yun"
+   ],
+   "how": "Killed by his adopted son",
+   "fame": 35,
+   "source": "hand"
+  },
+  {
+   "id": "k-d6538c",
+   "person": "Yitzhak Rabin",
+   "location": "Israel",
+   "event": "Kings of Israel Square",
+   "date": "1995 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Yigal Amir",
+    "Amir"
+   ],
+   "fame": 35,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-c0d4b2",
+   "person": "Umar ibn Al-Khattāb",
+   "location": "Rashidun Caliphate",
+   "event": "Mosque of the Prophet, Medina",
+   "date": "644 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Abu Lu'lu'a Firuz",
+    "Firuz"
+   ],
+   "fame": 35,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-748f24",
+   "person": "Seleucus I Nicator",
+   "location": "Seleucid Empire",
+   "event": "Lysimachia",
+   "date": "281 BCE",
+   "emoji": "🗡️",
+   "answers": [
+    "Ptolemy Ceraunus",
+    "Ceraunus"
+   ],
+   "fame": 35,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-e7457e",
+   "person": "He Jin",
+   "location": "Han dynasty",
+   "event": "Luoyang palace",
+   "date": "189 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Zhang Rang"
+   ],
+   "how": "Ambushed and beheaded by the palace eunuchs",
+   "fame": 35,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-b89836",
+   "person": "Chongzhen Emperor",
+   "location": "Ming dynasty",
+   "event": "Fall of Beijing",
+   "date": "1644 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Li Zicheng"
+   ],
+   "how": "Suicide as Li Zicheng's rebels took Beijing",
+   "fame": 34,
+   "source": "hand"
+  },
+  {
+   "id": "k-6d800c",
+   "person": "Empress Elisabeth of Austria",
+   "location": "Austria-Hungary",
+   "event": "Lake Geneva quay",
+   "date": "1898 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Luigi Lucheni",
+    "Lucheni"
+   ],
+   "fame": 33,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-bc1c6a",
+   "person": "Crassus",
+   "location": "Roman Republic",
+   "event": "Battle of Carrhae",
+   "date": "53 BCE",
+   "emoji": "⚔️",
+   "answers": [
+    "Surena",
+    "Orodes II"
+   ],
+   "how": "Killed after the defeat at Carrhae",
+   "fame": 32,
+   "source": "hand"
+  },
+  {
+   "id": "k-2f5ddb",
+   "person": "Umberto I of Italy",
+   "location": "Kingdom of Italy",
+   "event": "Monza",
+   "date": "1900 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Gaetano Bresci",
+    "Bresci"
+   ],
+   "fame": 32,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-f69292",
+   "person": "Perseus of Macedon",
+   "location": "Macedon",
+   "event": "Battle of Pydna",
+   "date": "166 BCE",
+   "emoji": "⛓️",
+   "answers": [
+    "Aemilius Paullus",
+    "Lucius Aemilius Paullus",
+    "Paullus",
+    "Lucius Paullus"
+   ],
+   "how": "Died in Roman captivity after Pydna",
+   "fame": 31,
+   "source": "hand"
+  },
+  {
+   "id": "k-5002e4",
+   "person": "Yue Fei",
+   "location": "Song dynasty",
+   "event": "Hangzhou",
+   "date": "1142 CE",
+   "emoji": "⚖️",
+   "answers": [
+    "Qin Hui",
+    "Emperor Gaozong of Song",
+    "Gaozong"
+   ],
+   "how": "Executed on false charges",
+   "fame": 31,
+   "source": "hand"
+  },
+  {
+   "id": "k-695ae1",
+   "person": "Henry IV of France",
+   "location": "Kingdom of France",
+   "event": "Rue de la Ferronnerie, Paris",
+   "date": "1610 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "François Ravaillac",
+    "Ravaillac"
+   ],
+   "fame": 31,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-e3f21c",
+   "person": "Túpac Amaru",
+   "location": "Neo-Inca State",
+   "event": "Plaza de Armas, Cusco",
+   "date": "1572 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Francisco de Toledo",
+    "Toledo",
+    "de Toledo"
+   ],
+   "how": "Executed in Cusco",
+   "fame": 30,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-2a9a7d",
+   "person": "Yongli Emperor",
+   "location": "Southern Ming",
+   "event": "Kunming",
+   "date": "1662 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Wu Sangui"
+   ],
+   "how": "Strangled in Kunming",
+   "fame": 30,
+   "source": "hand"
+  },
+  {
+   "id": "k-7cd463",
+   "person": "Caligula",
+   "location": "Roman Empire",
+   "event": "Palatine Hill",
+   "date": "41 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Cassius Chaerea",
+    "Chaerea"
+   ],
+   "how": "Stabbed by Praetorian officers",
+   "fame": 30,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-121b9d",
+   "person": "Amalasuntha",
+   "location": "Ostrogothic Kingdom",
+   "event": "Island in Lake Bolsena",
+   "date": "535 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Theodahad"
+   ],
+   "how": "Imprisoned and strangled in her bath",
+   "fame": 30,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-05657f",
+   "person": "Theodahad",
+   "location": "Ostrogothic Kingdom",
+   "event": "Road to Ravenna",
+   "date": "536 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Witiges",
+    "Vitiges"
+   ],
+   "how": "Hunted down and killed on Witiges's orders",
+   "fame": 30,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-a2634a",
+   "person": "Al-Walid II",
+   "location": "Umayyad Caliphate",
+   "event": "Al-Bakhra",
+   "date": "744 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Yazid III"
+   ],
+   "how": "Besieged and beheaded by supporters of his cousin",
+   "fame": 30,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-ba3409",
+   "person": "Oleg of the Drevlians",
+   "location": "Kievan Rus'",
+   "event": "Ovruch",
+   "date": "977 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Yaropolk I"
+   ],
+   "how": "Crushed in a ditch fleeing his brother's army",
+   "fame": 30,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-55e62a",
+   "person": "Louis XVI",
+   "location": "French First Republic",
+   "event": "Place de la Révolution",
+   "date": "1793 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Charles-Henri Sanson",
+    "Sanson"
+   ],
+   "how": "Guillotined after the Convention condemned him",
+   "fame": 30,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-1c9b1c",
+   "person": "Agis IV",
+   "location": "Sparta",
+   "date": "241 BCE",
+   "emoji": "🪢",
+   "answers": [
+    "Leonidas II"
+   ],
+   "how": "Executed by his co-king",
+   "fame": 29,
+   "source": "hand"
+  },
+  {
+   "id": "k-f2c854",
+   "person": "James Abram Garfield",
+   "location": "United States",
+   "event": "Baltimore and Potomac station",
+   "date": "1881 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Charles J. Guiteau",
+    "Charles Guiteau",
+    "Guiteau"
+   ],
+   "fame": 28,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-6513d1",
+   "person": "Boudica",
+   "location": "Iceni",
+   "event": "Battle of Watling Street",
+   "date": "c. 61 CE",
+   "emoji": "☠️",
+   "answers": [
+    "Suetonius Paulinus",
+    "Gaius Suetonius Paulinus",
+    "Paulinus",
+    "Gaius Paulinus"
+   ],
+   "how": "Died after her defeat at Watling Street",
+   "fame": 27,
+   "source": "hand"
+  },
+  {
+   "id": "k-8279a5",
+   "person": "Yohannes IV",
+   "location": "Ethiopia",
+   "event": "Battle of Gallabat",
+   "date": "1889 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Abdallahi ibn Muhammad",
+    "Khalifa Abdallahi",
+    "Abdallahi"
+   ],
+   "how": "Killed at Gallabat",
+   "fame": 27,
+   "source": "hand"
+  },
+  {
+   "id": "k-48e0b0",
+   "person": "Charles the Bold",
+   "location": "Burgundy",
+   "event": "Battle of Nancy",
+   "date": "1477 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "René II",
+    "René II of Lorraine"
+   ],
+   "how": "Killed at Nancy",
+   "fame": 26,
+   "source": "hand"
+  },
+  {
+   "id": "k-74508d",
+   "person": "Philip II of Macedon",
+   "location": "Macedonia",
+   "event": "Theatre at Aegae",
+   "date": "336 BCE",
+   "emoji": "🗡️",
+   "answers": [
+    "Pausanias of Orestis",
+    "Pausanias"
+   ],
+   "fame": 26,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-2a68bb",
+   "person": "Hasdrubal Barca",
+   "location": "Carthage",
+   "event": "Battle of the Metaurus",
+   "date": "207 BCE",
+   "emoji": "⚔️",
+   "answers": [
+    "Gaius Claudius Nero",
+    "Claudius Nero",
+    "Gaius Nero",
+    "Nero"
+   ],
+   "how": "Killed at the Metaurus",
+   "fame": 25,
+   "source": "hand"
+  },
+  {
+   "id": "k-ff15da",
+   "person": "Siraj ud-Daulah",
+   "location": "Bengal",
+   "event": "Battle of Plassey",
+   "date": "1757 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Mir Jafar",
+    "Miran",
+    "Jafar"
+   ],
+   "how": "Killed after Plassey by Mir Jafar's son",
+   "fame": 25,
+   "source": "hand"
+  },
+  {
+   "id": "k-dd285e",
+   "person": "Tewodros II",
+   "location": "Ethiopia",
+   "event": "Battle of Magdala",
+   "date": "1868 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Robert Napier",
+    "Napier"
+   ],
+   "how": "Suicide as Napier's army stormed Magdala",
+   "fame": 25,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-77a651",
+   "person": "Park Chung-hee",
+   "location": "South Korea",
+   "event": "KCIA safehouse",
+   "date": "1979 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Kim Jae-gyu"
+   ],
+   "fame": 25,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-695f2b",
+   "person": "Tiberius Gracchus",
+   "location": "Roman Republic",
+   "event": "Capitoline riot",
+   "date": "133 BCE",
+   "emoji": "💥",
+   "answers": [
+    "Scipio Nasica",
+    "Publius Cornelius Scipio Nasica Serapio",
+    "Nasica",
+    "Publius Serapio",
+    "Serapio"
+   ],
+   "how": "Clubbed to death by senators led by Nasica",
+   "fame": 25,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-6ff48e",
+   "person": "Sun Jian",
+   "location": "Han dynasty",
+   "event": "Battle of Xiangyang",
+   "date": "191 CE",
+   "emoji": "🏹",
+   "answers": [
+    "Huang Zu"
+   ],
+   "how": "Killed in an ambush by Huang Zu's archers",
+   "fame": 25,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-cf6054",
+   "person": "Ludmila of Bohemia",
+   "location": "Duchy of Bohemia",
+   "event": "Tetín Castle",
+   "date": "921 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Drahomíra"
+   ],
+   "how": "Strangled on her daughter-in-law's orders",
+   "fame": 25,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-2c9fd8",
+   "person": "Thomas Becket",
+   "location": "Kingdom of England",
+   "event": "Canterbury Cathedral",
+   "date": "1170 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Reginald FitzUrse",
+    "Henry II of England",
+    "FitzUrse",
+    "Henry II"
+   ],
+   "how": "Cut down by four of Henry II's knights",
+   "fame": 25,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-bdc825",
+   "person": "Viriathus",
+   "location": "Lusitania",
+   "event": "Lusitanian War",
+   "date": "139 BCE",
+   "emoji": "🗡️",
+   "answers": [
+    "Quintus Servilius Caepio",
+    "Caepio",
+    "Quintus Caepio"
+   ],
+   "how": "Murdered by his own envoys, bribed by Caepio",
+   "fame": 24,
+   "source": "hand"
+  },
+  {
+   "id": "k-75767e",
+   "person": "Henry III of France",
+   "location": "Kingdom of France",
+   "event": "Siege of Paris",
+   "date": "1589 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Jacques Clément",
+    "Clément"
+   ],
+   "fame": 24,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-85f85c",
+   "person": "Conrad of Montferrat",
+   "location": "Kingdom of Jerusalem",
+   "event": "Tyre",
+   "date": "1192 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Rashid ad-Din Sinan",
+    "Sinan",
+    "Rashid Sinan"
+   ],
+   "how": "Killed by Assassins sent by the Old Man of the Mountain",
+   "fame": 23,
+   "source": "hand"
+  },
+  {
+   "id": "k-7738b1",
+   "person": "Decius",
+   "location": "Roman Empire",
+   "event": "Battle of Abritus",
+   "date": "251 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Cniva"
+   ],
+   "how": "Killed by the Goths at Abritus",
+   "fame": 22,
+   "source": "hand"
+  },
+  {
+   "id": "k-9f186a",
+   "person": "Alī ibn Abī Ṭālib",
+   "location": "Rashidun Caliphate",
+   "event": "Great Mosque of Kufa",
+   "date": "661 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Abd al-Rahman ibn Muljam",
+    "Ibn Muljam"
+   ],
+   "fame": 22,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-31c9ca",
+   "person": "King Faisal bin Abdulaziz Al Saud",
+   "location": "Saudi Arabia",
+   "event": "Royal palace, Riyadh",
+   "date": "1975 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Faisal bin Musaid"
+   ],
+   "fame": 22,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-becfcb",
+   "person": "Opechancanough",
+   "location": "Powhatan Confederacy",
+   "event": "Jamestown",
+   "date": "1646 CE",
+   "emoji": "🔫",
+   "answers": [
+    "William Berkeley",
+    "Berkeley"
+   ],
+   "how": "Shot while a prisoner of the Virginia governor",
+   "fame": 20,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-616f74",
+   "person": "Che Guevara",
+   "location": "Cuba",
+   "event": "La Higuera, Bolivia",
+   "date": "1967 CE",
+   "emoji": "🔫",
+   "answers": [
+    "René Barrientos",
+    "Barrientos",
+    "Mario Terán",
+    "Terán"
+   ],
+   "how": "Executed in Bolivia",
+   "fame": 20,
+   "source": "hand+wikidata"
+  },
+  {
+   "id": "k-1f36ce",
+   "person": "Samuel Doe",
+   "location": "Liberia",
+   "event": "First Liberian Civil War",
+   "date": "1990 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Prince Johnson"
+   ],
+   "how": "Captured and killed by Johnson's rebels",
+   "fame": 20,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-074de5",
+   "person": "Xerxes I",
+   "location": "Achaemenid Empire",
+   "event": "Persepolis",
+   "date": "465 BCE",
+   "emoji": "🗡️",
+   "answers": [
+    "Artabanus"
+   ],
+   "fame": 20,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-0e98f0",
+   "person": "Symon Petliura",
+   "location": "Ukrainian People's Republic",
+   "event": "Paris street",
+   "date": "1926 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Sholem Schwarzbard",
+    "Schwarzbard"
+   ],
+   "fame": 20,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-62f77b",
+   "person": "Paul Doumer",
+   "location": "France",
+   "event": "Hôtel Salomon de Rothschild",
+   "date": "1932 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Paul Gorguloff",
+    "Gorguloff"
+   ],
+   "fame": 20,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-9ac94c",
+   "person": "Sennacherib",
+   "location": "Neo-Assyrian Empire",
+   "event": "Nineveh",
+   "date": "681 BCE",
+   "emoji": "🗡️",
+   "answers": [
+    "Arda-Mulissu",
+    "Adrammelech"
+   ],
+   "how": "Murdered by his son during a revolt",
+   "fame": 20,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-deb879",
+   "person": "Alboin",
+   "location": "Lombard Kingdom",
+   "event": "Verona",
+   "date": "572 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Helmichis",
+    "Rosamund"
+   ],
+   "how": "Murdered at the urging of his wife Rosamund",
+   "fame": 20,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-b2ce1d",
+   "person": "Brian Boru",
+   "location": "Kingdom of Ireland",
+   "event": "Battle of Clontarf",
+   "date": "1014 CE",
+   "emoji": "🪓",
+   "answers": [
+    "Brodir"
+   ],
+   "how": "Killed in his tent by a fleeing Viking",
+   "fame": 20,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-44ee6a",
+   "person": "Wat Tyler",
+   "location": "Kingdom of England",
+   "event": "Smithfield, London",
+   "date": "1381 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "William Walworth",
+    "Walworth"
+   ],
+   "how": "Struck down by the Lord Mayor in front of Richard II",
+   "fame": 20,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-5dd418",
+   "person": "Anwar Sadat",
+   "location": "Egypt",
+   "event": "Victory parade, Cairo",
+   "date": "1981 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Khalid al-Islambuli",
+    "Islambuli"
+   ],
+   "fame": 19,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-ac4d2e",
+   "person": "Shinzō Abe",
+   "location": "Japan",
+   "event": "Nara campaign speech",
+   "date": "2022 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Tetsuya Yamagami",
+    "Tetsuya",
+    "Yamagami"
+   ],
+   "fame": 18,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-df76e6",
+   "person": "Sergei Kirov",
+   "location": "Soviet Union",
+   "event": "Smolny Institute",
+   "date": "1934 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Leonid Nikolaev",
+    "Nikolaev"
+   ],
+   "fame": 16,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-9397f2",
+   "person": "Pyotr Stolypin",
+   "location": "Russia",
+   "event": "Kiev Opera House",
+   "date": "1911 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Dmitry Bogrov",
+    "Bogrov"
+   ],
+   "fame": 16,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-3b71d3",
+   "person": "Commodus",
+   "location": "Ancient Rome",
+   "event": "Imperial palace bath",
+   "date": "192 CE",
+   "emoji": "🪢",
+   "answers": [
+    "Narcissus"
+   ],
+   "fame": 15,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-109d22",
+   "person": "Caracalla",
+   "location": "Roman Empire",
+   "event": "Road to Carrhae",
+   "date": "217 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Julius Martialis",
+    "Macrinus",
+    "Martialis"
+   ],
+   "how": "Stabbed by a soldier in a plot organized by Macrinus",
+   "fame": 15,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-dfd529",
+   "person": "An Lushan",
+   "location": "Yan dynasty",
+   "event": "Luoyang",
+   "date": "757 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "An Qingxu",
+    "Li Zhuer",
+    "Qingxu",
+    "Zhuer"
+   ],
+   "how": "Killed in his bed by his own son",
+   "fame": 15,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-3c68fe",
+   "person": "Richard I of England",
+   "location": "Kingdom of England",
+   "event": "Siege of Châlus",
+   "date": "1199 CE",
+   "emoji": "🏹",
+   "answers": [
+    "Pierre Basile",
+    "Bertrand de Gourdon",
+    "Basile",
+    "Gourdon",
+    "de Gourdon"
+   ],
+   "how": "Hit by a crossbow bolt from the castle walls",
+   "fame": 15,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-a00382",
+   "person": "Vlad the Impaler",
+   "location": "Wallachia",
+   "event": "Battle near Bucharest",
+   "date": "c. 1477 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Basarab Laiotă",
+    "Laiotă"
+   ],
+   "how": "Killed fighting Basarab's Ottoman-backed army",
+   "fame": 15,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-c9ddb6",
+   "person": "Giuliano de' Medici",
+   "location": "Republic of Florence",
+   "event": "Pazzi conspiracy",
+   "date": "1478 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Francesco de' Pazzi",
+    "Bernardo Baroncelli",
+    "Francesco Pazzi",
+    "Pazzi",
+    "Baroncelli"
+   ],
+   "how": "Stabbed during mass in Florence Cathedral",
+   "fame": 15,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-bb9933",
+   "person": "George Villiers, 1st Duke of Buckingham",
+   "location": "Kingdom of England",
+   "event": "Greyhound Pub, Portsmouth",
+   "date": "1628 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "John Felton",
+    "Felton"
+   ],
+   "how": "Stabbed by a disgruntled army officer",
+   "fame": 15,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-158ff7",
+   "person": "Zoran Đinđić",
+   "location": "Serbia",
+   "event": "Government building, Belgrade",
+   "date": "2003 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Zvezdan Jovanović",
+    "Jovanović"
+   ],
+   "fame": 14,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-d390e9",
+   "person": "Metacom",
+   "location": "Wampanoag",
+   "event": "King Philip's War",
+   "date": "1676 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Benjamin Church",
+    "Church"
+   ],
+   "how": "Shot by a soldier in Church's company",
+   "fame": 13,
+   "source": "hand"
+  },
+  {
+   "id": "k-51ea52",
+   "person": "Julius Nepos",
+   "location": "Ancient Rome",
+   "event": "Salona",
+   "date": "480 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Ovida"
+   ],
+   "fame": 13,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-1884a0",
+   "person": "Jean Jaurès",
+   "location": "France",
+   "event": "Café du Croissant, Paris",
+   "date": "1914 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Raoul Villain",
+    "Villain"
+   ],
+   "fame": 13,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-4cd091",
+   "person": "Gustav III of Sweden",
+   "location": "Sweden",
+   "event": "Masked ball at the Royal Opera",
+   "date": "1792 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Jacob Johan Anckarström",
+    "Jacob Anckarström",
+    "Anckarström"
+   ],
+   "fame": 12,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-feec76",
+   "person": "Polycrates",
+   "location": "Samos",
+   "date": "522 BCE",
+   "emoji": "⚖️",
+   "answers": [
+    "Oroetes"
+   ],
+   "how": "Lured and executed by the Persian satrap",
+   "fame": 11,
+   "source": "hand"
+  },
+  {
+   "id": "k-aaccf7",
+   "person": "George I of Greece",
+   "location": "Kingdom of Greece",
+   "event": "Thessaloniki",
+   "date": "1913 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Alexandros Schinas",
+    "Schinas"
+   ],
+   "fame": 10,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-669b56",
+   "person": "Domitian",
+   "location": "Roman Empire",
+   "event": "Imperial palace, Rome",
+   "date": "96 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Stephanus"
+   ],
+   "how": "Stabbed by his steward in a palace plot",
+   "fame": 10,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-45552c",
+   "person": "James I of Scotland",
+   "location": "Kingdom of Scotland",
+   "event": "Blackfriars, Perth",
+   "date": "1437 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Robert Graham",
+    "Walter Stewart, Earl of Atholl",
+    "Graham"
+   ],
+   "how": "Trapped in a drain and stabbed by conspirators",
+   "fame": 10,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-8a19b0",
+   "person": "Galeazzo Maria Sforza",
+   "location": "Duchy of Milan",
+   "event": "Church of Santo Stefano, Milan",
+   "date": "1476 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Giovanni Andrea Lampugnani",
+    "Giovanni Lampugnani",
+    "Lampugnani"
+   ],
+   "how": "Stabbed by three conspirators at mass",
+   "fame": 10,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-2ec08c",
+   "person": "Igor of Kiev",
+   "location": "Kievan Rus'",
+   "event": "Drevlian uprising",
+   "date": "945 CE",
+   "emoji": "🌳",
+   "answers": [
+    "Mal of the Drevlians",
+    "Mal"
+   ],
+   "how": "Killed by the Drevlians while collecting tribute",
+   "fame": 9,
+   "source": "hand"
+  },
+  {
+   "id": "k-7dec32",
+   "person": "Sviatoslav I",
+   "location": "Kievan Rus'",
+   "event": "Dnieper Rapids ambush",
+   "date": "972 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Kurya"
+   ],
+   "how": "Ambushed by the Pechenegs; his skull made into a cup",
+   "fame": 9,
+   "source": "hand"
+  },
+  {
+   "id": "k-dbc8ce",
+   "person": "Khosrow II",
+   "location": "Sasanian Empire",
+   "event": "Ctesiphon",
+   "date": "628 CE",
+   "emoji": "🏹",
+   "answers": [
+    "Mihr Hormozd",
+    "Hormozd"
+   ],
+   "fame": 8,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-94fed1",
+   "person": "Rajiv Gandhi",
+   "location": "India",
+   "event": "Sriperumbudur",
+   "date": "1991 CE",
+   "emoji": "💣",
+   "answers": [
+    "Thenmozhi Rajaratnam",
+    "Rajaratnam"
+   ],
+   "fame": 8,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-d93589",
+   "person": "Indira Gandhi",
+   "location": "India",
+   "event": "New Delhi residence",
+   "date": "1984 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Satwant Singh",
+    "Beant Singh"
+   ],
+   "fame": 8,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-e61555",
+   "person": "Rafiq Hariri",
+   "location": "Lebanon",
+   "event": "Beirut seafront",
+   "date": "2005 CE",
+   "emoji": "💣",
+   "answers": [
+    "Salim Ayyash",
+    "Ayyash"
+   ],
+   "fame": 7,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-a951f5",
+   "person": "Mohammad-Ali Rajai",
+   "location": "Iran",
+   "event": "Prime Minister's office bombing",
+   "date": "1981 CE",
+   "emoji": "💣",
+   "answers": [
+    "Massoud Keshmiri",
+    "Keshmiri"
+   ],
+   "fame": 6,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-23bec8",
+   "person": "Constans II",
+   "location": "Byzantine Empire",
+   "event": "Syracuse",
+   "date": "668 CE",
+   "emoji": "🛁",
+   "answers": [
+    "Andreas"
+   ],
+   "how": "Struck with a soap dish by his chamberlain in the bath",
+   "fame": 5,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-bca164",
+   "person": "Edmund I",
+   "location": "Kingdom of England",
+   "event": "Pucklechurch",
+   "date": "946 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Leofa"
+   ],
+   "how": "Stabbed by an exiled thief at a feast",
+   "fame": 5,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-836b98",
+   "person": "Malcolm III",
+   "location": "Kingdom of Scotland",
+   "event": "Battle of Alnwick",
+   "date": "1093 CE",
+   "emoji": "⚔️",
+   "answers": [
+    "Arkil Morel",
+    "Robert de Mowbray",
+    "Morel",
+    "Mowbray",
+    "de Mowbray"
+   ],
+   "how": "Killed in an ambush by Robert de Mowbray's steward",
+   "fame": 5,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-58535d",
+   "person": "Duncan II",
+   "location": "Kingdom of Scotland",
+   "event": "Monthechin",
+   "date": "1094 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Máel Petair",
+    "Donald III of Scotland",
+    "Petair",
+    "Donald III"
+   ],
+   "how": "Killed by the mormaer of the Mearns for Donald III",
+   "fame": 5,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-e24648",
+   "person": "Nader Shah",
+   "location": "Afsharid Iran",
+   "event": "Quchan",
+   "date": "1747 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Salah Bey"
+   ],
+   "how": "Killed in his tent by his own officers",
+   "fame": 5,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "k-00ecbf",
+   "person": "Alexander Kolchak",
+   "location": "Russian State",
+   "event": "Irkutsk",
+   "date": "1920 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Ivan Bursak",
+    "Bursak"
+   ],
+   "fame": 1,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-93a5a2",
+   "person": "Galba",
+   "location": "Ancient Rome",
+   "event": "Roman Forum",
+   "date": "69 CE",
+   "emoji": "🗡️",
+   "answers": [
+    "Camurius"
+   ],
+   "fame": 1,
+   "source": "wikidata"
+  },
+  {
+   "id": "k-9c0486",
+   "person": "Abdullah I of Jordan",
+   "location": "Jordan",
+   "event": "Al-Aqsa Mosque",
+   "date": "1951 CE",
+   "emoji": "🔫",
+   "answers": [
+    "Mustapha Shukri Usho",
+    "Mustapha Usho",
+    "Usho"
+   ],
+   "fame": 1,
+   "source": "wikidata"
+  }
+ ]
+}

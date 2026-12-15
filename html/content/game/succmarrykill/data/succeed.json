@@ -1,0 +1,5585 @@
+{
+ "version": 2,
+ "category": "succeed",
+ "cards": [
+  {
+   "id": "s-7a7701",
+   "person": "George W. Bush",
+   "location": "United States",
+   "date": "2009 CE",
+   "answers": [
+    "Barack Obama",
+    "Obama"
+   ],
+   "office": "President of the United States",
+   "fame": 343,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-6bcb04",
+   "person": "Joe Biden",
+   "location": "United States",
+   "date": "2025 CE",
+   "answers": [
+    "Donald Trump",
+    "Trump"
+   ],
+   "office": "President of the United States",
+   "fame": 340,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-81a92c",
+   "person": "Barack Obama",
+   "location": "United States",
+   "date": "2017 CE",
+   "answers": [
+    "Donald Trump",
+    "Trump"
+   ],
+   "office": "President of the United States",
+   "fame": 340,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-d9d664",
+   "person": "Paul von Hindenburg",
+   "location": "German Reich",
+   "date": "1934 CE",
+   "answers": [
+    "Adolf Hitler",
+    "Hitler"
+   ],
+   "office": "President of Germany",
+   "fame": 329,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-cb8ad4",
+   "person": "Kurt von Schleicher",
+   "location": "German Reich",
+   "date": "1933 CE",
+   "answers": [
+    "Adolf Hitler",
+    "Hitler"
+   ],
+   "office": "Chancellor of Germany",
+   "fame": 329,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-56998a",
+   "person": "Dmitry Medvedev",
+   "location": "Russia",
+   "date": "2012 CE",
+   "answers": [
+    "Vladimir Putin",
+    "Putin"
+   ],
+   "office": "President of Russia",
+   "fame": 317,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-c558c5",
+   "person": "Boris Yeltsin",
+   "location": "Russia",
+   "date": "1999 CE",
+   "answers": [
+    "Vladimir Putin",
+    "Putin"
+   ],
+   "office": "President of Russia",
+   "fame": 317,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-bfc8ec",
+   "person": "Jimmy Carter",
+   "location": "United States",
+   "date": "1981 CE",
+   "answers": [
+    "Ronald Reagan",
+    "Reagan"
+   ],
+   "office": "President of the United States",
+   "fame": 306,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-6df02b",
+   "person": "F. W. de Klerk",
+   "location": "South Africa",
+   "date": "1994 CE",
+   "answers": [
+    "Nelson Mandela",
+    "Mandela"
+   ],
+   "office": "President of South Africa",
+   "fame": 298,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-c3e975",
+   "person": "James Buchanan",
+   "location": "United States",
+   "date": "1861 CE",
+   "answers": [
+    "Abraham Lincoln",
+    "Abe Lincoln",
+    "Lincoln"
+   ],
+   "office": "President of the United States",
+   "fame": 297,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-f1c6db",
+   "person": "Louis XVIII of France",
+   "location": "France",
+   "date": "1815 CE",
+   "answers": [
+    "Napoleon",
+    "Napoleon Bonaparte",
+    "Bonaparte",
+    "Napoleon I"
+   ],
+   "office": "King of France",
+   "fame": 289,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-c9cca6",
+   "person": "Bill Clinton",
+   "location": "United States",
+   "date": "2001 CE",
+   "answers": [
+    "George W. Bush",
+    "Dubya",
+    "George Bush",
+    "Bush"
+   ],
+   "office": "President of the United States",
+   "fame": 282,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-a9de92",
+   "person": "Vyacheslav Molotov",
+   "location": "Soviet Union",
+   "date": "1941 CE",
+   "answers": [
+    "Joseph Stalin",
+    "Josef Stalin",
+    "Iosif Stalin",
+    "Stalin"
+   ],
+   "office": "Premier of the Soviet Union",
+   "fame": 281,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-1b35f7",
+   "person": "Donald Trump",
+   "location": "United States",
+   "date": "2021 CE",
+   "answers": [
+    "Joe Biden",
+    "Joseph Biden",
+    "Biden"
+   ],
+   "office": "President of the United States",
+   "fame": 279,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-c4ee1c",
+   "person": "Darius III",
+   "location": "Ancient Egypt",
+   "date": "330 BCE",
+   "answers": [
+    "Alexander the Great",
+    "Alexander"
+   ],
+   "office": "Pharaoh of Egypt",
+   "fame": 267,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-012923",
+   "person": "Philip II of Macedon",
+   "location": "Macedon",
+   "date": "336 BCE",
+   "answers": [
+    "Alexander the Great",
+    "Alexander III of Macedon",
+    "Alexander",
+    "Alexander III"
+   ],
+   "office": "King of Macedon",
+   "fame": 267,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-0109f4",
+   "person": "Neville Chamberlain",
+   "location": "United Kingdom",
+   "date": "1940 CE",
+   "answers": [
+    "Winston Churchill",
+    "Churchill"
+   ],
+   "office": "Prime Minister of the United Kingdom",
+   "fame": 266,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-c4b6a1",
+   "person": "Clement Attlee",
+   "location": "United Kingdom",
+   "date": "1951 CE",
+   "answers": [
+    "Winston Churchill",
+    "Churchill"
+   ],
+   "office": "Prime Minister of the United Kingdom",
+   "fame": 266,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-c0930e",
+   "person": "George VI",
+   "location": "United Kingdom",
+   "date": "1952 CE",
+   "answers": [
+    "Elizabeth II"
+   ],
+   "office": "King of the United Kingdom",
+   "fame": 256,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-f30a33",
+   "person": "Dwight D. Eisenhower",
+   "location": "United States",
+   "date": "1961 CE",
+   "answers": [
+    "John F. Kennedy",
+    "JFK",
+    "Jack Kennedy",
+    "John Kennedy",
+    "Kennedy"
+   ],
+   "office": "President of the United States",
+   "fame": 252,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-be2c31",
+   "person": "Herbert Hoover",
+   "location": "United States",
+   "date": "1933 CE",
+   "answers": [
+    "Franklin Delano Roosevelt",
+    "FDR",
+    "Franklin D. Roosevelt",
+    "Franklin Roosevelt",
+    "Roosevelt"
+   ],
+   "office": "President of the United States",
+   "fame": 250,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-5bf86c",
+   "person": "Benedict XVI",
+   "location": "Vatican City",
+   "date": "2013 CE",
+   "answers": [
+    "Pope Francis"
+   ],
+   "office": "Pope",
+   "fame": 240,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-b3a2cc",
+   "person": "Ptolemy XII Auletes",
+   "location": "Ptolemaic Kingdom",
+   "date": "51 BCE",
+   "answers": [
+    "Cleopatra",
+    "Cleopatra VII"
+   ],
+   "office": "Pharaoh of Egypt",
+   "fame": 230,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-da39b8",
+   "person": "George H. W. Bush",
+   "location": "United States",
+   "date": "1993 CE",
+   "answers": [
+    "Bill Clinton",
+    "William Clinton",
+    "Clinton"
+   ],
+   "office": "President of the United States",
+   "fame": 225,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-b7749e",
+   "person": "John Adams",
+   "location": "United States",
+   "date": "1801 CE",
+   "answers": [
+    "Thomas Jefferson",
+    "Jefferson"
+   ],
+   "office": "President of the United States",
+   "fame": 225,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-6d54a3",
+   "person": "Philippe Pétain",
+   "location": "France",
+   "date": "1944 CE",
+   "answers": [
+    "Charles de Gaulle",
+    "De Gaulle",
+    "Gaulle"
+   ],
+   "office": "Chief of the French State",
+   "fame": 224,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-bbc841",
+   "person": "Gerhard Schröder",
+   "location": "Germany",
+   "date": "2005 CE",
+   "answers": [
+    "Angela Merkel",
+    "Merkel"
+   ],
+   "office": "Chancellor of Germany",
+   "fame": 222,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-73ef2e",
+   "person": "Feodor III of Russia",
+   "location": "Tsardom of Russia",
+   "date": "1682 CE",
+   "answers": [
+    "Peter the Great",
+    "Peter I",
+    "Ivan V of Russia",
+    "Peter",
+    "Ivan V"
+   ],
+   "office": "Tsar of Russia",
+   "fame": 220,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-989936",
+   "person": "Nicolas Sarkozy",
+   "location": "France",
+   "date": "2012 CE",
+   "answers": [
+    "François Hollande",
+    "Hollande"
+   ],
+   "office": "President of France",
+   "fame": 217,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-dd11e3",
+   "person": "Petro Poroshenko",
+   "location": "Ukraine",
+   "date": "2019 CE",
+   "answers": [
+    "Volodymyr Zelenskyy",
+    "Zelensky",
+    "Zelenskiy",
+    "Zelenskyi",
+    "Volodymyr Zelensky",
+    "Zelenskyy"
+   ],
+   "office": "President of Ukraine",
+   "fame": 215,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-8d9ca6",
+   "person": "James Callaghan",
+   "location": "United Kingdom",
+   "date": "1979 CE",
+   "answers": [
+    "Margaret Thatcher",
+    "Thatcher"
+   ],
+   "office": "Prime Minister of the United Kingdom",
+   "fame": 211,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-e59fc2",
+   "person": "John Paul I",
+   "location": "Vatican City",
+   "date": "1978 CE",
+   "answers": [
+    "John Paul II"
+   ],
+   "office": "Pope",
+   "fame": 210,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-acf467",
+   "person": "François Hollande",
+   "location": "France",
+   "date": "2017 CE",
+   "answers": [
+    "Emmanuel Macron",
+    "Macron"
+   ],
+   "office": "President of France",
+   "fame": 205,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-b66597",
+   "person": "Gerald Ford",
+   "location": "United States",
+   "date": "1977 CE",
+   "answers": [
+    "Jimmy Carter",
+    "James Carter",
+    "Carter"
+   ],
+   "office": "President of the United States",
+   "fame": 202,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-34036e",
+   "person": "John Paul II",
+   "location": "Vatican City",
+   "date": "2005 CE",
+   "answers": [
+    "Benedict XVI"
+   ],
+   "office": "Pope",
+   "fame": 200,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-e2888a",
+   "person": "Franklin Delano Roosevelt",
+   "location": "United States",
+   "date": "1945 CE",
+   "answers": [
+    "Harry S. Truman",
+    "Harry Truman",
+    "Truman"
+   ],
+   "office": "President of the United States",
+   "fame": 200,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-ba4ea4",
+   "person": "Ronald Reagan",
+   "location": "United States",
+   "date": "1989 CE",
+   "answers": [
+    "George H. W. Bush",
+    "George Bush",
+    "Bush"
+   ],
+   "office": "President of the United States",
+   "fame": 198,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-d87901",
+   "person": "William McKinley",
+   "location": "United States",
+   "date": "1901 CE",
+   "answers": [
+    "Theodore Roosevelt",
+    "Teddy Roosevelt",
+    "TR",
+    "Roosevelt"
+   ],
+   "office": "President of the United States",
+   "fame": 196,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-458205",
+   "person": "Lyndon B. Johnson",
+   "location": "United States",
+   "date": "1969 CE",
+   "answers": [
+    "Richard Nixon",
+    "Nixon"
+   ],
+   "office": "President of the United States",
+   "fame": 194,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-92b0c5",
+   "person": "Mary I",
+   "location": "Kingdom of England",
+   "date": "1558 CE",
+   "answers": [
+    "Elizabeth I of England",
+    "Elizabeth I"
+   ],
+   "office": "Queen of England",
+   "fame": 194,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-de3843",
+   "person": "Hu Jintao",
+   "location": "People's Republic of China",
+   "date": "2013 CE",
+   "answers": [
+    "Xi Jinping",
+    "Xi"
+   ],
+   "office": "President of the People's Republic of China",
+   "fame": 192,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-a0c401",
+   "person": "Harry S. Truman",
+   "location": "United States",
+   "date": "1953 CE",
+   "answers": [
+    "Dwight D. Eisenhower",
+    "Ike",
+    "Dwight Eisenhower",
+    "Eisenhower"
+   ],
+   "office": "President of the United States",
+   "fame": 192,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-8fde51",
+   "person": "William Howard Taft",
+   "location": "United States",
+   "date": "1913 CE",
+   "answers": [
+    "Woodrow Wilson",
+    "Wilson"
+   ],
+   "office": "President of the United States",
+   "fame": 191,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-f2ddc1",
+   "person": "Akihito",
+   "location": "Japan",
+   "date": "2019 CE",
+   "answers": [
+    "Naruhito"
+   ],
+   "office": "Emperor of Japan",
+   "fame": 189,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-fcc282",
+   "person": "George Washington",
+   "location": "United States",
+   "date": "1797 CE",
+   "answers": [
+    "John Adams",
+    "Adams"
+   ],
+   "office": "President of the United States",
+   "fame": 187,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-5865bb",
+   "person": "Abdullah Gül",
+   "location": "Turkey",
+   "date": "2014 CE",
+   "answers": [
+    "Recep Tayyip Erdoğan",
+    "Recep Erdoğan",
+    "Erdoğan"
+   ],
+   "office": "President of Turkey",
+   "fame": 186,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-1299b8",
+   "person": "Louis XIII of France",
+   "location": "Kingdom of France",
+   "date": "1643 CE",
+   "answers": [
+    "Louis XIV of France",
+    "Louis XIV"
+   ],
+   "office": "King of France and Navarre",
+   "fame": 185,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-6d9fa1",
+   "person": "Pepin the Short",
+   "location": "Frankish Kingdom",
+   "date": "768 CE",
+   "answers": [
+    "Charlemagne",
+    "Charles the Great",
+    "Carloman I"
+   ],
+   "office": "King of the Franks",
+   "fame": 185,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-f518e4",
+   "person": "Constantius Chlorus",
+   "location": "Roman Empire",
+   "date": "306 CE",
+   "answers": [
+    "Constantine the Great",
+    "Constantine I",
+    "Constantine"
+   ],
+   "office": "Roman Emperor",
+   "fame": 180,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-a544d6",
+   "person": "Robert I, Duke of Normandy",
+   "location": "Duchy of Normandy",
+   "date": "1035 CE",
+   "answers": [
+    "William the Conqueror",
+    "William I of England",
+    "William the Bastard",
+    "William",
+    "William I"
+   ],
+   "office": "Duke of Normandy",
+   "fame": 180,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-2c2d0e",
+   "person": "William IV",
+   "location": "United Kingdom of Great Britain and Ireland",
+   "date": "1837 CE",
+   "answers": [
+    "Victoria"
+   ],
+   "office": "King of the United Kingdom",
+   "fame": 178,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-10c971",
+   "person": "Antoninus Pius",
+   "location": "Ancient Rome",
+   "date": "161 CE",
+   "answers": [
+    "Marcus Aurelius",
+    "Aurelius"
+   ],
+   "office": "Roman Emperor",
+   "fame": 178,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-d89fb5",
+   "person": "Kim Jong-il",
+   "location": "North Korea",
+   "date": "2011 CE",
+   "answers": [
+    "Kim Jong-un",
+    "Kim Jongun"
+   ],
+   "office": "Supreme Leader of North Korea",
+   "fame": 178,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-e3ccd9",
+   "person": "Thomas Jefferson",
+   "location": "United States",
+   "date": "1809 CE",
+   "answers": [
+    "James Madison",
+    "Madison"
+   ],
+   "office": "President of the United States",
+   "fame": 177,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-64ae17",
+   "person": "Elizabeth II",
+   "location": "United Kingdom",
+   "date": "2022 CE",
+   "answers": [
+    "Charles III"
+   ],
+   "office": "Queen of the United Kingdom",
+   "fame": 177,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-2d5985",
+   "person": "Pope Francis",
+   "location": "Vatican City",
+   "date": "2025 CE",
+   "answers": [
+    "Leo XIV"
+   ],
+   "office": "Pope",
+   "fame": 177,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-0fe3eb",
+   "person": "John F. Kennedy",
+   "location": "United States",
+   "date": "1963 CE",
+   "answers": [
+    "Lyndon B. Johnson",
+    "LBJ",
+    "Lyndon Johnson",
+    "Johnson"
+   ],
+   "office": "President of the United States",
+   "fame": 176,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-cdd9ad",
+   "person": "Wojciech Jaruzelski",
+   "location": "Poland",
+   "date": "1990 CE",
+   "answers": [
+    "Lech Wałęsa",
+    "Wałęsa"
+   ],
+   "office": "President of the Republic of Poland",
+   "fame": 176,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-b7a5a9",
+   "person": "Richard Nixon",
+   "location": "United States",
+   "date": "1974 CE",
+   "answers": [
+    "Gerald Ford",
+    "Ford"
+   ],
+   "office": "President of the United States",
+   "fame": 175,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-61b90c",
+   "person": "Yair Lapid",
+   "location": "Israel",
+   "date": "2022 CE",
+   "answers": [
+    "Benjamin Netanyahu",
+    "Bibi",
+    "Netanyahu"
+   ],
+   "office": "Prime Minister of Israel",
+   "fame": 175,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-2e699d",
+   "person": "Shimon Peres",
+   "location": "Israel",
+   "date": "1996 CE",
+   "answers": [
+    "Benjamin Netanyahu",
+    "Bibi",
+    "Netanyahu"
+   ],
+   "office": "Prime Minister of Israel",
+   "fame": 175,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-292673",
+   "person": "Ehud Olmert",
+   "location": "Israel",
+   "date": "2009 CE",
+   "answers": [
+    "Benjamin Netanyahu",
+    "Bibi",
+    "Netanyahu"
+   ],
+   "office": "Prime Minister of Israel",
+   "fame": 175,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-2ca7c6",
+   "person": "Manmohan Singh",
+   "location": "India",
+   "date": "2014 CE",
+   "answers": [
+    "Narendra Modi",
+    "Modi"
+   ],
+   "office": "Prime Minister of India",
+   "fame": 175,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-ac43dc",
+   "person": "Vladimir Putin",
+   "location": "Russia",
+   "date": "2008 CE",
+   "answers": [
+    "Dmitry Medvedev",
+    "Dmitri Medvedev",
+    "Medvedev"
+   ],
+   "office": "Prime Minister of Russia",
+   "fame": 170,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-c35ad7",
+   "person": "James Monroe",
+   "location": "United States",
+   "date": "1825 CE",
+   "answers": [
+    "John Quincy Adams",
+    "John Adams",
+    "Adams"
+   ],
+   "office": "President of the United States",
+   "fame": 167,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-1df484",
+   "person": "John Quincy Adams",
+   "location": "United States",
+   "date": "1829 CE",
+   "answers": [
+    "Andrew Jackson",
+    "Jackson"
+   ],
+   "office": "President of the United States",
+   "fame": 166,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-0d73b7",
+   "person": "Jair Bolsonaro",
+   "location": "Brazil",
+   "date": "2023 CE",
+   "answers": [
+    "Luiz Inácio Lula da Silva",
+    "Lula",
+    "Lula da Silva",
+    "Silva",
+    "da Silva"
+   ],
+   "office": "President of Brazil",
+   "fame": 165,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-66104b",
+   "person": "Fernando Henrique Cardoso",
+   "location": "Brazil",
+   "date": "2003 CE",
+   "answers": [
+    "Luiz Inácio Lula da Silva",
+    "Lula",
+    "Lula da Silva",
+    "Silva",
+    "da Silva"
+   ],
+   "office": "President of Brazil",
+   "fame": 165,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-151b97",
+   "person": "Giuliano Amato",
+   "location": "Italy",
+   "date": "2001 CE",
+   "answers": [
+    "Silvio Berlusconi",
+    "Berlusconi"
+   ],
+   "office": "Prime Minister of Italy",
+   "fame": 164,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-476e50",
+   "person": "Carlo Azeglio Ciampi",
+   "location": "Italy",
+   "date": "1994 CE",
+   "answers": [
+    "Silvio Berlusconi",
+    "Berlusconi"
+   ],
+   "office": "Prime Minister of Italy",
+   "fame": 164,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-3b554b",
+   "person": "Calvin Coolidge",
+   "location": "United States",
+   "date": "1929 CE",
+   "answers": [
+    "Herbert Hoover",
+    "Hoover"
+   ],
+   "office": "President of the United States",
+   "fame": 164,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-dbcd52",
+   "person": "Yoshihiko Noda",
+   "location": "Japan",
+   "date": "2012 CE",
+   "answers": [
+    "Shinzō Abe",
+    "Shinzō",
+    "Abe"
+   ],
+   "office": "Prime Minister of Japan",
+   "fame": 164,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-d11807",
+   "person": "Junichiro Koizumi",
+   "location": "Japan",
+   "date": "2006 CE",
+   "answers": [
+    "Shinzō Abe",
+    "Shinzō",
+    "Abe"
+   ],
+   "office": "Prime Minister of Japan",
+   "fame": 164,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-9f647d",
+   "person": "Romano Prodi",
+   "location": "Italy",
+   "date": "2008 CE",
+   "answers": [
+    "Silvio Berlusconi",
+    "Berlusconi"
+   ],
+   "office": "Prime Minister of Italy",
+   "fame": 164,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-2f38d6",
+   "person": "Najib Razak",
+   "location": "Malaysia",
+   "date": "2018 CE",
+   "answers": [
+    "Mahathir Mohamad",
+    "Mahathir"
+   ],
+   "office": "Prime Minister of Malaysia",
+   "fame": 163,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-13782e",
+   "person": "Mohammad-Ali Rajai",
+   "location": "Iran",
+   "date": "1981 CE",
+   "answers": [
+    "Ali Khamenei",
+    "Khamenei"
+   ],
+   "office": "President of Iran",
+   "fame": 162,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-50d2ae",
+   "person": "Warren G. Harding",
+   "location": "United States",
+   "date": "1923 CE",
+   "answers": [
+    "Calvin Coolidge",
+    "Coolidge"
+   ],
+   "office": "President of the United States",
+   "fame": 162,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-65d2cc",
+   "person": "Andrew Johnson",
+   "location": "United States",
+   "date": "1869 CE",
+   "answers": [
+    "Ulysses S. Grant",
+    "Ulysses Grant",
+    "Grant"
+   ],
+   "office": "President of the United States",
+   "fame": 161,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-94ddc1",
+   "person": "Lenín Moreno",
+   "location": "Ecuador",
+   "date": "2021 CE",
+   "answers": [
+    "Guillermo Lasso",
+    "Lasso"
+   ],
+   "office": "President of Ecuador",
+   "fame": 161,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-3f6eae",
+   "person": "James Madison",
+   "location": "United States",
+   "date": "1817 CE",
+   "answers": [
+    "James Monroe",
+    "Monroe"
+   ],
+   "office": "President of the United States",
+   "fame": 159,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-cb0e67",
+   "person": "Emperor Taishō",
+   "location": "Empire of Japan",
+   "date": "1926 CE",
+   "answers": [
+    "Hirohito",
+    "Showa"
+   ],
+   "office": "Emperor of Japan",
+   "fame": 159,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-47e720",
+   "person": "John Major",
+   "location": "United Kingdom",
+   "date": "1997 CE",
+   "answers": [
+    "Tony Blair",
+    "Blair"
+   ],
+   "office": "Prime Minister of the United Kingdom",
+   "fame": 156,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-e89700",
+   "person": "Selim I",
+   "location": "Ottoman Empire",
+   "date": "1520 CE",
+   "answers": [
+    "Suleiman the Magnificent",
+    "Suleyman",
+    "Suleyman the Magnificent",
+    "Suleiman"
+   ],
+   "office": "Ottoman Sultan",
+   "fame": 154,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-60a637",
+   "person": "Peter III of Russia",
+   "location": "Russian Empire",
+   "date": "1762 CE",
+   "answers": [
+    "Catherine II of Russia",
+    "Catherine II"
+   ],
+   "office": "Emperor of Russia",
+   "fame": 154,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-7d5989",
+   "person": "Abu Bakr",
+   "location": "Rashidun Caliphate",
+   "date": "634 CE",
+   "answers": [
+    "Umar ibn Al-Khattāb",
+    "Umar",
+    "Omar"
+   ],
+   "office": "Rashidun Caliph",
+   "fame": 154,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-234dd5",
+   "person": "Uthman ibn Affan",
+   "location": "Rashidun Caliphate",
+   "date": "656 CE",
+   "answers": [
+    "Alī ibn Abī Ṭālib",
+    "Ali"
+   ],
+   "office": "Rashidun Caliph",
+   "fame": 152,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-0eb442",
+   "person": "Michel Temer",
+   "location": "Brazil",
+   "date": "2019 CE",
+   "answers": [
+    "Jair Bolsonaro",
+    "Bolsonaro"
+   ],
+   "office": "President of Brazil",
+   "fame": 151,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-197349",
+   "person": "Theresa May",
+   "location": "United Kingdom",
+   "date": "2019 CE",
+   "answers": [
+    "Boris Johnson",
+    "Johnson"
+   ],
+   "office": "Prime Minister of the United Kingdom",
+   "fame": 151,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-715bc7",
+   "person": "Justin I",
+   "location": "Byzantine Empire",
+   "date": "527 CE",
+   "answers": [
+    "Justinian I",
+    "Justinian the Great",
+    "Justinian"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 150,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-f4583a",
+   "person": "Möngke Khan",
+   "location": "Mongol Empire",
+   "date": "1260 CE",
+   "answers": [
+    "Kublai Khan",
+    "Kublai",
+    "Khubilai Khan"
+   ],
+   "office": "Khagan of the Mongol Empire",
+   "fame": 150,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-f28219",
+   "person": "David Cameron",
+   "location": "United Kingdom",
+   "date": "2016 CE",
+   "answers": [
+    "Theresa May",
+    "May"
+   ],
+   "office": "Prime Minister of the United Kingdom",
+   "fame": 149,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-2b4db2",
+   "person": "Rutherford B. Hayes",
+   "location": "United States",
+   "date": "1881 CE",
+   "answers": [
+    "James Abram Garfield",
+    "James Garfield",
+    "Garfield"
+   ],
+   "office": "President of the United States",
+   "fame": 148,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-d7de64",
+   "person": "Theodore Roosevelt",
+   "location": "United States",
+   "date": "1909 CE",
+   "answers": [
+    "William Howard Taft",
+    "William Taft",
+    "Taft"
+   ],
+   "office": "President of the United States",
+   "fame": 148,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-4131c5",
+   "person": "Andrew Jackson",
+   "location": "United States",
+   "date": "1837 CE",
+   "answers": [
+    "Martin Van Buren",
+    "Van Buren",
+    "Buren"
+   ],
+   "office": "President of the United States",
+   "fame": 147,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-e84cc5",
+   "person": "Chester A. Arthur",
+   "location": "United States",
+   "date": "1885 CE",
+   "answers": [
+    "Grover Cleveland",
+    "Cleveland"
+   ],
+   "office": "President of the United States",
+   "fame": 146,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-77a6e0",
+   "person": "Benjamin Harrison",
+   "location": "United States",
+   "date": "1893 CE",
+   "answers": [
+    "Grover Cleveland",
+    "Cleveland"
+   ],
+   "office": "President of the United States",
+   "fame": 146,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-e59212",
+   "person": "Mohammad Khatami",
+   "location": "Iran",
+   "date": "2005 CE",
+   "answers": [
+    "Mahmoud Ahmadinejad",
+    "Ahmadinejad"
+   ],
+   "office": "President of Iran",
+   "fame": 146,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-54b76d",
+   "person": "John Tyler",
+   "location": "United States",
+   "date": "1845 CE",
+   "answers": [
+    "James K. Polk",
+    "James Polk",
+    "Polk"
+   ],
+   "office": "President of the United States",
+   "fame": 146,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-57c177",
+   "person": "Ananda Mahidol",
+   "location": "Thailand",
+   "date": "1946 CE",
+   "answers": [
+    "Bhumibol Adulyadej",
+    "Bhumibol",
+    "Rama IX",
+    "Adulyadej"
+   ],
+   "office": "King of Thailand",
+   "fame": 145,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-81da00",
+   "person": "Abraham Lincoln",
+   "location": "United States",
+   "date": "1865 CE",
+   "answers": [
+    "Andrew Johnson",
+    "Johnson"
+   ],
+   "office": "President of the United States",
+   "fame": 145,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-54ab7a",
+   "person": "Franklin Pierce",
+   "location": "United States",
+   "date": "1857 CE",
+   "answers": [
+    "James Buchanan",
+    "Buchanan"
+   ],
+   "office": "President of the United States",
+   "fame": 144,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-b01abc",
+   "person": "William Henry Harrison",
+   "location": "United States",
+   "date": "1841 CE",
+   "answers": [
+    "John Tyler",
+    "Tyler"
+   ],
+   "office": "President of the United States",
+   "fame": 144,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-8bae80",
+   "person": "James K. Polk",
+   "location": "United States",
+   "date": "1849 CE",
+   "answers": [
+    "Zachary Taylor",
+    "Taylor"
+   ],
+   "office": "President of the United States",
+   "fame": 144,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-b83901",
+   "person": "Woodrow Wilson",
+   "location": "United States",
+   "date": "1921 CE",
+   "answers": [
+    "Warren G. Harding",
+    "Warren Harding",
+    "Harding"
+   ],
+   "office": "President of the United States",
+   "fame": 142,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-0542ac",
+   "person": "Stephen Harper",
+   "location": "Canada",
+   "date": "2015 CE",
+   "answers": [
+    "Justin Trudeau",
+    "Trudeau"
+   ],
+   "office": "Prime Minister of Canada",
+   "fame": 142,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-bb8593",
+   "person": "Grover Cleveland",
+   "location": "United States",
+   "date": "1897 CE",
+   "answers": [
+    "William McKinley",
+    "McKinley"
+   ],
+   "office": "President of the United States",
+   "fame": 142,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-c01c7e",
+   "person": "Martin Van Buren",
+   "location": "United States",
+   "date": "1841 CE",
+   "answers": [
+    "William Henry Harrison",
+    "William Harrison",
+    "Harrison"
+   ],
+   "office": "President of the United States",
+   "fame": 141,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-0920f6",
+   "person": "Hugo Chávez",
+   "location": "Venezuela",
+   "date": "2013 CE",
+   "answers": [
+    "Nicolás Maduro",
+    "Maduro"
+   ],
+   "office": "President of Venezuela",
+   "fame": 141,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-d77f93",
+   "person": "Zachary Taylor",
+   "location": "United States",
+   "date": "1850 CE",
+   "answers": [
+    "Millard Fillmore",
+    "Fillmore"
+   ],
+   "office": "President of the United States",
+   "fame": 141,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-5c22e8",
+   "person": "Ulysses S. Grant",
+   "location": "United States",
+   "date": "1877 CE",
+   "answers": [
+    "Rutherford B. Hayes",
+    "Rutherford Hayes",
+    "Hayes"
+   ],
+   "office": "President of the United States",
+   "fame": 140,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-96bf82",
+   "person": "Adolf Hitler",
+   "location": "German Reich",
+   "date": "1945 CE",
+   "answers": [
+    "Joseph Goebbels",
+    "Goebbels"
+   ],
+   "office": "Chancellor of Germany",
+   "fame": 140,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-d077eb",
+   "person": "Charles VI, Holy Roman Emperor",
+   "location": "Habsburg monarchy",
+   "date": "1740 CE",
+   "answers": [
+    "Maria Theresa",
+    "Maria Theresa of Austria",
+    "Theresa"
+   ],
+   "office": "Archduchess of Austria",
+   "fame": 140,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-b81f0f",
+   "person": "Millard Fillmore",
+   "location": "United States",
+   "date": "1853 CE",
+   "answers": [
+    "Franklin Pierce",
+    "Pierce"
+   ],
+   "office": "President of the United States",
+   "fame": 139,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-bf5873",
+   "person": "Claudius",
+   "location": "Roman Empire",
+   "date": "54 CE",
+   "answers": [
+    "Nero"
+   ],
+   "office": "Roman Emperor",
+   "fame": 138,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-453133",
+   "person": "William Ewart Gladstone",
+   "location": "United Kingdom",
+   "date": "1874 CE",
+   "answers": [
+    "Benjamin Disraeli",
+    "Disraeli"
+   ],
+   "office": "Prime Minister of the United Kingdom",
+   "fame": 138,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-5315aa",
+   "person": "Luiz Inácio Lula da Silva",
+   "location": "Brazil",
+   "date": "2011 CE",
+   "answers": [
+    "Dilma Rousseff",
+    "Rousseff"
+   ],
+   "office": "President of Brazil",
+   "fame": 138,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-aafb26",
+   "person": "Grover Cleveland",
+   "location": "United States",
+   "date": "1889 CE",
+   "answers": [
+    "Benjamin Harrison",
+    "Harrison"
+   ],
+   "office": "President of the United States",
+   "fame": 137,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-928853",
+   "person": "Alexander III of Russia",
+   "location": "Russian Empire",
+   "date": "1894 CE",
+   "answers": [
+    "Nicholas II of Russia",
+    "Nicholas II"
+   ],
+   "office": "Emperor of Russia",
+   "fame": 137,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-4ff0b2",
+   "person": "Pius XII",
+   "location": "Vatican City",
+   "date": "1958 CE",
+   "answers": [
+    "John XXIII"
+   ],
+   "office": "Pope",
+   "fame": 137,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-942f68",
+   "person": "Anwar Sadat",
+   "location": "Egypt",
+   "date": "1981 CE",
+   "answers": [
+    "Hosni Mubarak",
+    "Mubarak"
+   ],
+   "office": "Prime Minister of Egypt",
+   "fame": 137,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-7bc313",
+   "person": "Kim Il-sung",
+   "location": "North Korea",
+   "date": "1994 CE",
+   "answers": [
+    "Kim Jong-il"
+   ],
+   "office": "Supreme Leader of North Korea",
+   "fame": 136,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-627501",
+   "person": "Valéry Giscard d'Estaing",
+   "location": "France",
+   "date": "1981 CE",
+   "answers": [
+    "François Mitterrand",
+    "Mitterrand"
+   ],
+   "office": "President of France",
+   "fame": 135,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-b77b18",
+   "person": "James Abram Garfield",
+   "location": "United States",
+   "date": "1881 CE",
+   "answers": [
+    "Chester A. Arthur",
+    "Chester Arthur",
+    "Arthur"
+   ],
+   "office": "President of the United States",
+   "fame": 133,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-25502e",
+   "person": "Tiberius",
+   "location": "Roman Empire",
+   "date": "37 CE",
+   "answers": [
+    "Caligula"
+   ],
+   "office": "Roman Emperor",
+   "fame": 132,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-729c08",
+   "person": "Hirohito",
+   "location": "Japan",
+   "date": "1989 CE",
+   "answers": [
+    "Akihito"
+   ],
+   "office": "Emperor of Japan",
+   "fame": 131,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-da0fb2",
+   "person": "Aníbal Cavaco Silva",
+   "location": "Portugal",
+   "date": "1995 CE",
+   "answers": [
+    "António Guterres",
+    "Guterres"
+   ],
+   "office": "Prime Minister of Portugal",
+   "fame": 131,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-e9a170",
+   "person": "Heydar Aliyev",
+   "location": "Azerbaijan",
+   "date": "2003 CE",
+   "answers": [
+    "Ilham Aliyev",
+    "Aliyev"
+   ],
+   "office": "President of Azerbaijan",
+   "fame": 130,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-0cd5d7",
+   "person": "Mohamed Naguib",
+   "location": "Egypt",
+   "date": "1954 CE",
+   "answers": [
+    "Gamal Abdel Nasser",
+    "Gamal Nasser",
+    "Nasser"
+   ],
+   "office": "President of Egypt",
+   "fame": 130,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-deb03f",
+   "person": "Caligula",
+   "location": "Roman Empire",
+   "date": "41 CE",
+   "answers": [
+    "Claudius"
+   ],
+   "office": "Roman Emperor",
+   "fame": 130,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-71a818",
+   "person": "Rugila",
+   "location": "Hunnic Empire",
+   "date": "c. 434 CE",
+   "answers": [
+    "Attila",
+    "Attila the Hun",
+    "Bleda"
+   ],
+   "office": "King of the Huns",
+   "fame": 130,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-1df994",
+   "person": "Humayun",
+   "location": "Mughal Empire",
+   "date": "1556 CE",
+   "answers": [
+    "Akbar",
+    "Akbar the Great"
+   ],
+   "office": "Mughal Emperor",
+   "fame": 130,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-09bae3",
+   "person": "Yitzhak Rabin",
+   "location": "Israel",
+   "date": "1977 CE",
+   "answers": [
+    "Shimon Peres",
+    "Peres"
+   ],
+   "office": "Prime Minister of Israel",
+   "fame": 129,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-0588f1",
+   "person": "Moshe Katsav",
+   "location": "Israel",
+   "date": "2007 CE",
+   "answers": [
+    "Shimon Peres",
+    "Peres"
+   ],
+   "office": "President of Israel",
+   "fame": 129,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-0814e4",
+   "person": "Yitzhak Shamir",
+   "location": "Israel",
+   "date": "1984 CE",
+   "answers": [
+    "Shimon Peres",
+    "Peres"
+   ],
+   "office": "Prime Minister of Israel",
+   "fame": 129,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-bb61b4",
+   "person": "Helmut Schmidt",
+   "location": "Germany",
+   "date": "1982 CE",
+   "answers": [
+    "Helmut Kohl",
+    "Kohl"
+   ],
+   "office": "Chancellor of Germany",
+   "fame": 129,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-d959d0",
+   "person": "Maximilian I",
+   "location": "Holy Roman Empire",
+   "date": "1519 CE",
+   "answers": [
+    "Charles V, Holy Roman Emperor",
+    "Charles V"
+   ],
+   "office": "Holy Roman Emperor",
+   "fame": 128,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-e3ecbf",
+   "person": "Louis-Philippe I",
+   "location": "France",
+   "date": "1848 CE",
+   "answers": [
+    "Napoleon III"
+   ],
+   "office": "King of the French",
+   "fame": 128,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-12f7cf",
+   "person": "Ferdinand II of Aragon",
+   "location": "Kingdom of Aragon",
+   "date": "1516 CE",
+   "answers": [
+    "Charles V, Holy Roman Emperor",
+    "Charles V"
+   ],
+   "office": "King of Aragon",
+   "fame": 128,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-86332c",
+   "person": "Angela Merkel",
+   "location": "Germany",
+   "date": "2021 CE",
+   "answers": [
+    "Olaf Scholz",
+    "Scholz"
+   ],
+   "office": "Chancellor of Germany",
+   "fame": 128,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-87d9eb",
+   "person": "Mario Draghi",
+   "location": "Italy",
+   "date": "2022 CE",
+   "answers": [
+    "Giorgia Meloni",
+    "Meloni"
+   ],
+   "office": "Prime Minister of Italy",
+   "fame": 128,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-b6ee1e",
+   "person": "Paul VI",
+   "location": "Vatican City",
+   "date": "1978 CE",
+   "answers": [
+    "John Paul I"
+   ],
+   "office": "Pope",
+   "fame": 127,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-aee2b1",
+   "person": "Gamal Abdel Nasser",
+   "location": "Egypt",
+   "date": "1970 CE",
+   "answers": [
+    "Anwar Sadat",
+    "Sadat"
+   ],
+   "office": "President of Egypt",
+   "fame": 127,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-76015a",
+   "person": "Alfonso XIII",
+   "location": "Kingdom of Spain",
+   "date": "1975 CE",
+   "answers": [
+    "Juan Carlos I of Spain",
+    "Juan Carlos",
+    "Juan Carlos I"
+   ],
+   "office": "Monarch of Spain",
+   "fame": 126,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-640fc6",
+   "person": "Louis XV of France",
+   "location": "Kingdom of France",
+   "date": "1774 CE",
+   "answers": [
+    "Louis XVI of France",
+    "Louis XVI"
+   ],
+   "office": "King of France and Navarre",
+   "fame": 126,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-deb7f1",
+   "person": "John XXIII",
+   "location": "Vatican City",
+   "date": "1963 CE",
+   "answers": [
+    "Paul VI"
+   ],
+   "office": "Pope",
+   "fame": 125,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-fe858e",
+   "person": "Friedrich Wilhelm I of Prussia",
+   "location": "Kingdom of Prussia",
+   "date": "1740 CE",
+   "answers": [
+    "Frederick II of Prussia",
+    "Frederick II"
+   ],
+   "office": "King in Prussia",
+   "fame": 124,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-f61f30",
+   "person": "Helmut Kohl",
+   "location": "Germany",
+   "date": "1998 CE",
+   "answers": [
+    "Gerhard Schröder",
+    "Schröder"
+   ],
+   "office": "Chancellor of Germany",
+   "fame": 124,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-ab519d",
+   "person": "Kurt Georg Kiesinger",
+   "location": "Germany",
+   "date": "1969 CE",
+   "answers": [
+    "Willy Brandt",
+    "Brandt"
+   ],
+   "office": "Chancellor of Germany",
+   "fame": 124,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-be3476",
+   "person": "Jiang Zemin",
+   "location": "People's Republic of China",
+   "date": "2003 CE",
+   "answers": [
+    "Hu Jintao",
+    "Hu"
+   ],
+   "office": "President of the People's Republic of China",
+   "fame": 123,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-419d9d",
+   "person": "Mahmoud Ahmadinejad",
+   "location": "Iran",
+   "date": "2013 CE",
+   "answers": [
+    "Hassan Rouhani",
+    "Rouhani"
+   ],
+   "office": "President of Iran",
+   "fame": 123,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-e08a05",
+   "person": "Murad II",
+   "location": "Ottoman Empire",
+   "date": "1444 CE",
+   "answers": [
+    "Mehmed II",
+    "Mehmet II",
+    "Mehmed the Conqueror",
+    "Mehmet the Conqueror"
+   ],
+   "office": "Ottoman Sultan",
+   "fame": 123,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-afcaf7",
+   "person": "Pius XI",
+   "location": "Vatican City",
+   "date": "1939 CE",
+   "answers": [
+    "Pius XII"
+   ],
+   "office": "Pope",
+   "fame": 122,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-da1c1e",
+   "person": "Oleksandr Turchynov",
+   "location": "Ukraine",
+   "date": "2014 CE",
+   "answers": [
+    "Petro Poroshenko",
+    "Poroshenko"
+   ],
+   "office": "President of Ukraine",
+   "fame": 122,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-ad0276",
+   "person": "Susilo Bambang Yudhoyono",
+   "location": "Indonesia",
+   "date": "2014 CE",
+   "answers": [
+    "Joko Widodo",
+    "Jokowi",
+    "Widodo"
+   ],
+   "office": "President of Indonesia",
+   "fame": 122,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-c2570e",
+   "person": "Stanley Baldwin",
+   "location": "United Kingdom",
+   "date": "1937 CE",
+   "answers": [
+    "Neville Chamberlain",
+    "Chamberlain"
+   ],
+   "office": "Prime Minister of the United Kingdom",
+   "fame": 121,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-a568f5",
+   "person": "Edward VIII",
+   "location": "United Kingdom",
+   "date": "1936 CE",
+   "answers": [
+    "George VI"
+   ],
+   "office": "Monarch of the United Kingdom",
+   "fame": 121,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-48a3b1",
+   "person": "Benedict XV",
+   "location": "Vatican City",
+   "date": "1922 CE",
+   "answers": [
+    "Pius XI"
+   ],
+   "office": "Pope",
+   "fame": 121,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-8a6978",
+   "person": "Henry VII of England",
+   "location": "Kingdom of England",
+   "date": "1509 CE",
+   "answers": [
+    "Henry VIII of England",
+    "Henry VIII"
+   ],
+   "office": "King of England",
+   "fame": 120,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-d1c484",
+   "person": "Augustus",
+   "location": "Roman Empire",
+   "date": "14 CE",
+   "answers": [
+    "Tiberius"
+   ],
+   "office": "Roman Emperor",
+   "fame": 120,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-351683",
+   "person": "Néstor Kirchner",
+   "location": "Argentina",
+   "date": "2007 CE",
+   "answers": [
+    "Cristina Fernández de Kirchner",
+    "Cristina Kirchner",
+    "Kirchner",
+    "de Kirchner"
+   ],
+   "office": "President of Argentina",
+   "fame": 120,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-fc8c5f",
+   "person": "Sebastián Piñera",
+   "location": "Chile",
+   "date": "2014 CE",
+   "answers": [
+    "Michelle Bachelet",
+    "Bachelet"
+   ],
+   "office": "President of Chile",
+   "fame": 120,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-51fd67",
+   "person": "Juan Carlos I of Spain",
+   "location": "Kingdom of Spain",
+   "date": "2014 CE",
+   "answers": [
+    "Felipe VI of Spain",
+    "Felipe VI"
+   ],
+   "office": "Monarch of Spain",
+   "fame": 120,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-98181c",
+   "person": "Bindusara",
+   "location": "Maurya Empire",
+   "date": "c. 268 BCE",
+   "answers": [
+    "Ashoka",
+    "Ashoka the Great",
+    "Asoka"
+   ],
+   "office": "Maurya Emperor",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-b32c7d",
+   "person": "Marcus Aurelius",
+   "location": "Roman Empire",
+   "date": "180 CE",
+   "answers": [
+    "Commodus"
+   ],
+   "office": "Roman Emperor",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-c154e2",
+   "person": "Numerian",
+   "location": "Roman Empire",
+   "date": "284 CE",
+   "answers": [
+    "Diocletian"
+   ],
+   "office": "Roman Emperor",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-222324",
+   "person": "Al-Hadi",
+   "location": "Abbasid Caliphate",
+   "date": "786 CE",
+   "answers": [
+    "Harun al-Rashid",
+    "Harun ar-Rashid",
+    "Rashid"
+   ],
+   "office": "Caliph",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-0c7949",
+   "person": "Henry the Fowler",
+   "location": "East Francia",
+   "date": "936 CE",
+   "answers": [
+    "Otto the Great",
+    "Otto I",
+    "Otto"
+   ],
+   "office": "King of East Francia",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-2087a0",
+   "person": "Edmund Ironside",
+   "location": "Kingdom of England",
+   "date": "1016 CE",
+   "answers": [
+    "Cnut the Great",
+    "Canute",
+    "Knut",
+    "Canute the Great",
+    "Cnut"
+   ],
+   "office": "King of England",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-6508e4",
+   "person": "Conrad III of Germany",
+   "location": "Holy Roman Empire",
+   "date": "1152 CE",
+   "answers": [
+    "Frederick Barbarossa",
+    "Frederick I, Holy Roman Emperor",
+    "Barbarossa",
+    "Frederick I"
+   ],
+   "office": "King of the Romans",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-dac710",
+   "person": "Henry IV of Castile",
+   "location": "Crown of Castile",
+   "date": "1474 CE",
+   "answers": [
+    "Isabella I of Castile",
+    "Isabella the Catholic",
+    "Isabella I",
+    "Isabella"
+   ],
+   "office": "Queen of Castile",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-1fe704",
+   "person": "Louis XII of France",
+   "location": "Kingdom of France",
+   "date": "1515 CE",
+   "answers": [
+    "Francis I of France",
+    "Francis I"
+   ],
+   "office": "King of France",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-e063fe",
+   "person": "Elizabeth I of England",
+   "location": "Kingdom of England",
+   "date": "1603 CE",
+   "answers": [
+    "James VI and I",
+    "James I of England",
+    "James VI of Scotland",
+    "James I",
+    "James VI"
+   ],
+   "office": "King of England",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-b44dfe",
+   "person": "George II of Great Britain",
+   "location": "Kingdom of Great Britain",
+   "date": "1760 CE",
+   "answers": [
+    "George III",
+    "George III of the United Kingdom"
+   ],
+   "office": "King of Great Britain",
+   "fame": 120,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-68cb58",
+   "person": "Sukarno",
+   "location": "Indonesia",
+   "date": "1967 CE",
+   "answers": [
+    "Suharto"
+   ],
+   "office": "President of Indonesia",
+   "fame": 119,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-4ce887",
+   "person": "Ehud Barak",
+   "location": "Israel",
+   "date": "2001 CE",
+   "answers": [
+    "Ariel Sharon",
+    "Sharon"
+   ],
+   "office": "Prime Minister of Israel",
+   "fame": 119,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-9b2895",
+   "person": "Viktor Yushchenko",
+   "location": "Ukraine",
+   "date": "2010 CE",
+   "answers": [
+    "Viktor Yanukovych",
+    "Yanukovych"
+   ],
+   "office": "President of Ukraine",
+   "fame": 119,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-9cbb22",
+   "person": "Leo XIII",
+   "location": "Vatican City",
+   "date": "1903 CE",
+   "answers": [
+    "Pius X"
+   ],
+   "office": "Pope",
+   "fame": 118,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-bf3e79",
+   "person": "Giorgio Napolitano",
+   "location": "Italy",
+   "date": "2015 CE",
+   "answers": [
+    "Sergio Mattarella",
+    "Mattarella"
+   ],
+   "office": "President of Italy",
+   "fame": 117,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-cb0233",
+   "person": "Nawaz Sharif",
+   "location": "Pakistan",
+   "date": "1999 CE",
+   "answers": [
+    "Pervez Musharraf",
+    "Musharraf"
+   ],
+   "office": "Prime Minister of Pakistan",
+   "fame": 117,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-d3b740",
+   "person": "Golda Meir",
+   "location": "Israel",
+   "date": "1974 CE",
+   "answers": [
+    "Yitzhak Rabin",
+    "Rabin"
+   ],
+   "office": "Prime Minister of Israel",
+   "fame": 116,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-2170ff",
+   "person": "Yitzhak Shamir",
+   "location": "Israel",
+   "date": "1992 CE",
+   "answers": [
+    "Yitzhak Rabin",
+    "Rabin"
+   ],
+   "office": "Prime Minister of Israel",
+   "fame": 116,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-4ec09a",
+   "person": "Aleksander Kwaśniewski",
+   "location": "Poland",
+   "date": "2005 CE",
+   "answers": [
+    "Lech Kaczyński",
+    "Kaczyński"
+   ],
+   "office": "President of the Republic of Poland",
+   "fame": 116,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-db9e5b",
+   "person": "Nerva",
+   "location": "Ancient Rome",
+   "date": "98 CE",
+   "answers": [
+    "Trajan"
+   ],
+   "office": "Roman Emperor",
+   "fame": 116,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-53b74a",
+   "person": "Georges Pompidou",
+   "location": "France",
+   "date": "1974 CE",
+   "answers": [
+    "Valéry Giscard d'Estaing",
+    "Giscard",
+    "Giscard d'Estaing",
+    "Valéry d'Estaing",
+    "d'Estaing"
+   ],
+   "office": "President of France",
+   "fame": 116,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-e392a5",
+   "person": "Joachim Gauck",
+   "location": "Germany",
+   "date": "2017 CE",
+   "answers": [
+    "Frank-Walter Steinmeier",
+    "Steinmeier"
+   ],
+   "office": "President of Germany",
+   "fame": 115,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-1daea0",
+   "person": "Pius IX",
+   "location": "Vatican City",
+   "date": "1878 CE",
+   "answers": [
+    "Leo XIII"
+   ],
+   "office": "Pope",
+   "fame": 115,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-4894de",
+   "person": "Ahmet Necdet Sezer",
+   "location": "Turkey",
+   "date": "2007 CE",
+   "answers": [
+    "Abdullah Gül",
+    "Gül"
+   ],
+   "office": "President of Turkey",
+   "fame": 115,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-223356",
+   "person": "Kevin Rudd",
+   "location": "Australia",
+   "date": "2010 CE",
+   "answers": [
+    "Julia Gillard",
+    "Gillard"
+   ],
+   "office": "Prime Minister of Australia",
+   "fame": 115,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-b070ba",
+   "person": "José Luis Rodríguez Zapatero",
+   "location": "Spain",
+   "date": "2011 CE",
+   "answers": [
+    "Mariano Rajoy",
+    "Rajoy"
+   ],
+   "office": "Prime Minister of Spain",
+   "fame": 115,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-76883a",
+   "person": "Ma Ying-jeou",
+   "location": "Taiwan",
+   "date": "2016 CE",
+   "answers": [
+    "Tsai Ing-wen",
+    "Tsai"
+   ],
+   "office": "President of the Republic of China",
+   "fame": 115,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-dd9642",
+   "person": "Perdiccas III",
+   "location": "Macedon",
+   "date": "359 BCE",
+   "answers": [
+    "Philip II of Macedon",
+    "Philip II"
+   ],
+   "office": "King of Macedon",
+   "fame": 115,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-5e76f9",
+   "person": "Æthelred of Wessex",
+   "location": "Kingdom of Wessex",
+   "date": "871 CE",
+   "answers": [
+    "Alfred the Great",
+    "Alfred",
+    "Aelfred"
+   ],
+   "office": "King of Wessex",
+   "fame": 115,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-7af56d",
+   "person": "Pius X",
+   "location": "Vatican City",
+   "date": "1914 CE",
+   "answers": [
+    "Benedict XV"
+   ],
+   "office": "Pope",
+   "fame": 114,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-e65ed9",
+   "person": "Benigno Aquino III",
+   "location": "Philippines",
+   "date": "2016 CE",
+   "answers": [
+    "Rodrigo Duterte",
+    "Duterte"
+   ],
+   "office": "President of the Philippines",
+   "fame": 114,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-41711a",
+   "person": "Vitellius",
+   "location": "Ancient Rome",
+   "date": "69 CE",
+   "answers": [
+    "Vespasian"
+   ],
+   "office": "Roman Emperor",
+   "fame": 114,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-6ac466",
+   "person": "Akbar Hashemi Rafsanjani",
+   "location": "Iran",
+   "date": "1997 CE",
+   "answers": [
+    "Mohammad Khatami",
+    "Khatami"
+   ],
+   "office": "President of Iran",
+   "fame": 114,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-2b011d",
+   "person": "Henry II of England",
+   "location": "Kingdom of England",
+   "date": "1189 CE",
+   "answers": [
+    "Richard I of England",
+    "Richard I"
+   ],
+   "office": "King of England",
+   "fame": 113,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-b1f9c4",
+   "person": "Milton Obote",
+   "location": "Uganda",
+   "date": "1971 CE",
+   "answers": [
+    "Idi Amin",
+    "Amin"
+   ],
+   "office": "President of Uganda",
+   "fame": 113,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-eac84c",
+   "person": "Pelagius II",
+   "location": "Holy See",
+   "date": "590 CE",
+   "answers": [
+    "Gregory I"
+   ],
+   "office": "Pope",
+   "fame": 113,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-22cc01",
+   "person": "Jan Peter Balkenende",
+   "location": "Netherlands",
+   "date": "2010 CE",
+   "answers": [
+    "Mark Rutte",
+    "Rutte"
+   ],
+   "office": "Prime Minister of the Netherlands",
+   "fame": 113,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-e118a0",
+   "person": "Trajan",
+   "location": "Ancient Rome",
+   "date": "117 CE",
+   "answers": [
+    "Hadrian"
+   ],
+   "office": "Roman Emperor",
+   "fame": 113,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-8d060d",
+   "person": "Viktor Yanukovych",
+   "location": "Ukraine",
+   "date": "2005 CE",
+   "answers": [
+    "Yulia Tymoshenko",
+    "Tymoshenko"
+   ],
+   "office": "Prime Minister of Ukraine",
+   "fame": 113,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-964fac",
+   "person": "Carlo Azeglio Ciampi",
+   "location": "Italy",
+   "date": "2006 CE",
+   "answers": [
+    "Giorgio Napolitano",
+    "Napolitano"
+   ],
+   "office": "President of Italy",
+   "fame": 113,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-95e786",
+   "person": "Cambyses II",
+   "location": "Achaemenid Empire",
+   "date": "522 BCE",
+   "answers": [
+    "Darius I"
+   ],
+   "office": "King of Persia",
+   "fame": 113,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-311ac4",
+   "person": "Hussein I of Jordan",
+   "location": "Jordan",
+   "date": "1999 CE",
+   "answers": [
+    "Abdullah II of Jordan",
+    "Abdullah II"
+   ],
+   "office": "King of Jordan",
+   "fame": 112,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-c5905f",
+   "person": "James V of Scotland",
+   "location": "Kingdom of Scotland",
+   "date": "1542 CE",
+   "answers": [
+    "Mary, Queen of Scots",
+    "Mary Stuart"
+   ],
+   "office": "King of Scotland",
+   "fame": 112,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-afedcf",
+   "person": "Ferdinand Marcos",
+   "location": "Philippines",
+   "date": "1986 CE",
+   "answers": [
+    "Corazon Aquino",
+    "Aquino"
+   ],
+   "office": "President of the Philippines",
+   "fame": 112,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-a0749c",
+   "person": "James VI and I",
+   "location": "Kingdom of England",
+   "date": "1625 CE",
+   "answers": [
+    "Charles I of England",
+    "Charles I"
+   ],
+   "office": "King of England and Scotland",
+   "fame": 112,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-ed527b",
+   "person": "Fidel Castro",
+   "location": "Cuba",
+   "date": "2008 CE",
+   "answers": [
+    "Raúl Castro",
+    "Castro"
+   ],
+   "office": "President of Cuba",
+   "fame": 112,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-fe1a40",
+   "person": "H. H. Asquith",
+   "location": "United Kingdom",
+   "date": "1916 CE",
+   "answers": [
+    "David Lloyd George",
+    "Lloyd George"
+   ],
+   "office": "Prime Minister of the United Kingdom",
+   "fame": 111,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-059a44",
+   "person": "Paul Martin",
+   "location": "Canada",
+   "date": "2006 CE",
+   "answers": [
+    "Stephen Harper",
+    "Harper"
+   ],
+   "office": "Prime Minister of Canada",
+   "fame": 111,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-b2ea25",
+   "person": "Charles V, Holy Roman Emperor",
+   "location": "Spain",
+   "date": "1556 CE",
+   "answers": [
+    "Philip II of Spain",
+    "Philip II"
+   ],
+   "office": "King of Spain",
+   "fame": 111,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-da6b66",
+   "person": "Jarosław Kaczyński",
+   "location": "Poland",
+   "date": "2007 CE",
+   "answers": [
+    "Donald Tusk",
+    "Tusk"
+   ],
+   "office": "Prime Minister of Poland",
+   "fame": 111,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-8d65f4",
+   "person": "Walter Scheel",
+   "location": "Germany",
+   "date": "1974 CE",
+   "answers": [
+    "Helmut Schmidt",
+    "Schmidt"
+   ],
+   "office": "Chancellor of Germany",
+   "fame": 111,
+   "source": "wikidata"
+  },
+  {
+   "id": "s-bb8569",
+   "person": "Vespasian",
+   "location": "Roman Empire",
+   "date": "79 CE",
+   "answers": [
+    "Titus"
+   ],
+   "office": "Roman Emperor",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-2025f0",
+   "person": "Childeric I",
+   "location": "Frankish Kingdom",
+   "date": "481 CE",
+   "answers": [
+    "Clovis I",
+    "Clovis"
+   ],
+   "office": "King of the Franks",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-bcb21e",
+   "person": "Yaropolk I",
+   "location": "Kievan Rus'",
+   "date": "c. 980 CE",
+   "answers": [
+    "Vladimir the Great",
+    "Vladimir I",
+    "Volodymyr the Great",
+    "Vladimir",
+    "Volodymyr"
+   ],
+   "office": "Grand Prince of Kiev",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-4f39f6",
+   "person": "Richard I of England",
+   "location": "Kingdom of England",
+   "date": "1199 CE",
+   "answers": [
+    "John, King of England",
+    "King John",
+    "John Lackland",
+    "Lackland"
+   ],
+   "office": "King of England",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-600380",
+   "person": "Louis VIII of France",
+   "location": "Kingdom of France",
+   "date": "1226 CE",
+   "answers": [
+    "Louis IX of France",
+    "Louis IX"
+   ],
+   "office": "King of France",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-76f408",
+   "person": "Henry III of England",
+   "location": "Kingdom of England",
+   "date": "1272 CE",
+   "answers": [
+    "Edward I of England",
+    "Edward Longshanks",
+    "Edward I",
+    "Longshanks"
+   ],
+   "office": "King of England",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-504c86",
+   "person": "Edward II of England",
+   "location": "Kingdom of England",
+   "date": "1327 CE",
+   "answers": [
+    "Edward III of England",
+    "Edward III"
+   ],
+   "office": "King of England",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-2d9cec",
+   "person": "Henry IV of England",
+   "location": "Kingdom of England",
+   "date": "1413 CE",
+   "answers": [
+    "Henry V of England",
+    "Henry V"
+   ],
+   "office": "King of England",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-d6045f",
+   "person": "John II of Aragon",
+   "location": "Crown of Aragon",
+   "date": "1479 CE",
+   "answers": [
+    "Ferdinand II of Aragon",
+    "Ferdinand the Catholic",
+    "Ferdinand II"
+   ],
+   "office": "King of Aragon",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-1fbfe6",
+   "person": "Lady Jane Grey",
+   "location": "Kingdom of England",
+   "date": "1553 CE",
+   "answers": [
+    "Mary I of England",
+    "Mary I",
+    "Bloody Mary",
+    "Mary Tudor",
+    "Mary",
+    "Tudor"
+   ],
+   "office": "Queen of England",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-a5cc90",
+   "person": "Henry III of France",
+   "location": "Kingdom of France",
+   "date": "1589 CE",
+   "answers": [
+    "Henry IV of France",
+    "Henry of Navarre",
+    "Henry IV"
+   ],
+   "office": "King of France",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-1e6756",
+   "person": "Charles IX of Sweden",
+   "location": "Swedish Empire",
+   "date": "1611 CE",
+   "answers": [
+    "Gustavus Adolphus",
+    "Gustav II Adolf",
+    "Adolphus",
+    "Gustav Adolf",
+    "Adolf"
+   ],
+   "office": "King of Sweden",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-b22bf6",
+   "person": "James II of England",
+   "location": "Kingdom of England",
+   "date": "1689 CE",
+   "answers": [
+    "William III of England",
+    "William of Orange",
+    "Mary II of England",
+    "William III",
+    "Mary II"
+   ],
+   "office": "King of England",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-e87ce5",
+   "person": "Louis XIV of France",
+   "location": "Kingdom of France",
+   "date": "1715 CE",
+   "answers": [
+    "Louis XV of France",
+    "Louis XV"
+   ],
+   "office": "King of France",
+   "fame": 110,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-37262b",
+   "person": "Darius I",
+   "location": "Achaemenid Empire",
+   "date": "486 BCE",
+   "answers": [
+    "Xerxes I",
+    "Xerxes",
+    "Xerxes the Great"
+   ],
+   "office": "King of Persia",
+   "fame": 105,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-4e17bf",
+   "person": "Titus",
+   "location": "Roman Empire",
+   "date": "81 CE",
+   "answers": [
+    "Domitian"
+   ],
+   "office": "Roman Emperor",
+   "fame": 105,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-8b9944",
+   "person": "Septimius Severus",
+   "location": "Roman Empire",
+   "date": "211 CE",
+   "answers": [
+    "Caracalla",
+    "Geta"
+   ],
+   "office": "Roman Emperor",
+   "fame": 105,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-4f265b",
+   "person": "Edward V of England",
+   "location": "Kingdom of England",
+   "date": "1483 CE",
+   "answers": [
+    "Richard III of England",
+    "Richard III"
+   ],
+   "office": "King of England",
+   "fame": 105,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-d03552",
+   "person": "Shah Jahan",
+   "location": "Mughal Empire",
+   "date": "1658 CE",
+   "answers": [
+    "Aurangzeb",
+    "Alamgir"
+   ],
+   "office": "Mughal Emperor",
+   "fame": 105,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-29e1cf",
+   "person": "Didius Julianus",
+   "location": "Roman Empire",
+   "date": "193 CE",
+   "answers": [
+    "Septimius Severus",
+    "Severus"
+   ],
+   "office": "Roman Emperor",
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-de5658",
+   "person": "Louis V of France",
+   "location": "Kingdom of France",
+   "date": "987 CE",
+   "answers": [
+    "Hugh Capet",
+    "Capet"
+   ],
+   "office": "King of France",
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-b6d744",
+   "person": "Harthacnut",
+   "location": "Kingdom of England",
+   "date": "1042 CE",
+   "answers": [
+    "Edward the Confessor"
+   ],
+   "office": "King of England",
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-80cfa3",
+   "person": "Edward the Confessor",
+   "location": "Kingdom of England",
+   "date": "1066 CE",
+   "answers": [
+    "Harold Godwinson",
+    "Harold II",
+    "Godwinson"
+   ],
+   "office": "King of England",
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-b2fe79",
+   "person": "Stephen of England",
+   "location": "Kingdom of England",
+   "date": "1154 CE",
+   "answers": [
+    "Henry II of England",
+    "Henry II"
+   ],
+   "office": "King of England",
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-ad7e96",
+   "person": "Richard III of England",
+   "location": "Kingdom of England",
+   "date": "1485 CE",
+   "answers": [
+    "Henry VII of England",
+    "Henry Tudor",
+    "Henry VII",
+    "Tudor"
+   ],
+   "office": "King of England",
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-1a124a",
+   "person": "Frederick III, Holy Roman Emperor",
+   "location": "Holy Roman Empire",
+   "date": "1493 CE",
+   "answers": [
+    "Maximilian I, Holy Roman Emperor",
+    "Maximilian I"
+   ],
+   "office": "King of the Romans",
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-f9e755",
+   "person": "Henry VIII of England",
+   "location": "Kingdom of England",
+   "date": "1547 CE",
+   "answers": [
+    "Edward VI of England",
+    "Edward VI"
+   ],
+   "office": "King of England",
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-b9427c",
+   "person": "Jahangir",
+   "location": "Mughal Empire",
+   "date": "1628 CE",
+   "answers": [
+    "Shah Jahan"
+   ],
+   "office": "Mughal Emperor",
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-452458",
+   "person": "Gustavus Adolphus",
+   "location": "Swedish Empire",
+   "date": "1632 CE",
+   "answers": [
+    "Christina, Queen of Sweden",
+    "Queen Christina"
+   ],
+   "office": "Queen of Sweden",
+   "fame": 100,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-c7b51b",
+   "person": "Nabopolassar",
+   "location": "Neo-Babylonian Empire",
+   "date": "605 BCE",
+   "answers": [
+    "Nebuchadnezzar II",
+    "Nebuchadnezzar"
+   ],
+   "office": "King of Babylon",
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-fc7c7e",
+   "person": "Hadrian",
+   "location": "Roman Empire",
+   "date": "138 CE",
+   "answers": [
+    "Antoninus Pius",
+    "Pius"
+   ],
+   "office": "Roman Emperor",
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-4b903c",
+   "person": "Valens",
+   "location": "Eastern Roman Empire",
+   "date": "379 CE",
+   "answers": [
+    "Theodosius I",
+    "Theodosius the Great",
+    "Theodosius"
+   ],
+   "office": "Roman Emperor",
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-0c003f",
+   "person": "Louis VII of France",
+   "location": "Kingdom of France",
+   "date": "1180 CE",
+   "answers": [
+    "Philip II of France",
+    "Philip Augustus",
+    "Philip II",
+    "Augustus"
+   ],
+   "office": "King of France",
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-2000ed",
+   "person": "Edward III of England",
+   "location": "Kingdom of England",
+   "date": "1377 CE",
+   "answers": [
+    "Richard II of England",
+    "Richard II"
+   ],
+   "office": "King of England",
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-99eba3",
+   "person": "Henry IV of France",
+   "location": "Kingdom of France",
+   "date": "1610 CE",
+   "answers": [
+    "Louis XIII of France",
+    "Louis XIII"
+   ],
+   "office": "King of France",
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-93dc38",
+   "person": "Shunzhi Emperor",
+   "location": "Qing dynasty",
+   "date": "1661 CE",
+   "answers": [
+    "Kangxi Emperor"
+   ],
+   "office": "Emperor of China",
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-d713c7",
+   "person": "Charles II of England",
+   "location": "Kingdom of England",
+   "date": "1685 CE",
+   "answers": [
+    "James II of England",
+    "James II",
+    "James VII"
+   ],
+   "office": "King of England",
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-734f09",
+   "person": "Maria Theresa",
+   "location": "Habsburg monarchy",
+   "date": "1780 CE",
+   "answers": [
+    "Joseph II, Holy Roman Emperor",
+    "Joseph II"
+   ],
+   "office": "Archduke of Austria",
+   "fame": 95,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-a51545",
+   "person": "Domitian",
+   "location": "Roman Empire",
+   "date": "96 CE",
+   "answers": [
+    "Nerva"
+   ],
+   "office": "Roman Emperor",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-5f3317",
+   "person": "Constantius II",
+   "location": "Roman Empire",
+   "date": "361 CE",
+   "answers": [
+    "Julian",
+    "Julian the Apostate"
+   ],
+   "office": "Roman Emperor",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-dbff52",
+   "person": "Phocas",
+   "location": "Byzantine Empire",
+   "date": "610 CE",
+   "answers": [
+    "Heraclius"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-0f1781",
+   "person": "Umar ibn Al-Khattāb",
+   "location": "Rashidun Caliphate",
+   "date": "644 CE",
+   "answers": [
+    "Uthman ibn Affan",
+    "Uthman"
+   ],
+   "office": "Rashidun Caliph",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-c93af7",
+   "person": "Emperor Ruizong of Tang",
+   "location": "Tang dynasty",
+   "date": "690 CE",
+   "answers": [
+    "Wu Zetian",
+    "Empress Wu",
+    "Wu Zhao"
+   ],
+   "office": "Emperor of China",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-91212f",
+   "person": "John I Tzimiskes",
+   "location": "Byzantine Empire",
+   "date": "976 CE",
+   "answers": [
+    "Basil II",
+    "Basil the Bulgar Slayer"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-8b3fc6",
+   "person": "Henry III, Holy Roman Emperor",
+   "location": "Holy Roman Empire",
+   "date": "1056 CE",
+   "answers": [
+    "Henry IV, Holy Roman Emperor",
+    "Henry IV"
+   ],
+   "office": "Holy Roman Emperor",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-249be0",
+   "person": "William II of England",
+   "location": "Kingdom of England",
+   "date": "1100 CE",
+   "answers": [
+    "Henry I of England",
+    "Henry Beauclerc",
+    "Henry I",
+    "Beauclerc"
+   ],
+   "office": "King of England",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-452003",
+   "person": "Pope Celestine III",
+   "location": "Holy See",
+   "date": "1198 CE",
+   "answers": [
+    "Pope Innocent III"
+   ],
+   "office": "Pope",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-db8f1d",
+   "person": "Philip III of France",
+   "location": "Kingdom of France",
+   "date": "1285 CE",
+   "answers": [
+    "Philip IV of France",
+    "Philip the Fair",
+    "Philip IV"
+   ],
+   "office": "King of France",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-69a08e",
+   "person": "Edward I of England",
+   "location": "Kingdom of England",
+   "date": "1307 CE",
+   "answers": [
+    "Edward II of England",
+    "Edward II"
+   ],
+   "office": "King of England",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-48a6b8",
+   "person": "Henry V of England",
+   "location": "Kingdom of England",
+   "date": "1422 CE",
+   "answers": [
+    "Henry VI of England",
+    "Henry VI"
+   ],
+   "office": "King of England",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-4e205b",
+   "person": "Henry VI of England",
+   "location": "Kingdom of England",
+   "date": "1461 CE",
+   "answers": [
+    "Edward IV of England",
+    "Edward IV"
+   ],
+   "office": "King of England",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-5b8eb7",
+   "person": "Francis I of France",
+   "location": "Kingdom of France",
+   "date": "1547 CE",
+   "answers": [
+    "Henry II of France",
+    "Henry II"
+   ],
+   "office": "King of France",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-5b5880",
+   "person": "Edward VI of England",
+   "location": "Kingdom of England",
+   "date": "1553 CE",
+   "answers": [
+    "Lady Jane Grey",
+    "Grey"
+   ],
+   "office": "Queen of England",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-42a735",
+   "person": "Charles II of Spain",
+   "location": "Spanish Empire",
+   "date": "1700 CE",
+   "answers": [
+    "Philip V of Spain",
+    "Philip V"
+   ],
+   "office": "King of Spain",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-42eeb3",
+   "person": "Anne, Queen of Great Britain",
+   "location": "Kingdom of Great Britain",
+   "date": "1714 CE",
+   "answers": [
+    "George I of Great Britain",
+    "George I"
+   ],
+   "office": "King of Great Britain",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-b0c806",
+   "person": "Yongzheng Emperor",
+   "location": "Qing dynasty",
+   "date": "1735 CE",
+   "answers": [
+    "Qianlong Emperor"
+   ],
+   "office": "Emperor of China",
+   "fame": 90,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-54dfd0",
+   "person": "Emperor Jing of Han",
+   "location": "Han dynasty",
+   "date": "141 BCE",
+   "answers": [
+    "Emperor Wu of Han",
+    "Han Wudi",
+    "Wudi"
+   ],
+   "office": "Emperor of China",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-996583",
+   "person": "Alī ibn Abī Ṭālib",
+   "location": "Umayyad Caliphate",
+   "date": "661 CE",
+   "answers": [
+    "Muawiyah I",
+    "Muawiya",
+    "Hasan ibn Ali"
+   ],
+   "office": "Caliph",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-5bc8da",
+   "person": "Charlemagne",
+   "location": "Carolingian Empire",
+   "date": "814 CE",
+   "answers": [
+    "Louis the Pious",
+    "Louis I"
+   ],
+   "office": "Holy Roman Emperor",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-34c709",
+   "person": "Nikephoros III Botaneiates",
+   "location": "Byzantine Empire",
+   "date": "1081 CE",
+   "answers": [
+    "Alexios I Komnenos",
+    "Alexius I Comnenus",
+    "Alexios Komnenos",
+    "Komnenos",
+    "Alexius Comnenus",
+    "Comnenus"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-0e6c66",
+   "person": "John, King of England",
+   "location": "Kingdom of England",
+   "date": "1216 CE",
+   "answers": [
+    "Henry III of England",
+    "Henry III"
+   ],
+   "office": "King of England",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-6dc7e8",
+   "person": "Genghis Khan",
+   "location": "Mongol Empire",
+   "date": "1229 CE",
+   "answers": [
+    "Ögedei Khan",
+    "Ogedei"
+   ],
+   "office": "Khagan of the Mongol Empire",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-66ffde",
+   "person": "Toghon Temür",
+   "location": "Ming dynasty",
+   "date": "1368 CE",
+   "answers": [
+    "Hongwu Emperor",
+    "Zhu Yuanzhang"
+   ],
+   "office": "Emperor of China",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-d5dfe8",
+   "person": "Murad I",
+   "location": "Ottoman Empire",
+   "date": "1389 CE",
+   "answers": [
+    "Bayezid I",
+    "Bayezid the Thunderbolt",
+    "Bayezid"
+   ],
+   "office": "Ottoman Sultan",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-971474",
+   "person": "Richard II of England",
+   "location": "Kingdom of England",
+   "date": "1399 CE",
+   "answers": [
+    "Henry IV of England",
+    "Henry Bolingbroke",
+    "Henry IV",
+    "Bolingbroke"
+   ],
+   "office": "King of England",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-341d0e",
+   "person": "Jianwen Emperor",
+   "location": "Ming dynasty",
+   "date": "1402 CE",
+   "answers": [
+    "Yongle Emperor",
+    "Zhu Di"
+   ],
+   "office": "Emperor of China",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-5be7bc",
+   "person": "Charles VII of France",
+   "location": "Kingdom of France",
+   "date": "1461 CE",
+   "answers": [
+    "Louis XI of France",
+    "Louis the Prudent",
+    "Louis XI"
+   ],
+   "office": "King of France",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-84f970",
+   "person": "Babur",
+   "location": "Mughal Empire",
+   "date": "1530 CE",
+   "answers": [
+    "Humayun"
+   ],
+   "office": "Mughal Emperor",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-5923bd",
+   "person": "Akbar",
+   "location": "Mughal Empire",
+   "date": "1605 CE",
+   "answers": [
+    "Jahangir"
+   ],
+   "office": "Mughal Emperor",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-07d2ed",
+   "person": "Philip III of Spain",
+   "location": "Spanish Empire",
+   "date": "1621 CE",
+   "answers": [
+    "Philip IV of Spain",
+    "Philip IV"
+   ],
+   "office": "King of Spain",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-f7cf2e",
+   "person": "William III of England",
+   "location": "Kingdom of England",
+   "date": "1702 CE",
+   "answers": [
+    "Anne, Queen of Great Britain",
+    "Queen Anne"
+   ],
+   "office": "Queen of England",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-ea5a87",
+   "person": "George I of Great Britain",
+   "location": "Kingdom of Great Britain",
+   "date": "1727 CE",
+   "answers": [
+    "George II of Great Britain",
+    "George II"
+   ],
+   "office": "King of Great Britain",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-e1451c",
+   "person": "Ivan VI of Russia",
+   "location": "Russian Empire",
+   "date": "1741 CE",
+   "answers": [
+    "Elizabeth of Russia",
+    "Elizabeth Petrovna",
+    "Elizabeth",
+    "Petrovna"
+   ],
+   "office": "Empress of Russia",
+   "fame": 85,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-d75eb3",
+   "person": "Nero",
+   "location": "Roman Empire",
+   "date": "68 CE",
+   "answers": [
+    "Galba"
+   ],
+   "office": "Roman Emperor",
+   "fame": 80,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-7d59c5",
+   "person": "Quintillus",
+   "location": "Roman Empire",
+   "date": "270 CE",
+   "answers": [
+    "Aurelian"
+   ],
+   "office": "Roman Emperor",
+   "fame": 80,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-243edb",
+   "person": "Emperor Gaozu of Tang",
+   "location": "Tang dynasty",
+   "date": "626 CE",
+   "answers": [
+    "Emperor Taizong of Tang",
+    "Tang Taizong",
+    "Li Shimin",
+    "Emperor Taizong"
+   ],
+   "office": "Emperor of China",
+   "fame": 80,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-854bdf",
+   "person": "Childeric III",
+   "location": "Frankish Kingdom",
+   "date": "751 CE",
+   "answers": [
+    "Pepin the Short",
+    "Pepin III",
+    "Pippin the Short",
+    "Pepin",
+    "Pippin"
+   ],
+   "office": "King of the Franks",
+   "fame": 80,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-68bb5f",
+   "person": "Pope Alexander II",
+   "location": "Holy See",
+   "date": "1073 CE",
+   "answers": [
+    "Pope Gregory VII",
+    "Hildebrand"
+   ],
+   "office": "Pope",
+   "fame": 80,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-00bb58",
+   "person": "Charles VI of France",
+   "location": "Kingdom of France",
+   "date": "1422 CE",
+   "answers": [
+    "Charles VII of France",
+    "Charles the Victorious",
+    "Charles VII"
+   ],
+   "office": "King of France",
+   "fame": 80,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-a06486",
+   "person": "Philip IV of Spain",
+   "location": "Spanish Empire",
+   "date": "1665 CE",
+   "answers": [
+    "Charles II of Spain",
+    "Charles the Bewitched",
+    "Charles II"
+   ],
+   "office": "King of Spain",
+   "fame": 80,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-e9d3b5",
+   "person": "Charles IX of France",
+   "location": "Kingdom of France",
+   "date": "1574 CE",
+   "answers": [
+    "Henry III of France",
+    "Henry III"
+   ],
+   "office": "King of France",
+   "fame": 77,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-a807d0",
+   "person": "Esarhaddon",
+   "location": "Neo-Assyrian Empire",
+   "date": "669 BCE",
+   "answers": [
+    "Ashurbanipal"
+   ],
+   "office": "King of Assyria",
+   "fame": 75,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-4f390d",
+   "person": "Cyrus the Great",
+   "location": "Achaemenid Empire",
+   "date": "530 BCE",
+   "answers": [
+    "Cambyses II",
+    "Cambyses"
+   ],
+   "office": "King of Persia",
+   "fame": 75,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-524148",
+   "person": "Galba",
+   "location": "Roman Empire",
+   "date": "69 CE",
+   "answers": [
+    "Otho"
+   ],
+   "office": "Roman Emperor",
+   "fame": 75,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-03bfc2",
+   "person": "Otho",
+   "location": "Roman Empire",
+   "date": "69 CE",
+   "answers": [
+    "Vitellius"
+   ],
+   "office": "Roman Emperor",
+   "fame": 75,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-3d67e8",
+   "person": "Kavad I",
+   "location": "Sasanian Empire",
+   "date": "531 CE",
+   "answers": [
+    "Khosrow I",
+    "Khosrau I",
+    "Anushirvan"
+   ],
+   "office": "King of Kings of Persia",
+   "fame": 75,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-ff4174",
+   "person": "As-Saffah",
+   "location": "Abbasid Caliphate",
+   "date": "754 CE",
+   "answers": [
+    "Al-Mansur"
+   ],
+   "office": "Caliph",
+   "fame": 75,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-460243",
+   "person": "William the Conqueror",
+   "location": "Kingdom of England",
+   "date": "1087 CE",
+   "answers": [
+    "William II of England",
+    "William Rufus",
+    "William II",
+    "Rufus"
+   ],
+   "office": "King of England",
+   "fame": 75,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-62e0c9",
+   "person": "Henry I of England",
+   "location": "Kingdom of England",
+   "date": "1135 CE",
+   "answers": [
+    "Stephen of England",
+    "King Stephen",
+    "Stephen of Blois"
+   ],
+   "office": "King of England",
+   "fame": 75,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-d45d42",
+   "person": "Mehmed II",
+   "location": "Ottoman Empire",
+   "date": "1481 CE",
+   "answers": [
+    "Bayezid II"
+   ],
+   "office": "Ottoman Sultan",
+   "fame": 75,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-74152d",
+   "person": "Peter the Great",
+   "location": "Russian Empire",
+   "date": "1725 CE",
+   "answers": [
+    "Catherine I of Russia",
+    "Catherine I"
+   ],
+   "office": "Empress of Russia",
+   "fame": 75,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-9f7520",
+   "person": "Ptolemy I Soter",
+   "location": "Ptolemaic Kingdom",
+   "date": "283 BCE",
+   "answers": [
+    "Ptolemy II Philadelphus",
+    "Ptolemy II",
+    "Ptolemy Philadelphus",
+    "Philadelphus"
+   ],
+   "office": "Pharaoh of Egypt",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-cb9693",
+   "person": "Commodus",
+   "location": "Roman Empire",
+   "date": "192 CE",
+   "answers": [
+    "Pertinax"
+   ],
+   "office": "Roman Emperor",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-ad8baa",
+   "person": "Elagabalus",
+   "location": "Roman Empire",
+   "date": "222 CE",
+   "answers": [
+    "Severus Alexander",
+    "Alexander Severus",
+    "Alexander",
+    "Severus"
+   ],
+   "office": "Roman Emperor",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-1eb860",
+   "person": "Artabanus IV of Parthia",
+   "location": "Sasanian Empire",
+   "date": "224 CE",
+   "answers": [
+    "Ardashir I",
+    "Ardashir"
+   ],
+   "office": "King of Kings of Persia",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-81551a",
+   "person": "Arcadius",
+   "location": "Eastern Roman Empire",
+   "date": "408 CE",
+   "answers": [
+    "Theodosius II"
+   ],
+   "office": "Roman Emperor",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-b7b6d6",
+   "person": "Constantine VI",
+   "location": "Byzantine Empire",
+   "date": "797 CE",
+   "answers": [
+    "Irene of Athens",
+    "Empress Irene"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-772d41",
+   "person": "Conrad I of Germany",
+   "location": "East Francia",
+   "date": "919 CE",
+   "answers": [
+    "Henry the Fowler",
+    "Henry I of Germany",
+    "Henry I"
+   ],
+   "office": "King of East Francia",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-0196af",
+   "person": "Edward the Elder",
+   "location": "Kingdom of England",
+   "date": "924 CE",
+   "answers": [
+    "Æthelstan",
+    "Athelstan"
+   ],
+   "office": "King of the English",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-4dec98",
+   "person": "Emperor Gong of Later Zhou",
+   "location": "Song dynasty",
+   "date": "960 CE",
+   "answers": [
+    "Emperor Taizu of Song",
+    "Zhao Kuangyin",
+    "Song Taizu",
+    "Emperor Taizu"
+   ],
+   "office": "Emperor of China",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-d2538e",
+   "person": "Otto the Great",
+   "location": "Holy Roman Empire",
+   "date": "973 CE",
+   "answers": [
+    "Otto II",
+    "Otto II, Holy Roman Emperor"
+   ],
+   "office": "Holy Roman Emperor",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-9cbc6d",
+   "person": "Otto II",
+   "location": "Holy Roman Empire",
+   "date": "983 CE",
+   "answers": [
+    "Otto III",
+    "Otto III, Holy Roman Emperor"
+   ],
+   "office": "Holy Roman Emperor",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-7b40a5",
+   "person": "Louis VI of France",
+   "location": "Kingdom of France",
+   "date": "1137 CE",
+   "answers": [
+    "Louis VII of France",
+    "Louis VII"
+   ],
+   "office": "King of France",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-d3f846",
+   "person": "John II of France",
+   "location": "Kingdom of France",
+   "date": "1364 CE",
+   "answers": [
+    "Charles V of France",
+    "Charles the Wise",
+    "Charles V"
+   ],
+   "office": "King of France",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-e5e341",
+   "person": "Casimir III the Great",
+   "location": "Kingdom of Poland",
+   "date": "1370 CE",
+   "answers": [
+    "Louis I of Hungary",
+    "Louis the Great",
+    "Louis I"
+   ],
+   "office": "King of Poland",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-c75ab1",
+   "person": "Charles V of France",
+   "location": "Kingdom of France",
+   "date": "1380 CE",
+   "answers": [
+    "Charles VI of France",
+    "Charles the Mad",
+    "Charles VI"
+   ],
+   "office": "King of France",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-1b7920",
+   "person": "Louis XI of France",
+   "location": "Kingdom of France",
+   "date": "1483 CE",
+   "answers": [
+    "Charles VIII of France",
+    "Charles the Affable",
+    "Charles VIII"
+   ],
+   "office": "King of France",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-2b404d",
+   "person": "Charles VIII of France",
+   "location": "Kingdom of France",
+   "date": "1498 CE",
+   "answers": [
+    "Louis XII of France",
+    "Louis XII"
+   ],
+   "office": "King of France",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-abda42",
+   "person": "Henry II of France",
+   "location": "Kingdom of France",
+   "date": "1559 CE",
+   "answers": [
+    "Francis II of France",
+    "Francis II"
+   ],
+   "office": "King of France",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-d69cfb",
+   "person": "Suleiman the Magnificent",
+   "location": "Ottoman Empire",
+   "date": "1566 CE",
+   "answers": [
+    "Selim II",
+    "Selim the Sot",
+    "Selim"
+   ],
+   "office": "Ottoman Sultan",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-b650f3",
+   "person": "Kangxi Emperor",
+   "location": "Qing dynasty",
+   "date": "1722 CE",
+   "answers": [
+    "Yongzheng Emperor"
+   ],
+   "office": "Emperor of China",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-cd9fda",
+   "person": "Elizabeth of Russia",
+   "location": "Russian Empire",
+   "date": "1762 CE",
+   "answers": [
+    "Peter III of Russia",
+    "Peter III"
+   ],
+   "office": "Emperor of Russia",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-eee29c",
+   "person": "Catherine the Great",
+   "location": "Russian Empire",
+   "date": "1796 CE",
+   "answers": [
+    "Paul I of Russia",
+    "Paul I"
+   ],
+   "office": "Emperor of Russia",
+   "fame": 70,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-0ca913",
+   "person": "Muawiyah I",
+   "location": "Umayyad Caliphate",
+   "date": "680 CE",
+   "answers": [
+    "Yazid I",
+    "Yazid"
+   ],
+   "office": "Caliph",
+   "fame": 65,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-e8242f",
+   "person": "Charles IV of France",
+   "location": "Kingdom of France",
+   "date": "1328 CE",
+   "answers": [
+    "Philip VI of France",
+    "Philip VI"
+   ],
+   "office": "King of France",
+   "fame": 65,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-436c20",
+   "person": "Xerxes I",
+   "location": "Achaemenid Empire",
+   "date": "465 BCE",
+   "answers": [
+    "Artaxerxes I",
+    "Artaxerxes"
+   ],
+   "office": "King of Persia",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-712055",
+   "person": "Pertinax",
+   "location": "Roman Empire",
+   "date": "193 CE",
+   "answers": [
+    "Didius Julianus",
+    "Julianus"
+   ],
+   "office": "Roman Emperor",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-b5ac11",
+   "person": "Caracalla",
+   "location": "Roman Empire",
+   "date": "217 CE",
+   "answers": [
+    "Macrinus"
+   ],
+   "office": "Roman Emperor",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-7ed886",
+   "person": "Constantine the Great",
+   "location": "Roman Empire",
+   "date": "337 CE",
+   "answers": [
+    "Constantius II",
+    "Constantine II",
+    "Constans"
+   ],
+   "office": "Roman Emperor",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-6f3693",
+   "person": "Jovian",
+   "location": "Roman Empire",
+   "date": "364 CE",
+   "answers": [
+    "Valentinian I",
+    "Valentinian the Great",
+    "Valentinian"
+   ],
+   "office": "Roman Emperor",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-5b79ea",
+   "person": "Theodosius I",
+   "location": "Roman Empire",
+   "date": "395 CE",
+   "answers": [
+    "Arcadius",
+    "Honorius"
+   ],
+   "office": "Roman Emperor",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-b682e8",
+   "person": "Anastasius I",
+   "location": "Byzantine Empire",
+   "date": "518 CE",
+   "answers": [
+    "Justin I"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-49b124",
+   "person": "Tiberius II Constantine",
+   "location": "Byzantine Empire",
+   "date": "582 CE",
+   "answers": [
+    "Maurice",
+    "Maurice Tiberius",
+    "Tiberius"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-db6a09",
+   "person": "Marwan I",
+   "location": "Umayyad Caliphate",
+   "date": "685 CE",
+   "answers": [
+    "Abd al-Malik ibn Marwan",
+    "Abd al-Malik",
+    "Malik"
+   ],
+   "office": "Caliph",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-45a2dc",
+   "person": "Emperor Ruizong of Tang",
+   "location": "Tang dynasty",
+   "date": "712 CE",
+   "answers": [
+    "Emperor Xuanzong of Tang",
+    "Tang Xuanzong",
+    "Li Longji",
+    "Emperor Xuanzong"
+   ],
+   "office": "Emperor of China",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-5aa496",
+   "person": "Michael III",
+   "location": "Byzantine Empire",
+   "date": "867 CE",
+   "answers": [
+    "Basil I",
+    "Basil the Macedonian"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-ccd68f",
+   "person": "Robert II of France",
+   "location": "Kingdom of France",
+   "date": "1031 CE",
+   "answers": [
+    "Henry I of France",
+    "Henry I"
+   ],
+   "office": "King of France",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-eb45d7",
+   "person": "John II Komnenos",
+   "location": "Byzantine Empire",
+   "date": "1143 CE",
+   "answers": [
+    "Manuel I Komnenos",
+    "Manuel Komnenos",
+    "Komnenos"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-e084e2",
+   "person": "Frederick Barbarossa",
+   "location": "Holy Roman Empire",
+   "date": "1190 CE",
+   "answers": [
+    "Henry VI, Holy Roman Emperor",
+    "Henry VI"
+   ],
+   "office": "Holy Roman Emperor",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-7cd7b1",
+   "person": "Philip II of France",
+   "location": "Kingdom of France",
+   "date": "1223 CE",
+   "answers": [
+    "Louis VIII of France",
+    "Louis the Lion",
+    "Louis VIII"
+   ],
+   "office": "King of France",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-0c2b91",
+   "person": "Edward IV of England",
+   "location": "Kingdom of England",
+   "date": "1483 CE",
+   "answers": [
+    "Edward V of England",
+    "Edward V"
+   ],
+   "office": "King of England",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-da81d1",
+   "person": "Michael of Russia",
+   "location": "Tsardom of Russia",
+   "date": "1645 CE",
+   "answers": [
+    "Alexis of Russia",
+    "Alexei Mikhailovich",
+    "Alexis I",
+    "Alexis",
+    "Mikhailovich"
+   ],
+   "office": "Tsar of Russia",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-7f6edb",
+   "person": "Oliver Cromwell",
+   "location": "Commonwealth of England",
+   "date": "1658 CE",
+   "answers": [
+    "Richard Cromwell",
+    "Cromwell"
+   ],
+   "office": "Lord Protector",
+   "fame": 60,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-f14a55",
+   "person": "Sennacherib",
+   "location": "Neo-Assyrian Empire",
+   "date": "681 BCE",
+   "answers": [
+    "Esarhaddon"
+   ],
+   "office": "King of Assyria",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-4c1916",
+   "person": "Vima Kadphises",
+   "location": "Kushan Empire",
+   "date": "c. 127 CE",
+   "answers": [
+    "Kanishka",
+    "Kanishka the Great"
+   ],
+   "office": "Kushan Emperor",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-157112",
+   "person": "Julian",
+   "location": "Roman Empire",
+   "date": "363 CE",
+   "answers": [
+    "Jovian"
+   ],
+   "office": "Roman Emperor",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-f91fb8",
+   "person": "Theodosius II",
+   "location": "Eastern Roman Empire",
+   "date": "450 CE",
+   "answers": [
+    "Marcian"
+   ],
+   "office": "Roman Emperor",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-bde201",
+   "person": "Marcian",
+   "location": "Eastern Roman Empire",
+   "date": "457 CE",
+   "answers": [
+    "Leo I",
+    "Leo the Thracian"
+   ],
+   "office": "Roman Emperor",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-31bea8",
+   "person": "Leo II",
+   "location": "Eastern Roman Empire",
+   "date": "474 CE",
+   "answers": [
+    "Zeno"
+   ],
+   "office": "Roman Emperor",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-412722",
+   "person": "Zeno",
+   "location": "Eastern Roman Empire",
+   "date": "491 CE",
+   "answers": [
+    "Anastasius I",
+    "Anastasius I Dicorus",
+    "Anastasius Dicorus",
+    "Dicorus"
+   ],
+   "office": "Roman Emperor",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-57af14",
+   "person": "Theodosius III",
+   "location": "Byzantine Empire",
+   "date": "717 CE",
+   "answers": [
+    "Leo III the Isaurian",
+    "Leo III"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-cd3e05",
+   "person": "Louis the Pious",
+   "location": "Carolingian Empire",
+   "date": "840 CE",
+   "answers": [
+    "Lothair I",
+    "Lothar I"
+   ],
+   "office": "Holy Roman Emperor",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-d78013",
+   "person": "Basil I",
+   "location": "Byzantine Empire",
+   "date": "886 CE",
+   "answers": [
+    "Leo VI the Wise",
+    "Leo VI"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-0e4db2",
+   "person": "Nikephoros II Phokas",
+   "location": "Byzantine Empire",
+   "date": "969 CE",
+   "answers": [
+    "John I Tzimiskes",
+    "John Tzimiskes",
+    "Tzimiskes"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-55d4a9",
+   "person": "Turan-Shah",
+   "location": "Mamluk Sultanate",
+   "date": "1250 CE",
+   "answers": [
+    "Shajar al-Durr"
+   ],
+   "office": "Sultan of Egypt",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-1ae0b1",
+   "person": "Louis IX of France",
+   "location": "Kingdom of France",
+   "date": "1270 CE",
+   "answers": [
+    "Philip III of France",
+    "Philip the Bold",
+    "Philip III"
+   ],
+   "office": "King of France",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-172d3d",
+   "person": "Philip IV of France",
+   "location": "Kingdom of France",
+   "date": "1314 CE",
+   "answers": [
+    "Louis X of France",
+    "Louis X"
+   ],
+   "office": "King of France",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-fd9f71",
+   "person": "Charles IV, Holy Roman Emperor",
+   "location": "Holy Roman Empire",
+   "date": "1378 CE",
+   "answers": [
+    "Wenceslaus IV of Bohemia",
+    "Wenceslaus IV"
+   ],
+   "office": "King of the Romans",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-0940ab",
+   "person": "Frederick the Great",
+   "location": "Kingdom of Prussia",
+   "date": "1786 CE",
+   "answers": [
+    "Frederick William II of Prussia",
+    "Frederick William II"
+   ],
+   "office": "King of Prussia",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-e68701",
+   "person": "Abdul Hamid I",
+   "location": "Ottoman Empire",
+   "date": "1789 CE",
+   "answers": [
+    "Selim III"
+   ],
+   "office": "Ottoman Sultan",
+   "fame": 55,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-e7edda",
+   "person": "Qin Shi Huang",
+   "location": "Qin dynasty",
+   "date": "210 BCE",
+   "answers": [
+    "Qin Er Shi",
+    "Huhai"
+   ],
+   "office": "Emperor of China",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-e50655",
+   "person": "Philip V of Macedon",
+   "location": "Macedon",
+   "date": "179 BCE",
+   "answers": [
+    "Perseus of Macedon",
+    "Perseus"
+   ],
+   "office": "King of Macedon",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-fb2c73",
+   "person": "Emperor Xian of Han",
+   "location": "Han dynasty",
+   "date": "220 CE",
+   "answers": [
+    "Cao Pi",
+    "Emperor Wen of Wei",
+    "Emperor Wen"
+   ],
+   "office": "Emperor of China",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-9d737b",
+   "person": "Justinian I",
+   "location": "Byzantine Empire",
+   "date": "565 CE",
+   "answers": [
+    "Justin II"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-c02098",
+   "person": "Emperor Taizong of Tang",
+   "location": "Tang dynasty",
+   "date": "649 CE",
+   "answers": [
+    "Emperor Gaozong of Tang",
+    "Tang Gaozong",
+    "Li Zhi",
+    "Emperor Gaozong"
+   ],
+   "office": "Emperor of China",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-e4251c",
+   "person": "Abd al-Malik ibn Marwan",
+   "location": "Umayyad Caliphate",
+   "date": "705 CE",
+   "answers": [
+    "Al-Walid I",
+    "Walid I"
+   ],
+   "office": "Caliph",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-5bcd20",
+   "person": "Pope Benedict III",
+   "location": "Holy See",
+   "date": "858 CE",
+   "answers": [
+    "Pope Nicholas I",
+    "Nicholas the Great",
+    "Nicholas"
+   ],
+   "office": "Pope",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-e6c2bf",
+   "person": "Alfred the Great",
+   "location": "Kingdom of Wessex",
+   "date": "899 CE",
+   "answers": [
+    "Edward the Elder"
+   ],
+   "office": "King of the Anglo-Saxons",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-3c531d",
+   "person": "Alexios I Komnenos",
+   "location": "Byzantine Empire",
+   "date": "1118 CE",
+   "answers": [
+    "John II Komnenos",
+    "John Komnenos",
+    "Komnenos"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-53a8b9",
+   "person": "Michael VIII Palaiologos",
+   "location": "Byzantine Empire",
+   "date": "1282 CE",
+   "answers": [
+    "Andronikos II Palaiologos",
+    "Andronikos Palaiologos",
+    "Palaiologos"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-2645ad",
+   "person": "Robert the Bruce",
+   "location": "Kingdom of Scotland",
+   "date": "1329 CE",
+   "answers": [
+    "David II of Scotland",
+    "David II"
+   ],
+   "office": "King of Scotland",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-fc4182",
+   "person": "Ivan the Terrible",
+   "location": "Tsardom of Russia",
+   "date": "1584 CE",
+   "answers": [
+    "Feodor I of Russia",
+    "Feodor I",
+    "Fyodor I"
+   ],
+   "office": "Tsar of Russia",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-187c23",
+   "person": "Tokugawa Ieyasu",
+   "location": "Tokugawa shogunate",
+   "date": "1605 CE",
+   "answers": [
+    "Tokugawa Hidetada",
+    "Hidetada"
+   ],
+   "office": "Shōgun",
+   "fame": 50,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-6669ee",
+   "person": "Alexander the Great",
+   "location": "Macedon",
+   "date": "323 BCE",
+   "answers": [
+    "Philip III Arrhidaeus",
+    "Philip Arrhidaeus",
+    "Alexander IV of Macedon",
+    "Arrhidaeus",
+    "Alexander IV"
+   ],
+   "office": "King of Macedon",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-5013db",
+   "person": "Chandragupta Maurya",
+   "location": "Maurya Empire",
+   "date": "c. 297 BCE",
+   "answers": [
+    "Bindusara"
+   ],
+   "office": "Maurya Emperor",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-bf950c",
+   "person": "Emperor Wen of Han",
+   "location": "Han dynasty",
+   "date": "157 BCE",
+   "answers": [
+    "Emperor Jing of Han",
+    "Han Jingdi",
+    "Jingdi",
+    "Emperor Jing"
+   ],
+   "office": "Emperor of China",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-dec19d",
+   "person": "Irene of Athens",
+   "location": "Byzantine Empire",
+   "date": "802 CE",
+   "answers": [
+    "Nikephoros I"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-dca9c0",
+   "person": "Harun al-Rashid",
+   "location": "Abbasid Caliphate",
+   "date": "809 CE",
+   "answers": [
+    "Al-Amin"
+   ],
+   "office": "Caliph",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-7f1c73",
+   "person": "Basil II",
+   "location": "Byzantine Empire",
+   "date": "1025 CE",
+   "answers": [
+    "Constantine VIII"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-2adfa5",
+   "person": "Emperor Qinzong of Song",
+   "location": "Song dynasty",
+   "date": "1127 CE",
+   "answers": [
+    "Emperor Gaozong of Song",
+    "Song Gaozong",
+    "Zhao Gou",
+    "Emperor Gaozong"
+   ],
+   "office": "Emperor of China",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-bf49d8",
+   "person": "Frederick II, Holy Roman Emperor",
+   "location": "Holy Roman Empire",
+   "date": "1250 CE",
+   "answers": [
+    "Conrad IV of Germany",
+    "Conrad IV"
+   ],
+   "office": "King of the Romans",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-ac75c8",
+   "person": "Hongwu Emperor",
+   "location": "Ming dynasty",
+   "date": "1398 CE",
+   "answers": [
+    "Jianwen Emperor",
+    "Zhu Yunwen"
+   ],
+   "office": "Emperor of China",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-d3de39",
+   "person": "Aurangzeb",
+   "location": "Mughal Empire",
+   "date": "1707 CE",
+   "answers": [
+    "Bahadur Shah I"
+   ],
+   "office": "Mughal Emperor",
+   "fame": 45,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-3acf08",
+   "person": "Peisistratos",
+   "location": "Athens",
+   "date": "527 BCE",
+   "answers": [
+    "Hippias",
+    "Hippias of Athens"
+   ],
+   "office": "Tyrant of Athens",
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-3ca028",
+   "person": "Emperor Wu of Han",
+   "location": "Han dynasty",
+   "date": "87 BCE",
+   "answers": [
+    "Emperor Zhao of Han",
+    "Han Zhaodi",
+    "Zhaodi",
+    "Emperor Zhao"
+   ],
+   "office": "Emperor of China",
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-3520ad",
+   "person": "Mithridates VI",
+   "location": "Kingdom of Pontus",
+   "date": "63 BCE",
+   "answers": [
+    "Pharnaces II",
+    "Pharnaces II of Pontus"
+   ],
+   "office": "King of Pontus",
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-9fa355",
+   "person": "Orodes II",
+   "location": "Parthian Empire",
+   "date": "c. 37 BCE",
+   "answers": [
+    "Phraates IV"
+   ],
+   "office": "King of Kings of Parthia",
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-57238e",
+   "person": "Herod the Great",
+   "location": "Herodian Kingdom of Judea",
+   "date": "4 BCE",
+   "answers": [
+    "Herod Archelaus",
+    "Archelaus"
+   ],
+   "office": "Ruler of Judea",
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-db33c6",
+   "person": "Emperor Guangwu of Han",
+   "location": "Han dynasty",
+   "date": "57 CE",
+   "answers": [
+    "Emperor Ming of Han",
+    "Han Mingdi",
+    "Mingdi",
+    "Emperor Ming"
+   ],
+   "office": "Emperor of China",
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-c62905",
+   "person": "Constantine V",
+   "location": "Byzantine Empire",
+   "date": "775 CE",
+   "answers": [
+    "Leo IV the Khazar",
+    "Leo IV"
+   ],
+   "office": "Byzantine Emperor",
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-30f9e8",
+   "person": "Louis the Child",
+   "location": "East Francia",
+   "date": "911 CE",
+   "answers": [
+    "Conrad I of Germany",
+    "Conrad I"
+   ],
+   "office": "King of East Francia",
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-da0348",
+   "person": "Kublai Khan",
+   "location": "Yuan dynasty",
+   "date": "1294 CE",
+   "answers": [
+    "Temür Khan",
+    "Emperor Chengzong of Yuan",
+    "Emperor Chengzong"
+   ],
+   "office": "Emperor of China",
+   "fame": 40,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-e1ba73",
+   "person": "Antiochus III the Great",
+   "location": "Seleucid Empire",
+   "date": "187 BCE",
+   "answers": [
+    "Seleucus IV Philopator",
+    "Seleucus IV",
+    "Seleucus Philopator",
+    "Philopator"
+   ],
+   "office": "Seleucid King",
+   "fame": 35,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-0bb4bc",
+   "person": "Emperor Yuan of Han",
+   "location": "Han dynasty",
+   "date": "33 BCE",
+   "answers": [
+    "Emperor Cheng of Han",
+    "Han Chengdi",
+    "Chengdi",
+    "Emperor Cheng"
+   ],
+   "office": "Emperor of China",
+   "fame": 35,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-a13a0a",
+   "person": "Theodoric the Great",
+   "location": "Ostrogothic Kingdom",
+   "date": "526 CE",
+   "answers": [
+    "Athalaric"
+   ],
+   "office": "King of the Ostrogoths",
+   "fame": 35,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-506403",
+   "person": "Masinissa",
+   "location": "Numidia",
+   "date": "148 BCE",
+   "answers": [
+    "Micipsa"
+   ],
+   "office": "King of Numidia",
+   "fame": 30,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-0d7d22",
+   "person": "Tigranes the Great",
+   "location": "Kingdom of Armenia",
+   "date": "c. 55 BCE",
+   "answers": [
+    "Artavasdes II",
+    "Artavasdes II of Armenia"
+   ],
+   "office": "King of Armenia",
+   "fame": 30,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-79138a",
+   "person": "Attila",
+   "location": "Hunnic Empire",
+   "date": "453 CE",
+   "answers": [
+    "Ellac"
+   ],
+   "office": "King of the Huns",
+   "fame": 30,
+   "fameEstimated": true,
+   "source": "hand"
+  },
+  {
+   "id": "s-4f2c97",
+   "person": "Leonidas I",
+   "location": "Sparta",
+   "date": "480 BCE",
+   "answers": [
+    "Pleistarchus"
+   ],
+   "office": "King of Sparta",
+   "fame": 25,
+   "fameEstimated": true,
+   "source": "hand"
+  }
+ ]
+}

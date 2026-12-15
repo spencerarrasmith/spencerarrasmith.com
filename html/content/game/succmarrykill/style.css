@@ -119,7 +119,6 @@ body {
 /* Status floats top-right so the name starts at the top of the card and wraps around it */
 .card[data-cat] .card-head { float: right; margin: 0 0 0.25rem 0.75rem; }
 .q-status:empty { display: none; }
-.q-right { margin-left: auto; }
 .card[data-cat] .q-person { color: var(--text); margin-top: 0; }
 .card[data-cat] .q-form { clear: both; }
 
@@ -131,15 +130,13 @@ body {
 .card.correct { background: rgba(106,211,96,0.08); }
 .card.missed  { background: rgba(211,96,96,0.08); }
 .card.close   { background: rgba(224,184,79,0.10); }
-.q-close {
-  padding: 2px 8px; cursor: pointer; white-space: nowrap;
-  font: inherit; font-size: 0.75rem; color: var(--marry);
-  background: transparent; border: 1px solid var(--marry); border-radius: 999px;
+/* After a miss the Guess button becomes "Close / enough?" (honor system) */
+.q-submit.q-closeable {
+  min-width: 5.5rem; padding: 0.2rem 0.75rem;
+  background: #050505; color: var(--marry);
+  font-size: 0.8rem; line-height: 1.15; white-space: pre-line;
 }
-.q-right { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
-.card-head:has(.q-right) { align-items: flex-start; }
-.q-close:hover { background: rgba(224,184,79,0.12); }
-.q-close[hidden] { display: none; }
+.q-submit.q-closeable:hover:not(:disabled) { background: #1a1608; }
 .card.shake { animation: shake 0.3s; }
 @keyframes shake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
 
@@ -153,3 +150,17 @@ body {
 .results-grid { font-size: 1.6rem; letter-spacing: 0.2rem; margin: 0.5rem 0 1rem; }
 
 @media (prefers-reduced-motion: reduce) { .card.shake { animation: none; } }
+
+/* ── Daily / Practice ────────────────────────────────── */
+.mode-tabs { display: inline-flex; margin-bottom: 0.75rem; border-radius: 2px; background: var(--bg-card); }
+.mode-tab {
+  padding: 0.4rem 1rem; font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.08em;
+  text-transform: uppercase; text-decoration: none; color: var(--text-dim);
+  border-bottom: 2px solid transparent;
+}
+.mode-tab:hover { color: var(--text); }
+.mode-tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+body[data-mode="practice"] .daily-only,
+body:not([data-mode="practice"]) .practice-only { display: none; }
+.new-set { margin-top: 2rem; text-align: center; }
+.stats-note { font-size: 0.8rem; color: var(--text-dim); margin-bottom: 0.75rem; }

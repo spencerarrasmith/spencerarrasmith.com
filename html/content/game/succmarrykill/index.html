@@ -18,6 +18,10 @@
 
   <main class="container">
     <section class="intro">
+      <nav class="mode-tabs" aria-label="Game mode">
+        <a class="mode-tab" data-mode="daily" href="?">Daily</a>
+        <a class="mode-tab" data-mode="practice" href="?mode=practice">Practice</a>
+      </nav>
       <p class="puzzle-meta">
         <span id="puzzle-number">Puzzle #—</span> · <span id="puzzle-date"></span>
       </p>
@@ -33,7 +37,8 @@
       <button class="q-submit" id="share-btn" type="button">Copy result</button>
     </section>
 
-    <p class="countdown">Next puzzle in <span id="countdown">--:--:--</span></p>
+    <p class="countdown daily-only">Next puzzle in <span id="countdown">--:--:--</span> · midnight MST</p>
+    <p class="practice-only new-set"><button class="q-submit" id="new-set-btn" type="button">New set</button></p>
   </main>
 
   <!-- Question card template: cloned 6× by app.js -->
@@ -41,10 +46,7 @@
     <li class="card">
       <div class="card-head">
         <span class="q-cat"></span>
-        <div class="q-right">
-          <span class="q-status"></span>
-          <button class="q-close" type="button" hidden>🌀 Close enough</button>
-        </div>
+        <span class="q-status"></span>
       </div>
       <p class="q-person">Coming soon</p>
       <p class="q-meta"></p>
@@ -60,17 +62,19 @@
     <h2>How to play</h2>
     <p>Each card shows a historical figure, a place and a year, tagged <b class="c-succeed">Succ</b>, <b class="c-marry">Marry</b> or <b class="c-kill">Kill</b>.</p>
     <p>Name the leader who succeeded, married or killed them. You get one guess per card. Spelling is forgiving, and common alternate names count.</p>
-    <p>Missed it but your answer was close? Tap <b>🌀 Close enough</b> to count it as a yellow. It runs on the honor system.</p>
+    <p>Missed it but your answer was close? After a miss, the Guess button turns into <b>Close enough?</b> Tap it to count the card as a yellow. It runs on the honor system.</p>
     <p>Cards get harder as you go: they are ordered from the most to the least famous answer.</p>
-    <p>A new puzzle unlocks every day at midnight.</p>
+    <p>Kill cards also show how they died, and the battle or place where it happened.</p>
+    <p>A new daily puzzle unlocks at midnight MST. Want more? <b>Practice</b> deals a random six as often as you like, and doesn't count toward your stats.</p>
     <button class="close-btn" data-close>Close</button>
   </dialog>
 
   <dialog class="modal" id="stats-modal">
     <h2>Statistics</h2>
+    <p class="stats-note">Daily puzzles only. Avg score counts green cards, out of 6.</p>
     <div class="stats-grid">
       <div><strong id="stat-played">0</strong><span>Played</span></div>
-      <div><strong id="stat-win">0%</strong><span>Win %</span></div>
+      <div><strong id="stat-average">–</strong><span>Avg score</span></div>
       <div><strong id="stat-streak">0</strong><span>Streak</span></div>
       <div><strong id="stat-max">0</strong><span>Max streak</span></div>
     </div>
